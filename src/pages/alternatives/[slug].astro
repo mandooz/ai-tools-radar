@@ -1,0 +1,145 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AdSlot from '@/components/AdSlot.astro';
+import { getAllTools, getRelatedTools } from '@/lib/tools';
+import { SITE_CONFIG } from '@/config/site';
+
+export function getStaticPaths() {
+  return getAllTools()
+    .filter((t) => Boolean(t.openSourceAlternative))
+    .map((tool) => ({
+      params: { slug: tool.slug },
+      props: { tool },
+    }));
+}
+
+const { tool } = Astro.props;
+const alt = tool.openSourceAlternative!;
+const related = getRelatedTools(tool, 3);
+const year = new Date().getFullYear();
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: `What is the best free open-source alternative to ${tool.name} in ${year}?`,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: `${alt.name} (${alt.license} license) is a leading open-source alternative to ${tool.name}. ${alt.whyChoose}`,
+      },
+    },
+    {
+      '@type': 'Question',
+      name: `How much can I save by switching from ${tool.name} to ${alt.name}?`,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: alt.costSavings,
+      },
+    },
+    {
+      '@type': 'Question',
+      name: `Is ${tool.name} still actively maintained?`,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: `${tool.name} currently holds a Project Health Score of ${tool.health.score}/100 (${tool.health.statusLabel}).`,
+      },
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={`Best Free Open-Source Alternative to ${tool.name} (${year})`}
+  description={`Compare ${tool.name} vs ${alt.name}. ${alt.costSavings} Full health score, license comparison, and quick-start guide.`}
+  canonicalPath={`/alternatives/${tool.slug}`}
+  ogType="article"
+  jsonLd={faqSchema}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> / <a href={`/tool/${tool.slug}`}>{tool.name}</a> / <span>Alternatives</span>
+  </nav>
+
+  <section class="panel">
+    <span class="hero-badge">Open-Source Comparison · {year}</span>
+    <h1 style="margin-top:0;">Best Open-Source Alternative to {tool.name}: {alt.name}</h1>
+    <p style="color:var(--text-muted); font-size:1.05rem;">
+      Looking to replace or self-host <strong>{tool.name}</strong> ({tool.pricingModel})? Here is how{' '}
+      <strong>{alt.name}</strong> compares on cost, licensing, and flexibility.
+    </p>
+
+    <div style="overflow-x:auto; margin:1.5rem 0;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>{tool.name}</th>
+            <th>{alt.name} (Alternative)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Pricing / Model</strong></td>
+            <td>{tool.pricingModel}</td>
+            <td>Open Source ({alt.license})</td>
+          </tr>
+          <tr>
+            <td><strong>Why Choose</strong></td>
+            <td>{tool.tagline}</td>
+            <td>{alt.whyChoose}</td>
+          </tr>
+          <tr>
+            <td><strong>Estimated Cost Savings</strong></td>
+            <td>Baseline</td>
+            <td style="color:var(--green); font-weight:700;">{alt.costSavings}</td>
+          </tr>
+          <tr>
+            <td><strong>Health Score</strong></td>
+            <td>{tool.health.score}/100 ({tool.health.statusLabel})</td>
+            <td>Community Verified</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+      <a href={alt.repoUrl} target="_blank" rel="noopener noreferrer nofollow" class="btn btn-primary">
+        Get {alt.name} on GitHub ↗
+      </a>
+      <a href={`/tool/${tool.slug}`} class="btn btn-outline">
+        View Full {tool.name} Review &amp; Prompt →
+      </a>
+    </div>
+  </section>
+
+  <AdSlot slot="inArticleNative" />
+
+  <section class="panel">
+    <h2>Frequently Asked Questions</h2>
+    <h3>What is the best open-source alternative to {tool.name}?</h3>
+    <p>{alt.name} ({alt.license}) — {alt.whyChoose}</p>
+
+    <h3>How much money does {alt.name} save?</h3>
+    <p>{alt.costSavings}</p>
+
+    <h3>How healthy is {tool.name}?</h3>
+    <p>
+      Based on live repository telemetry, {tool.name} has an objective Health Score of{' '}
+      <strong>{tool.health.score}/100</strong> ({tool.health.statusLabel}).
+    </p>
+  </section>
+
+  {related.length > 0 && (
+    <section class="panel">
+      <h2>More Alternatives in This Category</h2>
+      <ul>
+        {related.map((r) => (
+          <li>
+            <a href={`/alternatives/${r.slug}`}>Open-Source Alternative to {r.name}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+</BaseLayout>

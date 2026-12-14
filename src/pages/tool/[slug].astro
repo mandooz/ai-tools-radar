@@ -152,14 +152,19 @@ const breadcrumbSchema = {
           <p>
             <strong>Estimated Savings:</strong> {tool.openSourceAlternative.costSavings}
           </p>
-          <a
-            href={tool.openSourceAlternative.repoUrl}
-            target="_blank"
-            rel="noopener noreferrer nofollow"
-            class="btn btn-outline"
-          >
-            Explore {tool.openSourceAlternative.name} Repository ↗
-          </a>
+          <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+            <a
+              href={tool.openSourceAlternative.repoUrl}
+              target="_blank"
+              rel="noopener noreferrer nofollow"
+              class="btn btn-outline"
+            >
+              Explore {tool.openSourceAlternative.name} Repository ↗
+            </a>
+            <a href={`/alternatives/${tool.slug}`} class="btn btn-primary">
+              Full {tool.name} vs {tool.openSourceAlternative.name} Guide →
+            </a>
+          </div>
         </section>
       )}
 
@@ -170,6 +175,26 @@ const breadcrumbSchema = {
             Copy
           </button>
           <pre style="margin: 0;"><code>{tool.quickStartPrompt.code}</code></pre>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Embed Live Health Badge (GitHub README)</h2>
+        <p style="color:var(--text-muted); font-size:0.9rem;">
+          Maintain or love <strong>{tool.name}</strong>? Embed this live Health Score badge in your README:
+        </p>
+        <div style="margin-bottom:0.75rem;">
+          <img src={`/badge/${tool.slug}.svg`} alt={`${tool.name} Health Score Badge`} width="196" height="22" />
+        </div>
+        <div class="code-box">
+          <button
+            class="copy-btn"
+            type="button"
+            data-copy={`[![World360 AI Health](${SITE_CONFIG.url}/badge/${tool.slug}.svg)](${SITE_CONFIG.url}/tool/${tool.slug})`}
+          >
+            Copy
+          </button>
+          <pre style="margin: 0;"><code>{`[![World360 AI Health](${SITE_CONFIG.url}/badge/${tool.slug}.svg)](${SITE_CONFIG.url}/tool/${tool.slug})`}</code></pre>
         </div>
       </section>
     </article>

@@ -301,6 +301,7 @@ async function main() {
 
   const ai = new GoogleGenAI({ apiKey: GEMINI_API_KEY });
   const batch = candidates.slice(0, MAX_NEW_PER_RUN);
+  const newUrls = [];
 
   let created = 0;
   for (const candidate of batch) {
@@ -309,6 +310,10 @@ async function main() {
       const entry = await enrichWithGemini(ai, candidate);
       const outPath = path.join(TOOLS_DIR, `${entry.slug}.json`);
       await fs.writeFile(outPath, JSON.stringify(entry, null, 2) + '\n', 'utf8');
+      newUrls.push(
+        `https://world360hub.com/tool/${entry.slug}`,
+        `https://world360hub.com/alternatives/${entry.slug}`
+      );
       created++;
       // Polite delay to stay well within Gemini Free Tier RPM limits
       await sleep(4500);
@@ -318,6 +323,24 @@ async function main() {
   }
 
   console.log(`Done! Created ${created} new tool pages.`);
+
+  if (newUrls.length > 0) {
+    try {
+      const idxRes = await fetch('https://api.indexnow.org/indexnow', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+        body: JSON.stringify({
+          host: 'world360hub.com',
+          key: 'f4a9c2e8b1d740369a5c8e2f1b4d7093',
+          keyLocation: 'https://world360hub.com/f4a9c2e8b1d740369a5c8e2f1b4d7093.txt',
+          urlList: newUrls,
+        }),
+      });
+      console.log(`IndexNow ping status: ${idxRes.status} (${newUrls.length} URLs submitted)`);
+    } catch (err) {
+      console.warn('IndexNow ping warning:', err.message);
+    }
+  }
 }
 
 main().catch((err) => {
