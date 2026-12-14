@@ -1,0 +1,57 @@
+{
+  "slug": "ppt-master",
+  "name": "ppt-master",
+  "tagline": "AI converts documents and topics into fully editable native PowerPoint presentations.",
+  "summary": "ppt-master is an AI-powered agent designed to transform raw documents or text topics into production-ready PowerPoint decks. It generates native shapes, charts, tables, and transitions, complete with speaker notes and optional audio narration while respecting custom .pptx templates.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://hugohe3.github.io/ppt-master-examples/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/hugohe3/ppt-master",
+  "imageUrl": "https://opengraph.githubassets.com/1/hugohe3/ppt-master",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/188330578?v=4",
+  "tags": [
+    "ai-agent",
+    "powerpoint",
+    "office",
+    "presentation",
+    "automation"
+  ],
+  "pros": [
+    "Generates true native PowerPoint shapes instead of flattened flat images",
+    "Supports custom .pptx templates for strict brand consistency",
+    "Includes data-backed charts, tables, and audio narration capabilities"
+  ],
+  "cons": [
+    "Requires manual review for highly nuanced professional layouts",
+    "Dependent on external LLM and API availability for generation"
+  ],
+  "useCases": [
+    "Quickly turning technical markdown documentation into executive slide decks",
+    "Automating the creation of recurring sales and progress reports",
+    "Drafting educational lecture slides from research papers and notes"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run via CLI",
+    "language": "bash",
+    "code": "git clone https://github.com/hugohe3/ppt-master.git && cd ppt-master && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "python-pptx",
+    "repoUrl": "https://github.com/scanny/python-pptx",
+    "license": "MIT",
+    "whyChoose": "While python-pptx provides the foundational programmatic library for building presentations from scratch, ppt-master layers intelligent AI agents on top to automate content generation and layout decisions.",
+    "costSavings": "Saves developer time by completely bypassing the need to hand-code complex document parsers and slide layout positioning logic from scratch."
+  },
+  "health": {
+    "score": 100,
+    "stars": 84393,
+    "forks": 6534,
+    "openIssues": 7,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T02:19:57Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:33:33.923Z",
+  "updatedAt": "2026-12-14T01:33:33.923Z"
+}

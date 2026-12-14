@@ -1,0 +1,57 @@
+{
+  "slug": "paddleocr",
+  "name": "PaddleOCR",
+  "tagline": "Turn any PDF or image document into structured data for your AI with a lightweight OCR toolkit supporting 100+ languages.",
+  "summary": "PaddleOCR is an advanced, multilingual optical character recognition toolkit designed to bridge the gap between raw images or PDFs and Large Language Models. Built on the PaddlePaddle deep learning framework, it offers high-accuracy text detection, recognition, and information extraction. It is optimized for both server and mobile deployment.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://www.paddleocr.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/PaddlePaddle/PaddleOCR",
+  "imageUrl": "https://opengraph.githubassets.com/1/PaddlePaddle/PaddleOCR",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/23534030?v=4",
+  "tags": [
+    "ocr",
+    "document-parsing",
+    "document-translation",
+    "chineseocr",
+    "kie"
+  ],
+  "pros": [
+    "Supports over 100 languages with high-accuracy recognition models.",
+    "Extremely lightweight and optimized for both edge devices and high-throughput servers.",
+    "Provides end-to-end pipelines including text detection, recognition, and layout analysis."
+  ],
+  "cons": [
+    "Heavy reliance on the PaddlePaddle ecosystem rather than standard PyTorch.",
+    "Can be complex to tune for highly distorted or severely degraded legacy documents."
+  ],
+  "useCases": [
+    "Extracting structured data from scanned invoices and receipts for automated accounting.",
+    "Digitizing historical archives and multi-lingual printed documents.",
+    "Parsing complex technical PDFs to supply clean text context for LLM RAG pipelines."
+  ],
+  "quickStartPrompt": {
+    "title": "Install and Run via Pip",
+    "language": "bash",
+    "code": "pip install paddleocr\npaddleocr --image_dir ./sample.jpg --use_angle_cls true --lang en"
+  },
+  "openSourceAlternative": {
+    "name": "Tesseract",
+    "repoUrl": "https://github.com/tesseract-ocr/tesseract",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose PaddleOCR over Tesseract for superior performance on modern deep-learning-based layout analysis, built-in support for multiple languages out of the box, and better handling of complex Asian scripts.",
+    "costSavings": "100% free and open-source, eliminating expensive per-page API fees from cloud-based document extraction services like AWS Textract or Google Cloud Vision."
+  },
+  "health": {
+    "score": 95,
+    "stars": 94369,
+    "forks": 11816,
+    "openIssues": 315,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-03T07:14:18Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:35:11.118Z",
+  "updatedAt": "2026-12-14T01:35:11.118Z"
+}

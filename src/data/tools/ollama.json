@@ -1,0 +1,57 @@
+{
+  "slug": "ollama",
+  "name": "Ollama",
+  "tagline": "Get up and running with large language models locally on your machine.",
+  "summary": "Ollama is a lightweight, extensible framework that enables developers to run open-source language models like Llama, Gemma, and DeepSeek locally. It handles the complexities of model weights, configurations, and system resource optimization behind a simple CLI. This empowers engineers to build privacy-first AI applications without relying on external cloud APIs.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://ollama.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/ollama/ollama",
+  "imageUrl": "https://opengraph.githubassets.com/1/ollama/ollama",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/151674099?v=4",
+  "tags": [
+    "local-llm",
+    "golang",
+    "deepseek",
+    "gemma",
+    "dev-tools"
+  ],
+  "pros": [
+    "Runs completely offline for maximum data privacy",
+    "Simple command-line interface for rapid deployment",
+    "Supports a massive and growing library of open-source models"
+  ],
+  "cons": [
+    "Performance heavily depends on local hardware specs like VRAM",
+    "Lacks advanced enterprise management features out of the box"
+  ],
+  "useCases": [
+    "Building offline AI-powered developer utilities",
+    "Prototyping applications with local data privacy requirements",
+    "Running automated local code completion and analysis pipelines"
+  ],
+  "quickStartPrompt": {
+    "title": "Run your first model locally",
+    "language": "bash",
+    "code": "ollama run gemma"
+  },
+  "openSourceAlternative": {
+    "name": "vLLM",
+    "repoUrl": "https://github.com/vllm-project/vllm",
+    "license": "Apache-2.0",
+    "whyChoose": "vLLM provides higher throughput and memory efficiency for production serving scenarios, whereas Ollama is optimized for local developer convenience.",
+    "costSavings": "Eliminates commercial cloud API hosting fees for heavy inference workflows."
+  },
+  "health": {
+    "score": 100,
+    "stars": 190126,
+    "forks": 19593,
+    "openIssues": 5134,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T19:51:45Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:33:12.763Z",
+  "updatedAt": "2026-12-14T01:33:12.763Z"
+}

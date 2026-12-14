@@ -1,0 +1,57 @@
+{
+  "slug": "front-end-checklist",
+  "name": "Front-End-Checklist",
+  "tagline": "The essential validation checklist for modern web development, built for humans and AI agents.",
+  "summary": "Front-End-Checklist provides a comprehensive, exhaustive list of all elements you need to have before launching your website or application to production. Designed for both human developers and autonomous AI agents, it ensures high standards in SEO, performance, accessibility, and security. It categorizes requirements based on project maturity so teams can easily track compliance.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://frontendchecklist.io",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/thedaviddias/Front-End-Checklist",
+  "imageUrl": "https://opengraph.githubassets.com/1/thedaviddias/Front-End-Checklist",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/237229?v=4",
+  "tags": [
+    "ai-agent",
+    "checklist",
+    "front-end-development",
+    "seo",
+    "web-development"
+  ],
+  "pros": [
+    "Comprehensive coverage of modern best practices including SEO and accessibility",
+    "Compatible with AI agents for automated code review and quality assurance",
+    "Clear prioritization levels to help teams focus on critical requirements first"
+  ],
+  "cons": [
+    "Requires manual auditing unless integrated into custom automated workflows",
+    "Can be overwhelming for very small or prototype projects due to its strict depth"
+  ],
+  "useCases": [
+    "Pre-launch quality assurance auditing for client websites",
+    "Standardizing front-end development guidelines across enterprise engineering teams",
+    "Guiding autonomous AI coding agents to verify production-readiness of generated web pages"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone the repository to access the checklist documentation",
+    "language": "bash",
+    "code": "git clone https://github.com/thedaviddias/Front-End-Checklist.git"
+  },
+  "openSourceAlternative": {
+    "name": "HTML5 Boilerplate",
+    "repoUrl": "https://github.com/h5bp/html5-boilerplate",
+    "license": "MIT License",
+    "whyChoose": "HTML5 Boilerplate provides a foundational template with built-in best practices rather than just a checklist, helping you start projects faster with optimized configurations.",
+    "costSavings": "Saves hours of initial project setup time and prevents common configuration errors across new web applications."
+  },
+  "health": {
+    "score": 100,
+    "stars": 75004,
+    "forks": 6768,
+    "openIssues": 27,
+    "license": "MIT",
+    "lastUpdated": "2026-12-06T02:09:53Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:33:51.325Z",
+  "updatedAt": "2026-12-14T01:33:51.325Z"
+}

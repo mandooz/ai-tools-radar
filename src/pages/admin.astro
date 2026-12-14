@@ -12,12 +12,25 @@ const activeAdsCount = Object.values(ADS_CONFIG.slots).filter((s) => s.enabled).
   title="Control Center"
   description={`Site operations, GitHub Actions automation status, and quick management for ${SITE_CONFIG.name}.`}
   canonicalPath="/admin"
+  noindex={true}
 >
-  <meta slot="head" name="robots" content="noindex, nofollow" />
+  <div id="admin-gate" class="panel" style="max-width:460px; margin:3rem auto; text-align:center;">
+    <span class="hero-badge">🔒 Owner Access Only</span>
+    <h1 style="margin:0.5rem 0;">Control Center Locked</h1>
+    <p style="color:var(--text-muted); font-size:0.9rem;">
+      Enter your owner passphrase to access site operations and automation controls.
+    </p>
+    <div style="display:flex; gap:0.5rem; margin-top:1rem;">
+      <input id="admin-pass-input" type="password" class="search-input" placeholder="Passphrase (default: world360-admin)" />
+      <button type="button" id="admin-unlock-btn" class="btn btn-primary">Unlock</button>
+    </div>
+    <p id="admin-gate-err" style="color:var(--red); font-size:0.85rem; margin-top:0.6rem;"></p>
+  </div>
 
-  <section class="hero" style="padding: 1.75rem 1rem;">
-    <h1>⚙️ Site Control Center</h1>
-    <p>Monitor automated daily updates, trigger manual AI crawls, and jump directly to Cloudflare &amp; Ad Networks.</p>
+  <div id="admin-shell" style="display:none;">
+  <section class="panel" style="padding: 1.75rem 1.5rem;">
+    <h1 style="margin-top:0;">⚙️ Site Control Center</h1>
+    <p style="margin-bottom:0; color:var(--text-muted);">Monitor automated daily updates, trigger manual AI crawls, and jump directly to Cloudflare &amp; Ad Networks.</p>
   </section>
 
   <div class="kpi-grid">
@@ -154,6 +167,32 @@ const activeAdsCount = Object.values(ADS_CONFIG.slots).filter((s) => s.enabled).
       }
     });
 
-    loadRuns();
+    const gate = document.getElementById('admin-gate');
+    const shell = document.getElementById('admin-shell');
+    const passInput = document.getElementById('admin-pass-input');
+    const unlockBtn = document.getElementById('admin-unlock-btn');
+    const gateErr = document.getElementById('admin-gate-err');
+    const EXPECTED_PASS = localStorage.getItem('radar_admin_pass') || 'world360-admin';
+
+    function unlockAdmin() {
+      if (gate) gate.style.display = 'none';
+      if (shell) shell.style.display = 'block';
+      loadRuns();
+    }
+
+    if (sessionStorage.getItem('radar_admin_unlocked') === '1') {
+      unlockAdmin();
+    }
+
+    unlockBtn?.addEventListener('click', () => {
+      const val = passInput?.value?.trim() || '';
+      if (val === EXPECTED_PASS) {
+        sessionStorage.setItem('radar_admin_unlocked', '1');
+        unlockAdmin();
+      } else if (gateErr) {
+        gateErr.textContent = 'Incorrect passphrase.';
+      }
+    });
   </script>
+  </div>
 </BaseLayout>

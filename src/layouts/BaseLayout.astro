@@ -10,6 +10,8 @@ interface Props {
   description: string;
   canonicalPath?: string;
   ogType?: 'website' | 'article';
+  ogImage?: string;
+  noindex?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
@@ -50,6 +52,11 @@ const currentYear = new Date().getFullYear();
     )}
   </head>
   <body>
+    <div class="top-ribbon">
+      <span data-i18n="ribbon_text">⚡ Live Automated AI Intelligence · Updated Daily with Free Open-Source Alternatives</span>
+      <a href="/trending" data-i18n="ribbon_cta">Explore Trending →</a>
+    </div>
+
     <header class="site-header">
       <div class="container header-inner">
         <a href="/" class="brand">
@@ -58,19 +65,37 @@ const currentYear = new Date().getFullYear();
         </a>
 
         <nav class="nav-links" id="main-nav" aria-label="Main Navigation">
-          <a href="/" data-i18n="nav_all">Directory</a>
-          <a href="/trending" data-i18n="nav_trending">🔥 Trending</a>
-          <a href="/top-open-source-ai-tools" data-i18n="nav_top">🏆 Top Open Source</a>
-          {CATEGORIES.slice(0, 2).map((cat) => (
-            <a href={`/category/${cat.slug}`} data-en={`${cat.icon} ${cat.name}`} data-ar={`${cat.icon} ${cat.nameAr}`}>
-              {cat.icon} {cat.name}
-            </a>
-          ))}
-          <a href="/stats" data-i18n="nav_stats">📊 Analytics</a>
-          <a href="/admin" data-i18n="nav_admin">⚙️ Control</a>
+          <a href="/" class="nav-item" data-i18n="nav_all">Directory</a>
+
+          <div class="mega-wrap" id="mega-wrap">
+            <button type="button" class="nav-item" id="mega-btn" aria-expanded="false">
+              <span data-i18n="nav_explore">Explore</span> ▾
+            </button>
+            <div class="mega-menu" id="mega-menu">
+              {CATEGORIES.map((cat) => (
+                <a href={`/category/${cat.slug}`} class="mega-link">
+                  <span class="mega-icon">{cat.icon}</span>
+                  <div>
+                    <strong style="display:block; font-size:0.88rem;" data-en={cat.name} data-ar={cat.nameAr}>
+                      {cat.name}
+                    </strong>
+                    <span style="font-size:0.76rem; color:var(--text-muted);">{cat.description}</span>
+                  </div>
+                </a>
+              ))}
+            </div>
+          </div>
+
+          <a href="/trending" class="nav-item" data-i18n="nav_trending">🔥 Trending</a>
+          <a href="/top-open-source-ai-tools" class="nav-item" data-i18n="nav_top">🏆 Top Free</a>
         </nav>
 
         <div class="header-actions">
+          <button type="button" class="header-search-btn" id="open-global-search" aria-label="Global Search">
+            <span>🔍</span>
+            <span class="search-kbd-hide" data-i18n="header_search">Search AI tools...</span>
+            <span class="kbd search-kbd-hide">Ctrl K</span>
+          </button>
           <button type="button" class="icon-btn" id="lang-toggle" title="Switch Language (EN / AR)">
             🌐 <span id="lang-label">العربية</span>
           </button>
@@ -105,15 +130,14 @@ const currentYear = new Date().getFullYear();
     <footer class="site-footer">
       <div class="container footer-grid">
         <div>
-          <strong data-i18n="brand_name">{SITE_CONFIG.name}</strong> — <span data-i18n="footer_tag">Automated AI &amp; Open-Source Intelligence.</span>
+          <strong data-i18n="brand_name">{SITE_CONFIG.name}</strong> —{' '}
+          <span data-i18n="footer_tag">Automated AI &amp; Open-Source Intelligence.</span>
           <br />
           <span>© {currentYear} {SITE_CONFIG.name}.</span>
         </div>
         <nav class="footer-links" aria-label="Footer Navigation">
           <a href="/trending" data-i18n="nav_trending">🔥 Trending</a>
-          <a href="/top-open-source-ai-tools" data-i18n="nav_top">🏆 Top Open Source</a>
-          <a href="/stats" data-i18n="footer_stats">Analytics</a>
-          <a href="/admin" data-i18n="footer_admin">Control Panel</a>
+          <a href="/top-open-source-ai-tools" data-i18n="nav_top">🏆 Top Free</a>
           <a href="/about" data-i18n="footer_about">About</a>
           <a href="/editorial-policy" data-i18n="footer_editorial">Editorial Policy</a>
           <a href="/privacy-policy" data-i18n="footer_privacy">Privacy Policy</a>
@@ -123,25 +147,54 @@ const currentYear = new Date().getFullYear();
       </div>
     </footer>
 
+    <!-- Global Instant Search Modal (Available on ALL Pages) -->
+    <dialog id="global-search-modal" class="search-modal" aria-label="Global AI Tool Search">
+      <div style="display:flex; gap:0.5rem; align-items:center;">
+        <input
+          id="global-search-input"
+          type="search"
+          class="search-input"
+          placeholder="Search 50+ AI tools, agents, LLMs, tags..."
+          autofocus
+        />
+        <button type="button" id="close-global-search" class="icon-btn">✕</button>
+      </div>
+      <div id="global-search-results" class="global-search-results">
+        <div style="color:var(--text-muted); font-size:0.86rem; padding:0.5rem;">
+          Type a keyword (e.g. dify, agent, rag, comfyui, docker)...
+        </div>
+      </div>
+    </dialog>
+
     {ADS_CONFIG.globalScripts.adsterraSocialBar.enabled && ADS_CONFIG.globalScripts.adsterraSocialBar.scriptSrc && (
       <script src={ADS_CONFIG.globalScripts.adsterraSocialBar.scriptSrc} async />
     )}
 
     <script>
       const I18N: Record<string, { en: string; ar: string }> = {
+        ribbon_text: {
+          en: '⚡ Live Automated AI Intelligence · Updated Daily with Free Open-Source Alternatives',
+          ar: '⚡ رادار ذكاء اصطناعي تلقائي · يتحدث يومياً بالبدائل المجانية والمفتوحة',
+        },
+        ribbon_cta: { en: 'Explore Trending →', ar: 'استكشف الرائج ←' },
         brand_name: { en: 'World360 AI Radar', ar: 'رادار الذكاء الاصطناعي' },
         nav_all: { en: 'Directory', ar: 'الدليل' },
+        nav_explore: { en: 'Explore', ar: 'الأقسام' },
         nav_trending: { en: '🔥 Trending', ar: '🔥 الرائج' },
-        nav_top: { en: '🏆 Top Open Source', ar: '🏆 الأفضل مجاناً' },
-        nav_stats: { en: '📊 Analytics', ar: '📊 الإحصائيات' },
-        nav_admin: { en: '⚙️ Control', ar: '⚙️ لوحة التحكم' },
-        hero_badge: { en: 'Live 3D AI Radar · Updated Daily', ar: 'رادار ذكاء اصطناعي ثلاثي الأبعاد · يتحدث يومياً' },
-        hero_title: { en: 'Discover Verified AI Tools & Open-Source Alternatives', ar: 'اكتشف أقوى أدوات الذكاء الاصطناعي وبدائلها المجانية' },
-        hero_sub: { en: 'Every tool includes an objective Project Health Score, open-source alternatives, and copy-ready quick-start prompts.', ar: 'كل أداة مزودة بمؤشر صحة موضوعي، بديل مفتوح المصدر، وأوامر تشغيل جاهزة للنسخ.' },
-        stat_tools: { en: 'Indexed Tools', ar: 'أداة مفهرسة' },
-        stat_health: { en: 'Avg Health Score', ar: 'متوسط مؤشر الصحة' },
-        stat_os: { en: '100% Open Source', ar: 'مفتوحة المصدر' },
-        stat_stars: { en: 'Combined Stars', ar: 'إجمالي النجوم' },
+        nav_top: { en: '🏆 Top Free', ar: '🏆 الأفضل مجاناً' },
+        header_search: { en: 'Search AI tools...', ar: 'ابحث عن أداة...' },
+        hero_badge: { en: 'Live AI Radar · Updated Daily via Official APIs', ar: 'رادار ذكاء اصطناعي حي · يتحدث يومياً' },
+        hero_title_1: { en: 'Discover, Compare & Self-Host', ar: 'اكتشف وقارن وشغّل' },
+        hero_title_hi: { en: 'The Best AI Stack', ar: 'أفضل أدوات الذكاء الاصطناعي' },
+        hero_sub: {
+          en: 'Objective Project Health Scores, visual previews, free open-source alternatives, and copy-ready prompts.',
+          ar: 'تقييمات صحة حقيقية، معاينات مرئية، بدائل مفتوحة المصدر مجانية، وأوامر تشغيل جاهزة للنسخ.',
+        },
+        dock_featured: { en: '🔥 Trending Picks', ar: '🔥 مختارات رائجة' },
+        dock_opensource: { en: '🏆 Top Free', ar: '🏆 الأعلى مجاناً' },
+        marquee_lbl: { en: 'TRACKING LEADING OPEN-SOURCE ECOSYSTEMS & AI FRAMEWORKS', ar: 'نتابع أقوى أنظمة ومشاريع الذكاء الاصطناعي المفتوحة عالمياً' },
+        tab_all: { en: 'All Tools', ar: 'كل الأدوات' },
+        tab_top: { en: '🔥 Top Rated', ar: '🔥 الأعلى تقييماً' },
         pricing_all: { en: 'All Pricing', ar: 'كل الأسعار' },
         pricing_os: { en: 'Open Source (Free)', ar: 'مفتوح المصدر (مجاني)' },
         pricing_free: { en: 'Freemium', ar: 'مجاني جزئياً' },
@@ -152,12 +205,12 @@ const currentYear = new Date().getFullYear();
         sort_stars: { en: 'Sort: Most Stars', ar: 'الترتيب: الأكثر نجوماً' },
         saved_label: { en: 'Saved', ar: 'المحفوظة' },
         compare_btn: { en: '⚖️ Compare', ar: '⚖️ مقارنة' },
-        details_btn: { en: 'Details →', ar: 'التفاصيل ←' },
+        details_btn: { en: 'Explore →', ar: 'استكشف ←' },
+        load_more: { en: 'Show All Tools', ar: 'عرض كل الأدوات' },
         empty_title: { en: 'No matching tools found', ar: 'لم يتم العثور على أدوات مطابقة' },
         empty_sub: { en: 'Try clearing your search query or switching filters.', ar: 'جرب مسح البحث أو تغيير الفلتر.' },
         share_title: { en: 'Share this page:', ar: 'شارك الصفحة:' },
         copy_link: { en: '🔗 Copy Link', ar: '🔗 نسخ الرابط' },
-        link_copied: { en: '✅ Copied!', ar: '✅ تم النسخ!' },
         exec_summary: { en: 'Executive Summary', ar: 'الملخص التنفيذي' },
         key_use_cases: { en: 'Key Use Cases', ar: 'أهم الاستخدامات' },
         pros_lbl: { en: 'Pros', ar: 'المميزات' },
@@ -169,17 +222,22 @@ const currentYear = new Date().getFullYear();
         visit_official: { en: 'Visit Official Website ↗', ar: 'زيارة الموقع الرسمي ↗' },
         view_source: { en: 'View Source', ar: 'عرض المصدر' },
         deploy_title: { en: '🚀 Deploy & Self-Host on Cloud', ar: '🚀 استضافة وتشغيل الأداة سحابياً' },
-        deploy_sub: { en: 'Run this open-source stack on your own server with full data privacy and zero monthly seat fees.', ar: 'شغّل الأداة على سيرفرك الخاص بخصوصية كاملة وبدون اشتراكات شهرية.' },
+        deploy_sub: {
+          en: 'Run this open-source stack on your own server with full data privacy and zero monthly seat fees.',
+          ar: 'شغّل الأداة على سيرفرك الخاص بخصوصية كاملة وبدون اشتراكات شهرية.',
+        },
         finder_title: { en: '🧭 Smart AI Stack Finder', ar: '🧭 مكتشف الأدوات الذكي' },
-        finder_sub: { en: 'Pick your goal and budget to instantly get the top 3 verified AI tools.', ar: 'اختر هدفك وميزانيتك للحصول فوراً على أفضل 3 أدوات موثوقة.' },
+        finder_sub: {
+          en: 'Pick your goal and budget to instantly get the top 3 verified AI tools.',
+          ar: 'اختر هدفك وميزانيتك للحصول فوراً على أفضل 3 أدوات موثوقة.',
+        },
         finder_goal: { en: '1. Choose Goal:', ar: '١. اختر الهدف:' },
         finder_budget: { en: '2. Budget:', ar: '٢. الميزانية:' },
         finder_btn: { en: 'Find Best 3 Tools ⚡', ar: 'اعرض أفضل 3 أدوات ⚡' },
         badge_title: { en: 'Embed Live Health Badge (GitHub README)', ar: 'تضمين شارة التقييم الحية في GitHub' },
         faq_title: { en: 'Frequently Asked Questions', ar: 'الأسئلة الشائعة' },
+        alt_showcase_title: { en: '💸 Popular Paid vs Free Open-Source Alternatives', ar: '💸 مقارنة سريعة لأشهر البدائل المجانية المفتوحة' },
         footer_tag: { en: 'Automated AI & Open-Source Intelligence.', ar: 'ذكاء اصطناعي ومصادر مفتوحة بتحديث تلقائي.' },
-        footer_stats: { en: 'Analytics', ar: 'الإحصائيات' },
-        footer_admin: { en: 'Control Panel', ar: 'لوحة التحكم' },
         footer_about: { en: 'About', ar: 'من نحن' },
         footer_editorial: { en: 'Editorial Policy', ar: 'سياسة التحرير' },
         footer_privacy: { en: 'Privacy Policy', ar: 'سياسة الخصوصية' },
@@ -188,9 +246,13 @@ const currentYear = new Date().getFullYear();
       };
 
       const PLACEHOLDERS: Record<string, { en: string; ar: string }> = {
-        'tool-search': {
-          en: 'Search tools, models, tags (e.g. rag, agent, docker, llm)...',
-          ar: 'ابحث عن أداة أو نموذج أو وسم (مثل: rag, agent, docker)...',
+        'dock-search': {
+          en: 'Search 50+ AI tools, agents, LLMs, or tags...',
+          ar: 'ابحث في أكثر من 50 أداة ذكاء اصطناعي...',
+        },
+        'global-search-input': {
+          en: 'Search 50+ AI tools, agents, LLMs, tags...',
+          ar: 'ابحث في كل الأدوات والوسوم...',
         },
       };
 
@@ -240,11 +302,91 @@ const currentYear = new Date().getFullYear();
         applyLang(cur === 'en' ? 'ar' : 'en');
       });
 
+      // Mega-Menu & Mobile Drawer
+      const megaWrap = document.getElementById('mega-wrap');
+      const megaBtn = document.getElementById('mega-btn');
+      megaBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = megaWrap?.classList.toggle('open');
+        megaBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+      document.addEventListener('click', () => megaWrap?.classList.remove('open'));
+
       const menuBtn = document.getElementById('mobile-menu-btn');
       const mainNav = document.getElementById('main-nav');
       menuBtn?.addEventListener('click', () => {
         const isOpen = mainNav?.classList.toggle('open');
         menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      // Global Search Modal (Ctrl+K or Header Button)
+      const searchModal = document.getElementById('global-search-modal') as HTMLDialogElement | null;
+      const openSearchBtn = document.getElementById('open-global-search');
+      const closeSearchBtn = document.getElementById('close-global-search');
+      const gInput = document.getElementById('global-search-input') as HTMLInputElement | null;
+      const gResults = document.getElementById('global-search-results');
+      let searchCache: Array<{
+        slug: string;
+        name: string;
+        tagline: string;
+        score: number;
+        stars: number;
+        tags: string[];
+        avatarUrl: string;
+      }> | null = null;
+
+      async function openGlobalSearch() {
+        searchModal?.showModal();
+        gInput?.focus();
+        if (!searchCache) {
+          try {
+            const res = await fetch('/search-index.json');
+            searchCache = await res.json();
+            renderGlobalResults('');
+          } catch {
+            if (gResults) gResults.innerHTML = '<div>Could not load search index.</div>';
+          }
+        }
+      }
+
+      function renderGlobalResults(q: string) {
+        if (!searchCache || !gResults) return;
+        const term = q.trim().toLowerCase();
+        const matches = searchCache
+          .filter(
+            (t) =>
+              !term ||
+              t.name.toLowerCase().includes(term) ||
+              t.tagline.toLowerCase().includes(term) ||
+              t.tags.some((tag) => tag.includes(term))
+          )
+          .slice(0, 12);
+
+        gResults.innerHTML = matches.length
+          ? matches
+              .map(
+                (m) => `
+            <a href="/tool/${m.slug}" class="global-result-item">
+              <img src="${m.avatarUrl}" alt="" width="32" height="32" style="border-radius:8px; object-fit:cover;" onerror="this.src='/icon.svg'" />
+              <div style="flex:1; min-width:0;">
+                <div style="font-weight:700; font-size:0.92rem;">${m.name}</div>
+                <div style="font-size:0.78rem; color:var(--text-muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${m.tagline}</div>
+              </div>
+              <span class="health-badge health-high">${m.score}/100</span>
+            </a>`
+              )
+              .join('')
+          : '<div style="padding:0.75rem; color:var(--text-muted);">No matching tools found.</div>';
+      }
+
+      openSearchBtn?.addEventListener('click', openGlobalSearch);
+      closeSearchBtn?.addEventListener('click', () => searchModal?.close());
+      gInput?.addEventListener('input', () => renderGlobalResults(gInput.value));
+      document.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          openGlobalSearch();
+        }
       });
 
       if ('serviceWorker' in navigator) {

@@ -1,0 +1,57 @@
+{
+  "slug": "nanobot",
+  "name": "Nanobot",
+  "tagline": "Your lightweight open-source personal AI agent framework.",
+  "summary": "Nanobot is a minimalist, open-source personal AI agent designed for chat automation and extensible task execution. It seamlessly integrates with platforms like Discord and ChatOps environments to provide lightweight conversational assistance. Developers can easily deploy and customize the framework for bespoke automation needs.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://nanobot.wiki",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/HKUDS/nanobot",
+  "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/nanobot",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
+  "tags": [
+    "agent-framework",
+    "ai-agent",
+    "chatbot",
+    "chatops",
+    "discord-bot"
+  ],
+  "pros": [
+    "Lightweight and easy to deploy for personal use",
+    "Built-in support for popular chat platforms like Discord",
+    "Extensible architecture for custom agent workflows"
+  ],
+  "cons": [
+    "Lacks advanced out-of-the-box enterprise features",
+    "Documentation may be sparse compared to larger frameworks"
+  ],
+  "useCases": [
+    "Automating responses on Discord servers",
+    "Building personal chatops command bots",
+    "Prototyping custom AI agent workflows"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via Pip",
+    "language": "bash",
+    "code": "pip install nanobot-ai"
+  },
+  "openSourceAlternative": {
+    "name": "AutoGPT",
+    "repoUrl": "https://github.com/Significant-Gravitas/AutoGPT",
+    "license": "MIT",
+    "whyChoose": "Choose Nanobot if you need a truly lightweight, minimalist agent framework that avoids the heavy bloat of larger enterprise alternatives.",
+    "costSavings": "Completely free and open source, saving hundreds in proprietary SaaS subscription costs."
+  },
+  "health": {
+    "score": 100,
+    "stars": 50740,
+    "forks": 8826,
+    "openIssues": 636,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T18:03:30Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:34:03.891Z",
+  "updatedAt": "2026-12-14T01:34:03.891Z"
+}

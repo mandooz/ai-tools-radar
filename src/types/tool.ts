@@ -28,6 +28,8 @@ export interface ToolEntry {
   officialUrl: string;
   sourcePlatform: 'GitHub' | 'HuggingFace' | 'HackerNews';
   sourceUrl: string;
+  imageUrl?: string;
+  avatarUrl?: string;
   tags: string[];
   pros: string[];
   cons: string[];

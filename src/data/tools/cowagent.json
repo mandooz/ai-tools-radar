@@ -1,0 +1,57 @@
+{
+  "slug": "cowagent",
+  "name": "CowAgent",
+  "tagline": "An open-source personal AI agent harness with self-evolution and multi-channel support.",
+  "summary": "CowAgent is a lightweight, extensible open-source personal AI assistant and agent harness. It autonomously plans tasks, executes tools, self-evolves using persistent memory, and integrates across multiple channels and models with a simple one-line installation.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://cowagent.ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/zhayujie/CowAgent",
+  "imageUrl": "https://opengraph.githubassets.com/1/zhayujie/CowAgent",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/26161723?v=4",
+  "tags": [
+    "ai-agent",
+    "personal-assistant",
+    "self-evolving",
+    "multi-agent",
+    "automation"
+  ],
+  "pros": [
+    "Lightweight and features an easy one-line installation process.",
+    "Supports multi-model, multi-agent, and multi-channel integration.",
+    "Equipped with self-evolution capabilities and persistent memory."
+  ],
+  "cons": [
+    "Documentation may be sparse for advanced custom tool development.",
+    "Relies heavily on external LLM API availability and stability."
+  ],
+  "useCases": [
+    "Automating multi-step personal productivity workflows.",
+    "Building custom multi-agent collaborative task systems.",
+    "Integrating personal AI assistants directly into chat channels like WeChat."
+  ],
+  "quickStartPrompt": {
+    "title": "Install CowAgent via terminal",
+    "language": "bash",
+    "code": "git clone https://github.com/zhayujie/CowAgent.git && cd CowAgent && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "AutoGPT",
+    "repoUrl": "https://github.com/Significant-Gravitas/AutoGPT",
+    "license": "MIT",
+    "whyChoose": "CowAgent offers a more lightweight and multi-channel focused alternative to heavy autonomous agent frameworks.",
+    "costSavings": "100% free and open source, eliminating proprietary orchestration platform fees."
+  },
+  "health": {
+    "score": 100,
+    "stars": 48331,
+    "forks": 10469,
+    "openIssues": 62,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T12:09:08Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:34:07.855Z",
+  "updatedAt": "2026-12-14T01:34:07.855Z"
+}

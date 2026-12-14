@@ -1,0 +1,57 @@
+{
+  "slug": "deeptutor",
+  "name": "DeepTutor",
+  "tagline": "An open-source lifelong personalized tutoring agent for interactive learning.",
+  "summary": "DeepTutor is an advanced AI-powered tutoring platform designed to deliver lifelong, personalized educational experiences. Leveraging deep research and interactive agent workflows, it adapts to individual student needs and learning paces.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "http://arxiv.org/abs/2604.26962",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/HKUDS/DeepTutor",
+  "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/DeepTutor",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
+  "tags": [
+    "ai-agents",
+    "ai-tutor",
+    "interactive-learning",
+    "deepresearch",
+    "cli-tool"
+  ],
+  "pros": [
+    "Provides fully personalized, lifelong learning experiences",
+    "Open-source codebase with transparent architecture",
+    "Includes CLI tool support for developer workflows"
+  ],
+  "cons": [
+    "Requires external LLM API keys which may incur usage costs",
+    "May require technical familiarity to set up and self-host"
+  ],
+  "useCases": [
+    "Building custom AI tutoring applications for students",
+    "Creating interactive self-study research assistants",
+    "Deploying personalized educational agents in classrooms"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and install DeepTutor from GitHub",
+    "language": "bash",
+    "code": "git clone https://github.com/HKUDS/DeepTutor.git && cd DeepTutor && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "AutoGPT",
+    "repoUrl": "https://github.com/Significant-Gravitas/AutoGPT",
+    "license": "MIT License",
+    "whyChoose": "Choose DeepTutor if you specifically need an education-focused agent tailored for tutoring, whereas AutoGPT is a general-purpose autonomous agent framework.",
+    "costSavings": "100% free and open-source, eliminating proprietary SaaS educational platform subscription fees."
+  },
+  "health": {
+    "score": 100,
+    "stars": 67244,
+    "forks": 8107,
+    "openIssues": 413,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-13T15:56:10Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:36:16.619Z",
+  "updatedAt": "2026-12-14T01:36:16.619Z"
+}

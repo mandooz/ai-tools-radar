@@ -1,0 +1,57 @@
+{
+  "slug": "ponytail",
+  "name": "ponytail",
+  "tagline": "Makes your AI agent think like the laziest senior dev in the room.",
+  "summary": "Ponytail is a specialized plugin and rule set for Claude Code and Cursor that forces AI coding assistants to prioritize minimalism and reuse. By optimizing for the least amount of new code possible, it prevents bloated implementations and technical debt.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://ponytail.dev",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/DietrichGebert/ponytail",
+  "imageUrl": "https://opengraph.githubassets.com/1/DietrichGebert/ponytail",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/137048761?v=4",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin"
+  ],
+  "pros": [
+    "Dramatically reduces code bloat and unnecessary abstractions",
+    "Integrates seamlessly with existing tools like Claude Code and Cursor",
+    "Encourages reuse of existing libraries and native functions"
+  ],
+  "cons": [
+    "May occasionally refuse to generate helpful scaffolding if not prompted carefully",
+    "Requires familiarity with advanced AI coding workflows"
+  ],
+  "useCases": [
+    "Refactoring bloated codebases to minimize total line count",
+    "Preventing LLMs from over-engineering simple feature requests",
+    "Enforcing strict minimalism standards across team AI workflows"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Install Plugin",
+    "language": "bash",
+    "code": "git clone https://github.com/DietrichGebert/ponytail.git && cd ponytail"
+  },
+  "openSourceAlternative": {
+    "name": "Cursor Directory",
+    "repoUrl": "https://github.com/pontusab/cursor-directory",
+    "license": "MIT",
+    "whyChoose": "Unlike generic prompt collections, ponytail specifically targets the anti-pattern of LLM code bloat by instilling a lazy senior developer mindset.",
+    "costSavings": "Saves hundreds of developer hours spent reviewing, refactoring, and maintaining bloated AI-generated boilerplate code."
+  },
+  "health": {
+    "score": 100,
+    "stars": 212017,
+    "forks": 12787,
+    "openIssues": 360,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T04:58:39Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:33:08.474Z",
+  "updatedAt": "2026-12-14T01:33:08.474Z"
+}

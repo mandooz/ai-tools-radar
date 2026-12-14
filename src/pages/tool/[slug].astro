@@ -7,6 +7,7 @@ import AffiliateDeployCard from '@/components/AffiliateDeployCard.astro';
 import { getAllTools, getRelatedTools } from '@/lib/tools';
 import { CATEGORIES, SITE_CONFIG } from '@/config/site';
 import { resolveToolUrl } from '@/config/affiliates';
+import { getToolImages } from '@/lib/media';
 
 export function getStaticPaths() {
   const tools = getAllTools();
@@ -22,6 +23,7 @@ const related = getRelatedTools(tool, 3);
 const healthClass = tool.health.score >= 75 ? 'health-high' : 'health-mid';
 const targetOfficialUrl = resolveToolUrl(tool.slug, tool.officialUrl);
 const pageUrl = `${SITE_CONFIG.url}/tool/${tool.slug}`;
+const { coverUrl, avatarUrl } = getToolImages(tool);
 
 const softwareSchema = {
   '@context': 'https://schema.org',
@@ -70,6 +72,7 @@ const breadcrumbSchema = {
   description={tool.tagline}
   canonicalPath={`/tool/${tool.slug}`}
   ogType="article"
+  ogImage={coverUrl}
   jsonLd={[softwareSchema, breadcrumbSchema]}
 >
   <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -84,14 +87,35 @@ const breadcrumbSchema = {
 
   <div class="detail-layout">
     <article>
-      <header class="panel">
-        <div class="card-top" style="margin-bottom: 0.75rem;">
-          <h1 style="margin: 0; font-size: clamp(1.6rem, 3vw, 2.2rem);">{tool.name}</h1>
-          <span class={`health-badge ${healthClass}`}>
-            Health {tool.health.score}/100 · {tool.health.statusLabel}
-          </span>
+      <header class="panel" style="padding:0; overflow:hidden;">
+        <div class="card-media" style="max-height:340px;">
+          <img
+            class="cover-img"
+            src={coverUrl}
+            alt={`${tool.name} preview`}
+            onerror="this.onerror=null;this.src='/images/card-fallback.jpg';"
+          />
+          <div class="card-media-badges">
+            <span class="pricing-pill">{tool.pricingModel}</span>
+            <span class={`health-badge ${healthClass}`}>
+              Health {tool.health.score}/100 · {tool.health.statusLabel}
+            </span>
+          </div>
         </div>
-        <p style="font-size: 1.1rem; color: var(--text-muted); margin-top: 0;">{tool.tagline}</p>
+        <div style="padding:1.5rem;">
+          <div class="card-head-row" style="margin-bottom:0.85rem;">
+            <img
+              class="card-avatar"
+              src={avatarUrl}
+              alt=""
+              width="44"
+              height="44"
+              style="width:44px; height:44px;"
+              onerror="this.onerror=null;this.src='/icon.svg';"
+            />
+            <h1 style="margin: 0; font-size: clamp(1.5rem, 3vw, 2.2rem);">{tool.name}</h1>
+          </div>
+          <p style="font-size: 1.05rem; color: var(--text-muted); margin-top: 0;">{tool.tagline}</p>
 
         <div class="card-meta" style="margin-bottom: 1.25rem;">
           <span class="tag">{tool.pricingModel}</span>
@@ -111,6 +135,7 @@ const breadcrumbSchema = {
         </div>
 
         <ShareBar title={`${tool.name} — ${tool.tagline}`} url={pageUrl} />
+        </div>
       </header>
 
       <section class="panel">

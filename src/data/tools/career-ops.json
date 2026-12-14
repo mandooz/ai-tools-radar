@@ -1,0 +1,57 @@
+{
+  "slug": "career-ops",
+  "name": "career-ops",
+  "tagline": "Open-source AI job search agent that scores roles and tailors your resume.",
+  "summary": "career-ops is an open-source AI job search agent that scans job boards and scores positions from 1 to 5 based on your CV compatibility. It automates the creation of ATS-friendly resumes and cover letters while providing interview prep and an integrated application tracker. Operating locally via AI CLIs like Claude Code or Codex, it streamlines your job hunt while keeping you in control of final submissions.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://career-ops.org",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/career-ops-hq/career-ops",
+  "imageUrl": "https://opengraph.githubassets.com/1/career-ops-hq/career-ops",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/323287742?v=4",
+  "tags": [
+    "ai-agent",
+    "job-search",
+    "ats",
+    "career",
+    "automation"
+  ],
+  "pros": [
+    "Scores job compatibility against your actual CV to prevent wasted applications",
+    "Generates highly tailored, ATS-optimized resumes and cover letters automatically",
+    "Runs locally via AI CLIs, ensuring your personal career data remains private"
+  ],
+  "cons": [
+    "Requires some technical familiarity with AI CLI environments to set up and run",
+    "Still requires manual final submission for each job application"
+  ],
+  "useCases": [
+    "Automated job board scanning and relevance scoring for active job seekers",
+    "Rapid generation of targeted, ATS-friendly resume variants for specific roles",
+    "Comprehensive interview preparation and application status tracking"
+  ],
+  "quickStartPrompt": {
+    "title": "Run with Claude Code or AI CLI",
+    "language": "bash",
+    "code": "git clone https://github.com/career-ops-hq/career-ops.git && cd career-ops && claudecode"
+  },
+  "openSourceAlternative": {
+    "name": "Open Interpreter",
+    "repoUrl": "https://github.com/OpenInterpreter/open-interpreter",
+    "license": "AGPL-3.0",
+    "whyChoose": "While Open Interpreter gives you a general-purpose local coding agent, career-ops provides a specialized, out-of-the-box workflow specifically tuned for resume tailoring and job hunting.",
+    "costSavings": "Completely free and open-source, saving hundreds of dollars compared to commercial AI-powered resume building and job application services."
+  },
+  "health": {
+    "score": 100,
+    "stars": 88290,
+    "forks": 16056,
+    "openIssues": 658,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T21:57:45Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:33:22.281Z",
+  "updatedAt": "2026-12-14T01:33:22.281Z"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "dsh-go",
+  "name": "dsh-Go",
+  "tagline": "Run DeepSeek Harness natively on your Android phone and control your PC.",
+  "summary": "dsh-Go brings the DeepSeek Harness AI experience directly to your mobile device. It enables users to run local AI operations on Android while also functioning as a remote control for developer workflows on a computer. This bridges mobile utility with heavy coding-agent capabilities in a portable format.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+  "imageUrl": "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?v=4",
+  "tags": [
+    "ai-agent",
+    "android",
+    "coding-agent",
+    "deepseek",
+    "mobile"
+  ],
+  "pros": [
+    "Run coding agents directly from an Android mobile device",
+    "Remote control capabilities for desktop workflows and PC environments",
+    "Leverages the powerful DeepSeek Harness infrastructure"
+  ],
+  "cons": [
+    "Mobile hardware limitations can restrict large model execution locally",
+    "Documentation and interface primarily tailored for technical users"
+  ],
+  "useCases": [
+    "Managing coding tasks remotely via smartphone",
+    "Running decentralized AI developer agents on the go",
+    "Triggering desktop automation workflows from mobile inputs"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Build via Bash",
+    "language": "bash",
+    "code": "git clone https://github.com/ccch1mneyyy/dsh-Go.git && cd dsh-Go"
+  },
+  "openSourceAlternative": {
+    "name": "Aider",
+    "repoUrl": "https://github.com/Aider-AI/aider",
+    "license": "Apache-2.0",
+    "whyChoose": "Aider is the industry-standard terminal-based AI coding assistant supporting multiple advanced LLMs with deep git integration.",
+    "costSavings": "Free and open-source, eliminating commercial per-seat licensing fees for AI coding assistants."
+  },
+  "health": {
+    "score": 100,
+    "stars": 51906,
+    "forks": 2166,
+    "openIssues": 1553,
+    "license": "AGPL-3.0",
+    "lastUpdated": "2026-12-14T01:32:53Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:33:59.613Z",
+  "updatedAt": "2026-12-14T01:33:59.613Z"
+}

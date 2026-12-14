@@ -1,0 +1,57 @@
+{
+  "slug": "codewhale",
+  "name": "Codewhale",
+  "tagline": "Open-source Rust coding agent for terminal, web, and desktop with multi-agent fleets.",
+  "summary": "Codewhale is a versatile open-source coding agent built in Rust that operates across terminal, web, and desktop environments. It supports any underlying LLM, coordinates multi-agent fleets, integrates MCP plugins, and provides secure OS sandboxing with verifiable session receipts.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://codewhale.net/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/codewhale-hq/Codewhale",
+  "imageUrl": "https://opengraph.githubassets.com/1/codewhale-hq/Codewhale",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/326694313?v=4",
+  "tags": [
+    "rust",
+    "coding-agent",
+    "ai-agent",
+    "cli",
+    "agent-orchestration"
+  ],
+  "pros": [
+    "Built in Rust for high performance and low resource overhead",
+    "Supports multi-agent fleets and custom LLM backends",
+    "Secure OS sandboxing and detailed session receipts for auditability"
+  ],
+  "cons": [
+    "Steeper learning curve for configuring multi-agent fleets",
+    "Requires manual API key management for proprietary LLMs"
+  ],
+  "useCases": [
+    "Automating complex refactoring tasks across large codebases",
+    "Running isolated coding agent workflows in sandboxed environments",
+    "Building custom developer tooling using MCP plugins and CLI integration"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via Cargo",
+    "language": "bash",
+    "code": "cargo install codewhale"
+  },
+  "openSourceAlternative": {
+    "name": "Aider",
+    "repoUrl": "https://github.com/Aider-AI/aider",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose Codewhale for its multi-language desktop/web/CLI architecture, Rust performance, and native OS sandboxing compared to Aider's Python-centric terminal approach.",
+    "costSavings": "100% free and open-source, saving hundreds of dollars per developer annually compared to proprietary AI coding suites."
+  },
+  "health": {
+    "score": 100,
+    "stars": 41254,
+    "forks": 3589,
+    "openIssues": 89,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T22:57:11Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:34:24.904Z",
+  "updatedAt": "2026-12-14T01:34:24.904Z"
+}

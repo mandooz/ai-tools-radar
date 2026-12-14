@@ -1,0 +1,57 @@
+{
+  "slug": "oh-my-pi",
+  "name": "oh-my-pi",
+  "tagline": "A powerful CLI-based AI coding agent with the IDE deeply wired in.",
+  "summary": "oh-my-pi is an advanced AI coding assistant designed to bridge the gap between terminal environments and modern IDE workflows. Built by Stencil Labs using Bun and Anthropic Claude models, it acts as an autonomous coding agent directly inside your development ecosystem.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://omp.sh",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/can1357/oh-my-pi",
+  "imageUrl": "https://opengraph.githubassets.com/1/can1357/oh-my-pi",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11807264?v=4",
+  "tags": [
+    "ai-agent",
+    "ai-coding-agent",
+    "anthropic",
+    "bun",
+    "claude"
+  ],
+  "pros": [
+    "Deeply integrates IDE capabilities with a terminal workflow",
+    "Powered by advanced Anthropic Claude models for high code quality",
+    "Fast execution performance built on the Bun runtime"
+  ],
+  "cons": [
+    "Requires an external API key from Anthropic to function",
+    "Primarily tailored for CLI and power users"
+  ],
+  "useCases": [
+    "Refactoring large legacy codebases directly from the terminal",
+    "Automating multi-step feature implementation tasks",
+    "Debugging complex stack traces with contextual IDE awareness"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and Run via Bun",
+    "language": "bash",
+    "code": "git clone https://github.com/can1357/oh-my-pi.git && cd oh-my-pi && bun install && bun start"
+  },
+  "openSourceAlternative": {
+    "name": "Aider",
+    "repoUrl": "https://github.com/paul-gauthier/aider",
+    "license": "Apache-2.0",
+    "whyChoose": "Aider provides robust git integration and multi-file editing directly in the terminal, making it a mature alternative for AI pair programming.",
+    "costSavings": "Free and open-source, allowing users to pay only for their underlying LLM API usage."
+  },
+  "health": {
+    "score": 100,
+    "stars": 41097,
+    "forks": 4872,
+    "openIssues": 1480,
+    "license": "MIT",
+    "lastUpdated": "2026-12-14T00:24:10Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:34:36.989Z",
+  "updatedAt": "2026-12-14T01:34:36.989Z"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "learn-claude-code",
+  "name": "learn-claude-code",
+  "tagline": "Build your own nano Claude Code-like AI agent harness from scratch using Bash.",
+  "summary": "learn-claude-code is an educational repository designed to demystify AI agent harnesses. Built entirely from the ground up using Bash, it provides developers with a clear, minimal implementation of how coding agents interact with system environments.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://learn.shareai.run",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/shareAI-lab/learn-claude-code",
+  "imageUrl": "https://opengraph.githubassets.com/1/shareAI-lab/learn-claude-code",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/189210346?v=4",
+  "tags": [
+    "agent",
+    "agent-development",
+    "ai-agent",
+    "claude",
+    "claude-code"
+  ],
+  "pros": [
+    "Zero heavy dependencies, relying purely on Bash scripts",
+    "Extremely transparent implementation for learning core agent concepts",
+    "Lightweight and runs on almost any Unix-like system"
+  ],
+  "cons": [
+    "Lacks advanced error recovery and complex state management",
+    "Not intended for production enterprise workflows"
+  ],
+  "useCases": [
+    "Learning the internal mechanics of CLI-based AI coding agents",
+    "Prototyping custom lightweight workflow automation scripts",
+    "Teaching AI agent architecture workshops and tutorials"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run",
+    "language": "bash",
+    "code": "git clone https://github.com/shareAI-lab/learn-claude-code.git && cd learn-claude-code && ./run.sh"
+  },
+  "openSourceAlternative": {
+    "name": "Aider",
+    "repoUrl": "https://github.com/Aider-AI/aider",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose Aider if you need a production-ready, feature-rich terminal pair programming tool with deep git integration.",
+    "costSavings": "Free and open source, saving hundreds in subscription costs compared to proprietary CLI tools."
+  },
+  "health": {
+    "score": 95,
+    "stars": 81643,
+    "forks": 12979,
+    "openIssues": 117,
+    "license": "MIT",
+    "lastUpdated": "2026-11-15T13:41:46Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:33:40.653Z",
+  "updatedAt": "2026-12-14T01:33:40.653Z"
+}

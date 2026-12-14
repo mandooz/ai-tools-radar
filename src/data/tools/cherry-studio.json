@@ -1,0 +1,57 @@
+{
+  "slug": "cherry-studio",
+  "name": "Cherry Studio",
+  "tagline": "Your all-in-one desktop AI workspace for models, agents, and productivity.",
+  "summary": "Cherry Studio is a feature-rich desktop client designed to manage multiple AI models and specialized agents in a unified interface. It empowers users to seamlessly switch between different LLM providers, build agentic workflows, and enhance daily productivity without relying on browser-based tools.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://cherryai.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/CherryHQ/cherry-studio",
+  "imageUrl": "https://opengraph.githubassets.com/1/CherryHQ/cherry-studio",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4",
+  "tags": [
+    "ai-workspace",
+    "ai-agents",
+    "desktop-app",
+    "llm-client",
+    "productivity"
+  ],
+  "pros": [
+    "Supports multiple LLM providers and models under a single interface",
+    "Built-in agentic workspace for managing autonomous tasks",
+    "Clean, native desktop application experience for cross-platform usage"
+  ],
+  "cons": [
+    "Lacks extensive cloud-sync features out of the box",
+    "Can consume significant local system memory when running heavy models or multiple agents"
+  ],
+  "useCases": [
+    "Switching between various commercial and open-source LLMs for writing and coding",
+    "Managing local AI agents with specialized skills for automated task execution",
+    "Organizing prompt engineering research and development in a dedicated desktop space"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via Homebrew",
+    "language": "bash",
+    "code": "brew install --cask cherry-studio"
+  },
+  "openSourceAlternative": {
+    "name": "LibreChat",
+    "repoUrl": "https://github.com/danny-avila/LibreChat",
+    "license": "MIT",
+    "whyChoose": "Choose LibreChat if you prefer a self-hosted web UI with robust multi-user authentication, whereas Cherry Studio is ideal for a local, desktop-first app experience.",
+    "costSavings": "Both are completely free and open source, eliminating commercial desktop license fees."
+  },
+  "health": {
+    "score": 100,
+    "stars": 54400,
+    "forks": 5382,
+    "openIssues": 3725,
+    "license": "AGPL-3.0",
+    "lastUpdated": "2026-12-14T01:16:46Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:36:27.519Z",
+  "updatedAt": "2026-12-14T01:36:27.519Z"
+}

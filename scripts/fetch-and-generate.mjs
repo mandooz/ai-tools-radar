@@ -65,13 +65,16 @@ async function getExistingSlugs() {
 }
 
 async function fetchTrendingGitHubAI() {
-  const fourteenDaysAgo = new Date(Date.now() - 14 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  const thirtyDaysAgo = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
   const queries = [
-    `topic:ai+pushed:>=${fourteenDaysAgo}+stars:>=200`,
-    `topic:llm+pushed:>=${fourteenDaysAgo}+stars:>=200`,
-    `topic:ai-agent+pushed:>=${fourteenDaysAgo}+stars:>=150`,
-    `topic:rag+pushed:>=${fourteenDaysAgo}+stars:>=150`,
-    `topic:generative-ai+pushed:>=${fourteenDaysAgo}+stars:>=200`,
+    `topic:ai+pushed:>=${thirtyDaysAgo}+stars:>=200`,
+    `topic:llm+pushed:>=${thirtyDaysAgo}+stars:>=200`,
+    `topic:ai-agent+pushed:>=${thirtyDaysAgo}+stars:>=150`,
+    `topic:rag+pushed:>=${thirtyDaysAgo}+stars:>=150`,
+    `topic:generative-ai+pushed:>=${thirtyDaysAgo}+stars:>=200`,
+    `topic:computer-vision+pushed:>=${thirtyDaysAgo}+stars:>=250`,
+    `topic:voice-ai+pushed:>=${thirtyDaysAgo}+stars:>=100`,
+    `topic:mcp+pushed:>=${thirtyDaysAgo}+stars:>=100`,
   ];
   const headers = {
     Accept: 'application/vnd.github+json',
@@ -116,6 +119,8 @@ async function fetchTrendingGitHubAI() {
         officialUrl: repo.homepage && repo.homepage.startsWith('http') ? repo.homepage : repo.html_url,
         sourcePlatform: 'GitHub',
         sourceUrl: repo.html_url,
+        imageUrl: `https://opengraph.githubassets.com/1/${repo.full_name}`,
+        avatarUrl: repo.owner?.avatar_url || `https://github.com/${repo.owner?.login}.png?size=96`,
         topics: (repo.topics || []).slice(0, 6),
         health: {
           score,
@@ -229,15 +234,25 @@ Provide:
 - A practical quick-start CLI command, Python snippet, or prompt
 - A real well-known open-source alternative on GitHub with valid https://github.com/... URL`;
 
-  const response = await ai.models.generateContent({
-    model: GEMINI_MODEL,
-    contents: prompt,
-    config: {
-      responseMimeType: 'application/json',
-      responseSchema: toolAnalysisSchema,
-      temperature: 0.3,
-    },
-  });
+  let response;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      response = await ai.models.generateContent({
+        model: GEMINI_MODEL,
+        contents: prompt,
+        config: {
+          responseMimeType: 'application/json',
+          responseSchema: toolAnalysisSchema,
+          temperature: 0.3,
+        },
+      });
+      break;
+    } catch (err) {
+      if (attempt === 3) throw err;
+      console.warn(`Retry ${attempt} for ${candidate.rawName} after error: ${err.message}`);
+      await sleep(3000 * attempt);
+    }
+  }
 
   const parsed = JSON.parse(response.text);
   const now = new Date().toISOString();
@@ -252,6 +267,8 @@ Provide:
     officialUrl: candidate.officialUrl,
     sourcePlatform: candidate.sourcePlatform,
     sourceUrl: candidate.sourceUrl,
+    imageUrl: candidate.imageUrl,
+    avatarUrl: candidate.avatarUrl,
     tags: parsed.tags.slice(0, 5).map((t) => slugify(t)).filter(Boolean),
     pros: parsed.pros.slice(0, 3),
     cons: parsed.cons.slice(0, 3),
@@ -316,7 +333,7 @@ async function main() {
       );
       created++;
       // Polite delay to stay well within Gemini Free Tier RPM limits
-      await sleep(4500);
+      await sleep(2500);
     } catch (err) {
       console.error(`Failed to enrich ${candidate.rawName}:`, err.message);
     }

@@ -1,0 +1,57 @@
+{
+  "slug": "siyuan",
+  "name": "SiYuan",
+  "tagline": "An open-source, local-first knowledge workspace designed for human-AI agent collaboration.",
+  "summary": "SiYuan is a privacy-first, self-hosted knowledge management application that natively supports block-level references and Markdown. It integrates advanced AI agent capabilities to help users organize information, generate insights, and automate note-taking workflows entirely on their own infrastructure.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://b3log.org/siyuan",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/siyuan-note/siyuan",
+  "imageUrl": "https://opengraph.githubassets.com/1/siyuan-note/siyuan",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/70468694?v=4",
+  "tags": [
+    "knowledge-base",
+    "local-first",
+    "markdown",
+    "ai-agent",
+    "mcp"
+  ],
+  "pros": [
+    "Complete data privacy with self-hosted, local-first architecture",
+    "Robust native support for block-level referencing and Markdown",
+    "Built-in agentic AI capabilities for intelligent knowledge retrieval"
+  ],
+  "cons": [
+    "Requires technical setup and maintenance for self-hosting",
+    "Smaller ecosystem of plugins and themes compared to commercial alternatives"
+  ],
+  "useCases": [
+    "Building a personal second brain with local Markdown files",
+    "Collaborating with local AI agents for research and summarization",
+    "Managing team documentation securely on private servers"
+  ],
+  "quickStartPrompt": {
+    "title": "Run with Docker Compose",
+    "language": "bash",
+    "code": "docker run -v $(pwd)/siyuan:/siyuan -p 6806:6806 b3log/siyuan --workspace=/siyuan/"
+  },
+  "openSourceAlternative": {
+    "name": "Logseq",
+    "repoUrl": "https://github.com/logseq/logseq",
+    "license": "AGPL-3.0",
+    "whyChoose": "Choose SiYuan over Logseq if you need a fully self-hosted solution with native built-in AI agent collaboration and robust server synchronization out of the box.",
+    "costSavings": "Free and open-source, saving $100+ annually on proprietary cloud-based note-taking and AI subscription services."
+  },
+  "health": {
+    "score": 100,
+    "stars": 47681,
+    "forks": 3155,
+    "openIssues": 5,
+    "license": "AGPL-3.0",
+    "lastUpdated": "2026-12-14T01:32:25Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:34:12.082Z",
+  "updatedAt": "2026-12-14T01:34:12.082Z"
+}

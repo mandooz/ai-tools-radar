@@ -1,0 +1,57 @@
+{
+  "slug": "vibe-trading",
+  "name": "Vibe-Trading",
+  "tagline": "Your personal AI trading agent for algorithmic strategies and backtesting.",
+  "summary": "Vibe-Trading is an open-source AI agent designed to streamline financial trading workflows. It leverages large language models to assist developers and traders with algorithmic trading, comprehensive backtesting, and fintech integrations.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://vibetrading.wiki/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/HKUDS/Vibe-Trading",
+  "imageUrl": "https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
+  "tags": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech",
+    "llm"
+  ],
+  "pros": [
+    "Integrates advanced LLMs for strategy development",
+    "Automates algorithmic trading workflows and backtesting",
+    "Open-source and customizable for developers"
+  ],
+  "cons": [
+    "Requires financial market knowledge to configure safely",
+    "Risk of financial loss if strategies are deployed without rigorous testing"
+  ],
+  "useCases": [
+    "Developing and backtesting algorithmic trading strategies",
+    "Automating financial market data analysis using AI agents",
+    "Building custom fintech applications powered by LLMs"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Install",
+    "language": "bash",
+    "code": "git clone https://github.com/HKUDS/Vibe-Trading.git && cd Vibe-Trading && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "Freqtrade",
+    "repoUrl": "https://github.com/freqtrade/freqtrade",
+    "license": "GPL-3.0",
+    "whyChoose": "Choose Freqtrade if you need a battle-tested, highly robust crypto trading bot with extensive exchange support, whereas Vibe-Trading is ideal for LLM-driven agent workflows.",
+    "costSavings": "Free and open-source, eliminating expensive proprietary trading bot subscriptions."
+  },
+  "health": {
+    "score": 100,
+    "stars": 40043,
+    "forks": 6499,
+    "openIssues": 30,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T14:59:17Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:34:48.316Z",
+  "updatedAt": "2026-12-14T01:34:48.316Z"
+}

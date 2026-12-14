@@ -10,6 +10,7 @@ export default defineConfig({
   trailingSlash: 'never',
   integrations: [
     sitemap({
+      filter: (page) => !page.includes('/admin') && !page.includes('/stats'),
       changefreq: 'daily',
       priority: 0.7,
       lastmod: new Date(),

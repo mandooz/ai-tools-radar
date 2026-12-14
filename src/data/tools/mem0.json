@@ -1,0 +1,57 @@
+{
+  "slug": "mem0",
+  "name": "mem0",
+  "tagline": "The Memory Layer for AI Agents, providing drop-in persistent context for production apps.",
+  "summary": "mem0 is an intelligent memory infrastructure designed specifically for AI agents and applications, enabling persistent context across user interactions. It automatically extracts, updates, and retrieves relevant memories to ensure highly personalized and consistent AI behavior in production environments.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://mem0.ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/mem0ai/mem0",
+  "imageUrl": "https://opengraph.githubassets.com/1/mem0ai/mem0",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/137054526?v=4",
+  "tags": [
+    "agentic-memory",
+    "ai-agents",
+    "context-management",
+    "python",
+    "persistence"
+  ],
+  "pros": [
+    "Provides seamless persistent memory across multiple user sessions",
+    "Reduces prompt bloat by intelligently retrieving only relevant context",
+    "Easy drop-in integration for existing LLM applications and frameworks"
+  ],
+  "cons": [
+    "Requires careful tuning of retrieval thresholds to avoid hallucinations",
+    "External vector store dependencies add architectural complexity"
+  ],
+  "useCases": [
+    "Building personalized AI chat assistants that remember user preferences",
+    "Enhancing autonomous multi-agent workflows with shared context",
+    "Maintaining long-term user history in customer support agents"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and initialize mem0 in Python",
+    "language": "python",
+    "code": "from mem0 import Memory\nm = Memory()\nm.add(\"Likes to hike and code in Python\", user_id=\"alice\")\nprint(m.get_all(user_id=\"alice\"))"
+  },
+  "openSourceAlternative": {
+    "name": "LangChain Memory",
+    "repoUrl": "https://github.com/langchain-ai/langchain",
+    "license": "MIT",
+    "whyChoose": "mem0 provides a dedicated, purpose-built memory layer with advanced user-specific context extraction out-of-the-box, whereas LangChain Memory is a broader framework component that often requires extensive custom implementation for robust long-term persistence.",
+    "costSavings": "Using open-source mem0 eliminates the need to build and maintain a custom memory database layer from scratch, reducing engineering hours and cutting down on redundant LLM token costs by fetching only targeted context."
+  },
+  "health": {
+    "score": 100,
+    "stars": 70443,
+    "forks": 8419,
+    "openIssues": 1184,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-11T12:50:25Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:36:01.205Z",
+  "updatedAt": "2026-12-14T01:36:01.205Z"
+}

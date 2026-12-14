@@ -1,0 +1,57 @@
+{
+  "slug": "daily-stock-analysis",
+  "name": "daily_stock_analysis",
+  "tagline": "LLM-powered multi-market stock analysis system with automated insights and notifications.",
+  "summary": "Daily Stock Analysis is an open-source, LLM-driven platform designed to monitor multi-market equities using real-time news and multi-source market data. It features an integrated decision dashboard and automated notification push, allowing quantitative traders and investors to run scheduled analyses at zero cost.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://dsa.zhulinsen.tech",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/ZhuLinsen/daily_stock_analysis",
+  "imageUrl": "https://opengraph.githubassets.com/1/ZhuLinsen/daily_stock_analysis",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/42829555?v=4",
+  "tags": [
+    "a-stock",
+    "ai-agent",
+    "aigc",
+    "llm",
+    "quant"
+  ],
+  "pros": [
+    "Supports multi-market equities and real-time news aggregation",
+    "Automated scheduling allows zero-cost recurring runs",
+    "Comprehensive decision dashboard with instant notifications"
+  ],
+  "cons": [
+    "Relies on external LLM and market data API stability",
+    "Requires technical configuration to set up automated pipelines"
+  ],
+  "useCases": [
+    "Automated daily market research and stock sentiment summaries",
+    "Quantitative finance screening using LLM-driven insights",
+    "Real-time news monitoring and custom notification triggers"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Install Dependencies",
+    "language": "bash",
+    "code": "git clone https://github.com/ZhuLinsen/daily_stock_analysis.git && cd daily_stock_analysis && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "OpenBB",
+    "repoUrl": "https://github.com/OpenBB-finance/OpenBBTerminal",
+    "license": "MIT",
+    "whyChoose": "Choose daily_stock_analysis if you specifically want an autonomous LLM agent workflow for daily stock summaries and push notifications, whereas OpenBB provides a massive institutional-grade financial data terminal.",
+    "costSavings": "Both are free and open-source, but daily_stock_analysis specifically minimizes infrastructure costs by leveraging scheduled lightweight scripts."
+  },
+  "health": {
+    "score": 100,
+    "stars": 77294,
+    "forks": 60007,
+    "openIssues": 45,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T15:44:59Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:33:46.948Z",
+  "updatedAt": "2026-12-14T01:33:46.948Z"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "hello-agents",
+  "name": "hello-agents",
+  "tagline": "A comprehensive open-source tutorial and guide for building LLM-based intelligent agents from scratch.",
+  "summary": "Hello-Agents is an educational project designed to demystify the architecture and implementation of modern AI agents. Through clear documentation and hands-on code, it guides developers from foundational concepts like tool use and memory to advanced orchestration patterns involving RAG and multi-agent systems.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://hello-agents.datawhale.cc",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/datawhalechina/hello-agents",
+  "imageUrl": "https://opengraph.githubassets.com/1/datawhalechina/hello-agents",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/46047812?v=4",
+  "tags": [
+    "agents",
+    "llm",
+    "rag",
+    "tutorial",
+    "artificial-intelligence"
+  ],
+  "pros": [
+    "Comprehensive step-by-step curriculum from basic to advanced agent design",
+    "Clear Python implementations that are easy to read and extend",
+    "Active community support and regular updates matching the latest LLM trends"
+  ],
+  "cons": [
+    "Documentation and main materials are primarily in Chinese",
+    "Designed mainly for learning and prototyping rather than production-ready deployment"
+  ],
+  "useCases": [
+    "Learning the core design patterns behind autonomous LLM agents",
+    "Building custom tool-use and retrieval-augmented generation pipelines",
+    "Experimenting with multi-agent orchestration frameworks"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and explore the repository",
+    "language": "bash",
+    "code": "git clone https://github.com/datawhalechina/hello-agents.git && cd hello-agents"
+  },
+  "openSourceAlternative": {
+    "name": "LangChain",
+    "repoUrl": "https://github.com/langchain-ai/langchain",
+    "license": "MIT License",
+    "whyChoose": "Choose hello-agents for a guided, educational walkthrough on how agents work under the hood, whereas LangChain is a heavier production-grade framework.",
+    "costSavings": "Both are completely free and open-source, resulting in zero licensing costs while saving weeks of research time."
+  },
+  "health": {
+    "score": 90,
+    "stars": 89859,
+    "forks": 11223,
+    "openIssues": 201,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-07T04:14:19Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:35:25.181Z",
+  "updatedAt": "2026-12-14T01:35:25.181Z"
+}

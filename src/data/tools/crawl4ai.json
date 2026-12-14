@@ -1,0 +1,57 @@
+{
+  "slug": "crawl4ai",
+  "name": "Crawl4AI",
+  "tagline": "Open-source web crawler and data extraction engine optimized for AI agents.",
+  "summary": "Crawl4AI is an open-source web scraping and data extraction tool specifically designed to feed clean data into LLMs and AI agents. It provides a fully self-hostable Apache-2.0 architecture alongside a managed cloud API option with free monthly credits. Developers can easily extract structured content from complex websites without dealing with boilerplate scraping logic.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://crawl4ai.com/signin/?ref=github-about",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/unclecode/crawl4ai",
+  "imageUrl": "https://opengraph.githubassets.com/1/unclecode/crawl4ai",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/12494079?v=4",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "crawler",
+    "data-extraction",
+    "llm"
+  ],
+  "pros": [
+    "Fully open source under the Apache-2.0 license with self-hosting capabilities",
+    "Designed specifically for LLMs and AI agents with clean output formatting",
+    "Offers a free cloud tier with 1,000 credits per month without requiring a credit card"
+  ],
+  "cons": [
+    "Self-hosting complex scraping pipelines requires managing infrastructure and proxies",
+    "Web structures change frequently, requiring regular maintenance of extraction selectors"
+  ],
+  "useCases": [
+    "Feeding real-time web data into RAG pipelines and knowledge bases",
+    "Automating competitive intelligence gathering and market research for AI workflows",
+    "Extracting clean documentation and articles for LLM fine-tuning or context windows"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and Run via Python",
+    "language": "python",
+    "code": "import asyncio\nfrom crawl4ai import WebCrawler\n\nasync def main():\n    crawler = WebCrawler()\n    crawler.warmup()\n    result = crawler.run(url=\"https://example.com\")\n    print(result.cleaned_html)\n\nasyncio.run(main())"
+  },
+  "openSourceAlternative": {
+    "name": "Firecrawl",
+    "repoUrl": "https://github.com/mendableai/firecrawl",
+    "license": "AGPL-3.0",
+    "whyChoose": "Choose Firecrawl if you want a robust managed service with extensive developer tooling for turning entire websites into markdown for LLMs, though Crawl4AI offers deep Apache-2.0 flexibility for self-hosters.",
+    "costSavings": "Self-hosting Crawl4AI eliminates recurring cloud subscription costs associated with proprietary web scraping APIs, saving hundreds of dollars per month at scale."
+  },
+  "health": {
+    "score": 95,
+    "stars": 88952,
+    "forks": 9315,
+    "openIssues": 413,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-11-30T11:27:36Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:35:52.668Z",
+  "updatedAt": "2026-12-14T01:35:52.668Z"
+}

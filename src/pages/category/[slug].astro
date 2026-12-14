@@ -1,8 +1,9 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ToolCard from '@/components/ToolCard.astro';
+import ShareBar from '@/components/ShareBar.astro';
 import AdSlot from '@/components/AdSlot.astro';
-import { CATEGORIES } from '@/config/site';
+import { CATEGORIES, SITE_CONFIG } from '@/config/site';
 import { getToolsByCategory } from '@/lib/tools';
 
 export function getStaticPaths() {
@@ -25,19 +26,27 @@ const tools = getToolsByCategory(category.slug);
     <a href="/">Home</a> / <span>{category.name}</span>
   </nav>
 
-  <section class="hero" style="padding-top: 1rem;">
+  <section class="hero-stage" style="padding: 2.2rem 1.25rem;">
+    <span class="hero-badge">{category.icon} Category Directory</span>
     <h1>{category.name}</h1>
     <p>{category.description}</p>
+    <div style="max-width:720px; margin:0 auto;">
+      <ShareBar
+        title={`${category.name} — ${SITE_CONFIG.name}`}
+        url={`${SITE_CONFIG.url}/category/${category.slug}`}
+      />
+    </div>
   </section>
 
-  <nav class="cat-pills" aria-label="Categories">
-    <a href="/" class="pill">All Tools</a>
+  <nav class="cat-tabs" style="margin-bottom:1.5rem;" aria-label="Categories">
+    <a href="/" class="tab-btn" style="text-decoration:none;">All Tools</a>
     {CATEGORIES.map((cat) => (
       <a
         href={`/category/${cat.slug}`}
-        class={`pill ${cat.slug === category.slug ? 'active' : ''}`}
+        class={`tab-btn ${cat.slug === category.slug ? 'active' : ''}`}
+        style="text-decoration:none;"
       >
-        {cat.name}
+        {cat.icon} {cat.name}
       </a>
     ))}
   </nav>

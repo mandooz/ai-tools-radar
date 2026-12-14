@@ -1,0 +1,57 @@
+{
+  "slug": "claude-mem",
+  "name": "claude-mem",
+  "tagline": "Persistent AI memory across sessions to keep your coding agents fully contextual.",
+  "summary": "claude-mem captures all actions performed by your AI coding agents during a session, compresses the data using AI, and automatically injects relevant historical context back into future sessions. It supports major development assistants like Claude Code, OpenClaw, and GitHub Copilot to eliminate repetitive onboarding and context loss.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://claude-mem.ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/thedotmack/claude-mem",
+  "imageUrl": "https://opengraph.githubassets.com/1/thedotmack/claude-mem",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/683968?v=4",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "ai-memory",
+    "anthropic",
+    "chromadb"
+  ],
+  "pros": [
+    "Seamlessly retains context across multiple independent AI agent sessions",
+    "Reduces prompt repetition by automatically injecting relevant historical data",
+    "Compatible with a wide variety of popular CLI coding agents and extensions"
+  ],
+  "cons": [
+    "Requires local vector storage setup and configuration",
+    "AI compression steps can occasionally drop nuanced edge-case instructions"
+  ],
+  "useCases": [
+    "Maintaining long-term architecture decisions across multi-day coding sprints",
+    "Resuming complex debugging tasks after closing and reopening your terminal",
+    "Sharing contextual memory profiles across different developer agent tools"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via GitHub Repository",
+    "language": "bash",
+    "code": "git clone https://github.com/thedotmack/claude-mem.git && cd claude-mem && npm install"
+  },
+  "openSourceAlternative": {
+    "name": "MemGPT",
+    "repoUrl": "https://github.com/cpacker/MemGPT",
+    "license": "Apache-2.0",
+    "whyChoose": "MemGPT offers a comprehensive OS-like memory management framework for LLMs, making it ideal if you need fine-grained control over hierarchical memory tiers.",
+    "costSavings": "Being fully open-source, MemGPT saves developers thousands in commercial agent memory APIs while delivering advanced state management out of the box."
+  },
+  "health": {
+    "score": 100,
+    "stars": 122818,
+    "forks": 10747,
+    "openIssues": 86,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-14T01:30:03Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:35:02.563Z",
+  "updatedAt": "2026-12-14T01:35:02.563Z"
+}

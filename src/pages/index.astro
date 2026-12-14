@@ -1,16 +1,20 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ToolCard from '@/components/ToolCard.astro';
+import ShareBar from '@/components/ShareBar.astro';
 import AdSlot from '@/components/AdSlot.astro';
 import { getAllTools } from '@/lib/tools';
+import { getToolImages } from '@/lib/media';
 import { SITE_CONFIG, CATEGORIES } from '@/config/site';
 
 const tools = getAllTools();
-const totalStars = tools.reduce((acc, t) => acc + (t.health.stars || 0), 0);
-const avgHealth = tools.length
-  ? Math.round(tools.reduce((acc, t) => acc + t.health.score, 0) / tools.length)
-  : 0;
-const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source')).length;
+const topTrending = [...tools].sort((a, b) => (b.health.stars || 0) - (a.health.stars || 0)).slice(0, 3);
+const topOpenSource = tools
+  .filter((t) => t.pricingModel.includes('Open Source'))
+  .sort((a, b) => b.health.score - a.health.score || (b.health.stars || 0) - (a.health.stars || 0))
+  .slice(0, 3);
+const altShowcase = tools.filter((t) => Boolean(t.openSourceAlternative)).slice(0, 4);
+
 const finderTools = tools.map((t) => ({
   slug: t.slug,
   name: t.name,
@@ -20,52 +24,184 @@ const finderTools = tools.map((t) => ({
   score: t.health.score,
   stars: t.health.stars || 0,
 }));
+
+const ecosystems = [
+  'GitHub Open Source',
+  'HuggingFace Models',
+  'Ollama Local LLMs',
+  'n8n Workflows',
+  'Dify Agents',
+  'ComfyUI Studio',
+  'LangChain',
+  'Docker Containers',
+  'PyTorch',
+  'Open WebUI',
+];
 ---
 
 <BaseLayout title={SITE_CONFIG.name} description={SITE_CONFIG.description} canonicalPath="/">
-  <section class="hero-3d">
-    <canvas id="hero-canvas" aria-hidden="true"></canvas>
-    <div class="hero-content">
-      <span class="hero-badge">
-        <span class="live-dot" aria-hidden="true"></span>
-        <span data-i18n="hero_badge">Live 3D AI Radar · Updated Daily</span>
-      </span>
-      <h1 data-i18n="hero_title">Discover Verified AI Tools &amp; Open-Source Alternatives</h1>
-      <p data-i18n="hero_sub">
-        Every tool includes an objective <strong>Project Health Score</strong>, free
-        open-source alternatives, and copy-ready quick-start prompts.
-      </p>
+  <!-- Cinematic Full-Bleed Visual Hero + Floating Dock -->
+  <section class="hero-stage">
+    <span class="hero-badge">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span data-i18n="hero_badge">Live AI Radar · Updated Daily via Official APIs</span>
+    </span>
+    <h1>
+      <span data-i18n="hero_title_1">Discover, Compare &amp; Self-Host</span>
+      <span class="hero-highlight" data-i18n="hero_title_hi">The Best AI Stack</span>
+    </h1>
+    <p data-i18n="hero_sub">
+      Objective Project Health Scores, visual previews, free open-source alternatives, and copy-ready prompts.
+    </p>
 
-      <div class="hero-stats">
-        <div class="stat-glass">
-          <span class="stat-val">{tools.length}</span>
-          <span class="stat-lbl" data-i18n="stat_tools">Indexed Tools</span>
+    <div class="hero-dock">
+      <div class="dock-top">
+        <div class="dock-tabs">
+          <button type="button" class="dock-tab active" data-dock-tab="trending" data-i18n="dock_featured">
+            🔥 Trending Picks
+          </button>
+          <button type="button" class="dock-tab" data-dock-tab="opensource" data-i18n="dock_opensource">
+            🏆 Top Free
+          </button>
         </div>
-        <div class="stat-glass">
-          <span class="stat-val">{avgHealth}/100</span>
-          <span class="stat-lbl" data-i18n="stat_health">Avg Health Score</span>
-        </div>
-        <div class="stat-glass">
-          <span class="stat-val">{openSourceCount}</span>
-          <span class="stat-lbl" data-i18n="stat_os">100% Open Source</span>
-        </div>
-        <div class="stat-glass">
-          <span class="stat-val">{(totalStars / 1000).toFixed(0)}K+</span>
-          <span class="stat-lbl" data-i18n="stat_stars">Combined Stars</span>
-        </div>
+        <span style="font-size:0.78rem; color:#94a3b8; font-weight:700;">
+          {tools.length} Verified Tools Indexed
+        </span>
+      </div>
+
+      <div class="dock-search-row">
+        <input
+          id="dock-search"
+          type="search"
+          class="dock-input"
+          placeholder="Search 50+ AI tools, agents, LLMs, or tags..."
+          aria-label="Search AI tools"
+        />
+      </div>
+
+      <div class="dock-preview-grid" id="dock-panel-trending">
+        {topTrending.map((t) => {
+          const { coverUrl } = getToolImages(t);
+          return (
+            <a href={`/tool/${t.slug}`} class="dock-mini-card">
+              <img
+                src={coverUrl}
+                alt={t.name}
+                loading="eager"
+                onerror="this.onerror=null;this.src='/images/card-fallback.jpg';"
+              />
+              <div class="dock-mini-overlay">
+                <span>{t.name}</span>
+                <span class="health-badge health-high">{t.health.score}/100</span>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+
+      <div class="dock-preview-grid" id="dock-panel-opensource" style="display:none;">
+        {topOpenSource.map((t) => {
+          const { coverUrl } = getToolImages(t);
+          return (
+            <a href={`/tool/${t.slug}`} class="dock-mini-card">
+              <img
+                src={coverUrl}
+                alt={t.name}
+                loading="lazy"
+                onerror="this.onerror=null;this.src='/images/card-fallback.jpg';"
+              />
+              <div class="dock-mini-overlay">
+                <span>{t.name}</span>
+                <span class="health-badge health-high">{t.health.score}/100</span>
+              </div>
+            </a>
+          );
+        })}
       </div>
     </div>
   </section>
 
+  <!-- Ecosystem Marquee Strip (Artlist style) -->
+  <section class="marquee-section" aria-label="Tracked Ecosystems">
+    <div class="marquee-label" data-i18n="marquee_lbl">
+      TRACKING LEADING OPEN-SOURCE ECOSYSTEMS &amp; AI FRAMEWORKS
+    </div>
+    <div class="marquee-track">
+      {[...ecosystems, ...ecosystems].map((name) => (
+        <div class="marquee-pill">{name}</div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Interactive Workspace Tabs & Controls -->
+  <div class="workspace-bar">
+    <div class="cat-tabs" role="tablist" aria-label="Category Tabs">
+      <button type="button" class="tab-btn active" data-cat-tab="all" data-i18n="tab_all">
+        All Tools
+      </button>
+      <button type="button" class="tab-btn" data-cat-tab="top" data-i18n="tab_top">
+        🔥 Top Rated
+      </button>
+      {CATEGORIES.map((cat) => (
+        <button
+          type="button"
+          class="tab-btn"
+          data-cat-tab={cat.slug}
+          data-en={`${cat.icon} ${cat.name}`}
+          data-ar={`${cat.icon} ${cat.nameAr}`}
+        >
+          {cat.icon} {cat.name}
+        </button>
+      ))}
+    </div>
+
+    <div class="filter-controls">
+      <select id="pricing-filter" class="select-input" aria-label="Filter by pricing">
+        <option value="all" data-i18n="pricing_all">All Pricing</option>
+        <option value="Open Source (Free)" data-i18n="pricing_os">Open Source (Free)</option>
+        <option value="Freemium" data-i18n="pricing_free">Freemium</option>
+        <option value="API Usage-Based" data-i18n="pricing_api">API Usage-Based</option>
+        <option value="Paid" data-i18n="pricing_paid">Paid</option>
+      </select>
+      <select id="sort-select" class="select-input" aria-label="Sort tools">
+        <option value="stars" data-i18n="sort_stars">Sort: Most Stars</option>
+        <option value="health" data-i18n="sort_health">Sort: Health Score</option>
+        <option value="newest" data-i18n="sort_newest">Sort: Newest</option>
+      </select>
+      <button type="button" id="saved-only-btn" class="icon-btn">
+        ★ <span data-i18n="saved_label">Saved</span> (<span id="saved-count">0</span>)
+      </button>
+    </div>
+  </div>
+
+  <AdSlot slot="inArticleNative" />
+
+  <section class="tools-grid" id="tools-grid" aria-label="AI Tools Directory">
+    {tools.map((tool) => (
+      <ToolCard tool={tool} />
+    ))}
+  </section>
+
+  <div id="load-more-wrap" style="text-align:center; margin-top:1.75rem;">
+    <button type="button" id="load-more-btn" class="btn btn-outline">
+      <span data-i18n="load_more">Show All Tools</span> ({tools.length})
+    </button>
+  </div>
+
+  <div id="empty-state" class="panel" style="display:none; text-align:center; margin-top:1.5rem;">
+    <h3 data-i18n="empty_title">No matching tools found</h3>
+    <p data-i18n="empty_sub">Try clearing your search query or switching filters.</p>
+  </div>
+
   <!-- Smart AI Stack Finder -->
   <section class="finder-card" aria-label="Smart AI Stack Finder">
-    <h2 style="margin:0 0 0.35rem; font-size:1.2rem;" data-i18n="finder_title">🧭 Smart AI Stack Finder</h2>
-    <p style="margin:0 0 0.85rem; color:var(--text-muted); font-size:0.9rem;" data-i18n="finder_sub">
+    <h2 style="margin:0 0 0.35rem; font-size:1.25rem;" data-i18n="finder_title">🧭 Smart AI Stack Finder</h2>
+    <p style="margin:0 0 0.9rem; color:var(--text-muted); font-size:0.9rem;" data-i18n="finder_sub">
       Pick your goal and budget to instantly get the top 3 verified AI tools.
     </p>
 
     <div style="font-size:0.82rem; font-weight:700; color:var(--text-muted);" data-i18n="finder_goal">1. Choose Goal:</div>
-    <div class="finder-chips" id="finder-goals">
+    <div class="finder-chips">
       {CATEGORIES.map((cat, idx) => (
         <button
           type="button"
@@ -93,58 +229,33 @@ const finderTools = tools.map((t) => ({
     <div id="finder-results" style="display:none; margin-top:1rem; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.85rem;"></div>
   </section>
 
-  <div class="toolbar">
-    <div class="search-wrap">
-      <input
-        id="tool-search"
-        type="search"
-        class="search-input"
-        placeholder="Search tools, models, tags (e.g. rag, agent, docker, llm)..."
-        aria-label="Search AI tools"
-      />
+  <!-- Free Open-Source Alternatives Showcase -->
+  <section class="panel" style="margin-top:2rem;">
+    <h2 data-i18n="alt_showcase_title">💸 Popular Paid vs Free Open-Source Alternatives</h2>
+    <div style="overflow-x:auto;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Tool</th>
+            <th>Open-Source Alternative</th>
+            <th>License</th>
+            <th>Compare Guide</th>
+          </tr>
+        </thead>
+        <tbody>
+          {altShowcase.map((t) => (
+            <tr>
+              <td><a href={`/tool/${t.slug}`}><strong>{t.name}</strong></a></td>
+              <td>{t.openSourceAlternative!.name}</td>
+              <td><span class="tag">{t.openSourceAlternative!.license}</span></td>
+              <td><a href={`/alternatives/${t.slug}`}>Compare →</a></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
-    <div class="filter-controls">
-      <select id="pricing-filter" class="select-input" aria-label="Filter by pricing">
-        <option value="all" data-i18n="pricing_all">All Pricing</option>
-        <option value="Open Source (Free)" data-i18n="pricing_os">Open Source (Free)</option>
-        <option value="Freemium" data-i18n="pricing_free">Freemium</option>
-        <option value="API Usage-Based" data-i18n="pricing_api">API Usage-Based</option>
-        <option value="Paid" data-i18n="pricing_paid">Paid</option>
-      </select>
-      <select id="sort-select" class="select-input" aria-label="Sort tools">
-        <option value="newest" data-i18n="sort_newest">Sort: Newest</option>
-        <option value="health" data-i18n="sort_health">Sort: Health Score</option>
-        <option value="stars" data-i18n="sort_stars">Sort: Most Stars</option>
-      </select>
-      <button type="button" id="saved-only-btn" class="icon-btn">
-        ★ <span data-i18n="saved_label">Saved</span> (<span id="saved-count">0</span>)
-      </button>
-    </div>
-  </div>
-
-  <nav class="cat-pills" aria-label="Filter by category">
-    <a href="/" class="pill active" data-en={`All (${tools.length})`} data-ar={`الكل (${tools.length})`}>
-      All ({tools.length})
-    </a>
-    {CATEGORIES.map((cat) => (
-      <a href={`/category/${cat.slug}`} class="pill" data-en={`${cat.icon} ${cat.name}`} data-ar={`${cat.icon} ${cat.nameAr}`}>
-        {cat.icon} {cat.name}
-      </a>
-    ))}
-  </nav>
-
-  <AdSlot slot="inArticleNative" />
-
-  <section class="tools-grid" id="tools-grid" aria-label="AI Tools Directory">
-    {tools.map((tool) => (
-      <ToolCard tool={tool} />
-    ))}
+    <ShareBar title={`${SITE_CONFIG.name} — Discover & Self-Host the Best AI Stack`} url={SITE_CONFIG.url} />
   </section>
-
-  <div id="empty-state" class="panel" style="display:none; text-align:center; margin-top:1.5rem;">
-    <h3 data-i18n="empty_title">No matching tools found</h3>
-    <p data-i18n="empty_sub">Try clearing your search query or switching filters.</p>
-  </div>
 
   <!-- Floating Comparison Bar -->
   <div id="compare-bar" class="compare-bar" role="region" aria-label="Tool Comparison">
@@ -153,8 +264,7 @@ const finderTools = tools.map((t) => ({
     <button type="button" id="compare-clear-btn" class="mini-btn">Clear</button>
   </div>
 
-  <!-- Comparison Modal -->
-  <dialog id="compare-modal" style="max-width:860px; width:92%; border-radius:18px; border:1px solid var(--border); background:var(--bg-card); color:var(--text); padding:1.5rem; backdrop-filter:blur(20px);">
+  <dialog id="compare-modal" class="search-modal" style="max-width:860px;">
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
       <h2 style="margin:0;">Side-by-Side Comparison</h2>
       <button type="button" id="compare-close-btn" class="icon-btn">✕</button>
@@ -163,7 +273,20 @@ const finderTools = tools.map((t) => ({
   </dialog>
 
   <script define:vars={{ finderTools }}>
-    // 0. Smart AI Stack Finder
+    // Dock Preview Tabs
+    document.querySelectorAll('[data-dock-tab]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-dock-tab]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const target = btn.dataset.dockTab;
+        const p1 = document.getElementById('dock-panel-trending');
+        const p2 = document.getElementById('dock-panel-opensource');
+        if (p1) p1.style.display = target === 'trending' ? 'grid' : 'none';
+        if (p2) p2.style.display = target === 'opensource' ? 'grid' : 'none';
+      });
+    });
+
+    // Smart AI Stack Finder
     let selectedGoal = 'agents-automation';
     let selectedBudget = 'open-source';
     const finderResults = document.getElementById('finder-results');
@@ -197,7 +320,7 @@ const finderTools = tools.map((t) => ({
         ? matches
             .map(
               (m) => `
-          <a href="/tool/${m.slug}" style="display:block; padding:0.9rem; border-radius:12px; border:1px solid var(--border); background:var(--bg-card); color:var(--text); text-decoration:none;">
+          <a href="/tool/${m.slug}" style="display:block; padding:0.95rem; border-radius:12px; border:1px solid var(--border); background:var(--bg-elevated); color:var(--text); text-decoration:none;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
               <strong>${m.name}</strong>
               <span class="health-badge health-high">${m.score}/100</span>
@@ -212,122 +335,22 @@ const finderTools = tools.map((t) => ({
   </script>
 
   <script>
-    // 1. Interactive 3D Neural Sphere Canvas in Hero
-    const canvas = document.getElementById('hero-canvas') as HTMLCanvasElement | null;
-    if (canvas) {
-      const ctx = canvas.getContext('2d');
-      let w = (canvas.width = canvas.offsetWidth);
-      let h = (canvas.height = canvas.offsetHeight);
-      window.addEventListener('resize', () => {
-        w = canvas.width = canvas.offsetWidth;
-        h = canvas.height = canvas.offsetHeight;
-      });
-
-      const N = 58;
-      const pts = Array.from({ length: N }, (_, i) => {
-        const phi = Math.acos(1 - (2 * (i + 0.5)) / N);
-        const theta = Math.PI * (1 + Math.sqrt(5)) * i;
-        return {
-          x: Math.sin(phi) * Math.cos(theta),
-          y: Math.sin(phi) * Math.sin(theta),
-          z: Math.cos(phi),
-        };
-      });
-
-      let rotY = 0;
-      let rotX = 0.2;
-      let targetX = 0.2;
-      let targetY = 0;
-
-      canvas.parentElement?.addEventListener('mousemove', (e) => {
-        const rect = canvas.getBoundingClientRect();
-        targetY = ((e.clientX - rect.left) / rect.width - 0.5) * 0.9;
-        targetX = ((e.clientY - rect.top) / rect.height - 0.5) * 0.6;
-      });
-
-      function render3D() {
-        if (!ctx) return;
-        ctx.clearRect(0, 0, w, h);
-        rotY += 0.004 + (targetY - rotY) * 0.02;
-        rotX += (targetX - rotX) * 0.03;
-
-        const r = Math.min(w, h) * 0.42;
-        const cx = w / 2;
-        const cy = h / 2;
-        const cosY = Math.cos(rotY);
-        const sinY = Math.sin(rotY);
-        const cosX = Math.cos(rotX);
-        const sinX = Math.sin(rotX);
-
-        const projected = pts.map((p) => {
-          const x1 = p.x * cosY - p.z * sinY;
-          const z1 = p.z * cosY + p.x * sinY;
-          const y2 = p.y * cosX - z1 * sinX;
-          const z2 = z1 * cosX + p.y * sinX;
-          const scale = 2.4 / (2.4 - z2);
-          return { sx: cx + x1 * r * scale, sy: cy + y2 * r * scale, z: z2, scale };
-        });
-
-        // Connections
-        ctx.lineWidth = 0.8;
-        for (let i = 0; i < N; i++) {
-          for (let j = i + 1; j < N; j++) {
-            const dx = projected[i].sx - projected[j].sx;
-            const dy = projected[i].sy - projected[j].sy;
-            const d = Math.hypot(dx, dy);
-            if (d < r * 0.68) {
-              const alpha = (1 - d / (r * 0.68)) * 0.28;
-              ctx.strokeStyle = `rgba(99, 102, 241, ${alpha})`;
-              ctx.beginPath();
-              ctx.moveTo(projected[i].sx, projected[i].sy);
-              ctx.lineTo(projected[j].sx, projected[j].sy);
-              ctx.stroke();
-            }
-          }
-        }
-
-        // Nodes
-        projected.forEach((p) => {
-          const alpha = 0.25 + ((p.z + 1) / 2) * 0.65;
-          ctx.fillStyle = p.z > 0 ? `rgba(6, 182, 212, ${alpha})` : `rgba(129, 140, 248, ${alpha})`;
-          ctx.beginPath();
-          ctx.arc(p.sx, p.sy, 2.2 * p.scale, 0, Math.PI * 2);
-          ctx.fill();
-        });
-
-        requestAnimationFrame(render3D);
-      }
-      render3D();
-    }
-
-    // 2. 3D Mouse-Tilt & Spotlight on Cards
-    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-tool-card]'));
-    cards.forEach((card) => {
-      card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        const rx = ((y / rect.height) - 0.5) * -9;
-        const ry = ((x / rect.width) - 0.5) * 9;
-        card.style.setProperty('--mx', `${x}px`);
-        card.style.setProperty('--my', `${y}px`);
-        card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-4px)`;
-      });
-      card.addEventListener('mouseleave', () => {
-        card.style.transform = '';
-      });
-    });
-
-    // 3. Filter, Sort, Save, Compare Logic
     const grid = document.getElementById('tools-grid');
-    const searchInput = document.getElementById('tool-search') as HTMLInputElement | null;
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-tool-card]'));
+    const dockSearch = document.getElementById('dock-search') as HTMLInputElement | null;
     const pricingSelect = document.getElementById('pricing-filter') as HTMLSelectElement | null;
     const sortSelect = document.getElementById('sort-select') as HTMLSelectElement | null;
     const savedOnlyBtn = document.getElementById('saved-only-btn');
     const savedCountEl = document.getElementById('saved-count');
     const emptyState = document.getElementById('empty-state');
+    const loadMoreWrap = document.getElementById('load-more-wrap');
+    const loadMoreBtn = document.getElementById('load-more-btn');
 
+    let activeCatTab = 'all';
     let savedOnly = false;
+    let showAll = false;
+    const INITIAL_LIMIT = 12;
+
     const getSaved = (): string[] => JSON.parse(localStorage.getItem('radar_saved') || '[]');
     const setSaved = (list: string[]) => localStorage.setItem('radar_saved', JSON.stringify(list));
 
@@ -344,36 +367,67 @@ const finderTools = tools.map((t) => ({
     }
 
     function applyFiltersAndSort() {
-      const q = (searchInput?.value || '').trim().toLowerCase();
+      const q = (dockSearch?.value || '').trim().toLowerCase();
       const pricing = pricingSelect?.value || 'all';
-      const sortBy = sortSelect?.value || 'newest';
+      const sortBy = sortSelect?.value || 'stars';
       const saved = getSaved();
 
       const sorted = [...cards].sort((a, b) => {
         if (sortBy === 'health') return Number(b.dataset.health) - Number(a.dataset.health);
-        if (sortBy === 'stars') return Number(b.dataset.stars) - Number(a.dataset.stars);
-        return Number(b.dataset.date) - Number(a.dataset.date);
+        if (sortBy === 'newest') return Number(b.dataset.date) - Number(a.dataset.date);
+        return Number(b.dataset.stars) - Number(a.dataset.stars);
       });
 
-      let visibleCount = 0;
+      let matchedCount = 0;
+      let shownCount = 0;
+
       sorted.forEach((card) => {
         grid?.appendChild(card);
         const name = card.dataset.name || '';
+        const tagline = card.dataset.tagline || '';
         const tags = card.dataset.tags || '';
+        const cat = card.dataset.category || '';
+        const health = Number(card.dataset.health || 0);
         const cardPricing = card.dataset.pricing || '';
         const slug = card.dataset.slug || '';
 
-        const matchQ = !q || name.includes(q) || tags.includes(q);
+        const matchQ = !q || name.includes(q) || tagline.includes(q) || tags.includes(q);
+        const matchCat =
+          activeCatTab === 'all' ||
+          (activeCatTab === 'top' ? health >= 88 : cat === activeCatTab);
         const matchP = pricing === 'all' || cardPricing === pricing;
         const matchS = !savedOnly || saved.includes(slug);
-        const show = matchQ && matchP && matchS;
 
-        card.style.display = show ? '' : 'none';
-        if (show) visibleCount++;
+        const matches = matchQ && matchCat && matchP && matchS;
+        if (matches) {
+          matchedCount++;
+          const withinLimit = showAll || Boolean(q) || activeCatTab !== 'all' || savedOnly || matchedCount <= INITIAL_LIMIT;
+          card.style.display = withinLimit ? '' : 'none';
+          if (withinLimit) shownCount++;
+        } else {
+          card.style.display = 'none';
+        }
       });
 
-      if (emptyState) emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
+      if (emptyState) emptyState.style.display = matchedCount === 0 ? 'block' : 'none';
+      if (loadMoreWrap) {
+        loadMoreWrap.style.display = !showAll && matchedCount > shownCount ? 'block' : 'none';
+      }
     }
+
+    document.querySelectorAll<HTMLButtonElement>('[data-cat-tab]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-cat-tab]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeCatTab = btn.dataset.catTab || 'all';
+        applyFiltersAndSort();
+      });
+    });
+
+    loadMoreBtn?.addEventListener('click', () => {
+      showAll = true;
+      applyFiltersAndSort();
+    });
 
     document.querySelectorAll<HTMLButtonElement>('[data-save-btn]').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -386,13 +440,30 @@ const finderTools = tools.map((t) => ({
       });
     });
 
+    document.querySelectorAll<HTMLButtonElement>('[data-quick-share]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const url = btn.dataset.quickShare || window.location.href;
+        const title = btn.dataset.quickTitle || document.title;
+        if (navigator.share) {
+          navigator.share({ title, url }).catch(() => {});
+        } else {
+          await navigator.clipboard.writeText(url);
+          const orig = btn.textContent;
+          btn.textContent = '✅ Copied';
+          setTimeout(() => {
+            btn.textContent = orig;
+          }, 1400);
+        }
+      });
+    });
+
     savedOnlyBtn?.addEventListener('click', () => {
       savedOnly = !savedOnly;
       savedOnlyBtn.style.borderColor = savedOnly ? 'var(--border-glow)' : 'var(--border)';
       applyFiltersAndSort();
     });
 
-    searchInput?.addEventListener('input', applyFiltersAndSort);
+    dockSearch?.addEventListener('input', applyFiltersAndSort);
     pricingSelect?.addEventListener('change', applyFiltersAndSort);
     sortSelect?.addEventListener('change', applyFiltersAndSort);
     window.addEventListener('radar:langchange', updateSavedUI);
@@ -467,5 +538,6 @@ const finderTools = tools.map((t) => ({
 
     compareCloseBtn?.addEventListener('click', () => compareModal?.close());
     updateSavedUI();
+    applyFiltersAndSort();
   </script>
 </BaseLayout>

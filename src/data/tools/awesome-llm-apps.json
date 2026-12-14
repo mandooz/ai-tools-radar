@@ -1,0 +1,57 @@
+{
+  "slug": "awesome-llm-apps",
+  "name": "awesome-llm-apps",
+  "tagline": "Build production-ready AI agents and RAG applications with open-source Python blueprints.",
+  "summary": "awesome-llm-apps is a curated collection of over 100 open-source AI applications, RAG pipelines, and autonomous agent frameworks. Built primarily in Python, it provides developers with practical, ready-to-use blueprints that integrate cutting-edge LLMs and vector databases. It serves as an invaluable resource for rapidly prototyping and deploying complex generative AI workflows without starting from scratch.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://www.theunwindai.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "imageUrl": "https://opengraph.githubassets.com/1/Shubhamsaboo/awesome-llm-apps",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/31396011?v=4",
+  "tags": [
+    "agents",
+    "llms",
+    "python",
+    "rag",
+    "open-source"
+  ],
+  "pros": [
+    "Over 100 pre-built templates for diverse RAG and agent scenarios",
+    "Completely free and open-source under standard permissive licenses",
+    "Active updates incorporating modern LLM toolchains and frameworks"
+  ],
+  "cons": [
+    "Lacks a unified core architecture since it is a collection of independent apps",
+    "Requires manual configuration of various third-party API keys and vector stores"
+  ],
+  "useCases": [
+    "Building custom enterprise document Q&A systems using RAG",
+    "Deploying autonomous multi-agent workflows for automated research",
+    "Prototyping generative AI features quickly using Python templates"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Explore Repository",
+    "language": "bash",
+    "code": "git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git && cd awesome-llm-apps"
+  },
+  "openSourceAlternative": {
+    "name": "LangChain",
+    "repoUrl": "https://github.com/langchain-ai/langchain",
+    "license": "MIT",
+    "whyChoose": "Choose LangChain for a structured, modular framework with robust abstractions to build customized LLM apps from the ground up, whereas awesome-llm-apps is better suited for finding complete end-to-end sample implementations.",
+    "costSavings": "LangChain is also free and open-source, eliminating licensing costs while saving hundreds of hours of architectural planning by providing standard components."
+  },
+  "health": {
+    "score": 100,
+    "stars": 147999,
+    "forks": 21863,
+    "openIssues": 44,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-11T20:29:35Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:34:58.149Z",
+  "updatedAt": "2026-12-14T01:34:58.149Z"
+}

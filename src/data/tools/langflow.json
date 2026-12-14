@@ -1,0 +1,57 @@
+{
+  "slug": "langflow",
+  "name": "Langflow",
+  "tagline": "Build and deploy AI agents and LLM workflows visually with drag-and-drop components.",
+  "summary": "Langflow is an open-source, visual framework designed for building and experimenting with multi-agent systems and LLM applications. By leveraging a React-flow interface, it allows developers and creators to wire together models, prompts, and tools without writing extensive boilerplate code. It bridges the gap between rapid prototyping and production-grade agent deployment.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "http://www.langflow.org",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/langflow-ai/langflow",
+  "imageUrl": "https://opengraph.githubassets.com/1/langflow-ai/langflow",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/85702467?v=4",
+  "tags": [
+    "agents",
+    "chatgpt",
+    "generative-ai",
+    "large-language-models",
+    "multiagent"
+  ],
+  "pros": [
+    "Intuitive drag-and-drop visual interface for complex LLM pipelines",
+    "Seamless integration with major LLM providers and vector databases",
+    "Active open-source community with rich pre-built component templates"
+  ],
+  "cons": [
+    "Steep learning curve when debugging deeply nested custom Python components",
+    "Can become resource-intensive when running multiple local agent loops concurrently"
+  ],
+  "useCases": [
+    "Prototyping multi-agent customer support workflows",
+    "Building custom Retrieval-Augmented Generation (RAG) knowledge pipelines",
+    "Visualizing prompt chaining and agent decision trees in real time"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and Run via Pip",
+    "language": "bash",
+    "code": "pip install langflow && langflow run"
+  },
+  "openSourceAlternative": {
+    "name": "Flowise",
+    "repoUrl": "https://github.com/FlowiseAI/Flowise",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose Flowise if you prefer a Node.js-based visual builder with deep LangChain integration, whereas Langflow is tailored for Python-centric developers looking for tight ecosystem alignment.",
+    "costSavings": "Both are fully open-source and free to self-host, eliminating SaaS subscription fees for drag-and-drop AI workflow builders."
+  },
+  "health": {
+    "score": 100,
+    "stars": 157250,
+    "forks": 10513,
+    "openIssues": 1498,
+    "license": "MIT",
+    "lastUpdated": "2026-12-14T00:30:25Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:36:37.992Z",
+  "updatedAt": "2026-12-14T01:36:37.992Z"
+}

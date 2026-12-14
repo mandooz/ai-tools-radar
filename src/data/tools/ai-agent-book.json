@@ -1,0 +1,57 @@
+{
+  "slug": "ai-agent-book",
+  "name": "ai-agent-book",
+  "tagline": "An open-source comprehensive guide and code repository for understanding AI agent design and engineering.",
+  "summary": "This open-source repository serves as the official companion to the book 'Deep Understanding of AI Agent: Design Principles and Engineering Practice'. It provides full text access, compiled PDFs, and practical chapter-by-chapter source code to help developers build robust AI agents.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/bojieli/ai-agent-book",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/bojieli/ai-agent-book",
+  "imageUrl": "https://opengraph.githubassets.com/1/bojieli/ai-agent-book",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1421793?v=4",
+  "tags": [
+    "agent",
+    "agent-memory",
+    "ai-agent",
+    "book",
+    "coding-agent"
+  ],
+  "pros": [
+    "Comprehensive coverage of AI agent design principles and engineering practices",
+    "Includes chapter-by-chapter working code examples for hands-on learning",
+    "Freely accessible open-source book and materials"
+  ],
+  "cons": [
+    "The primary book text and documentation are currently written in Chinese",
+    "Rapid evolution of AI frameworks may require frequent updates to the code examples"
+  ],
+  "useCases": [
+    "Learning the architectural fundamentals of building autonomous AI agents",
+    "Implementing custom agent memory and context engineering strategies",
+    "Developing specialized coding and task-automation agents using reference code"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone Repository",
+    "language": "bash",
+    "code": "git clone https://github.com/bojieli/ai-agent-book.git && cd ai-agent-book"
+  },
+  "openSourceAlternative": {
+    "name": "LangChain",
+    "repoUrl": "https://github.com/langchain-ai/langchain",
+    "license": "MIT License",
+    "whyChoose": "While ai-agent-book provides foundational theoretical knowledge and design patterns, LangChain offers a massive production-ready ecosystem of pre-built integrations, tools, and orchestration components for building real-world LLM applications.",
+    "costSavings": "LangChain is open-source and free to use, saving thousands in proprietary agent orchestration platform licensing fees."
+  },
+  "health": {
+    "score": 100,
+    "stars": 61453,
+    "forks": 7245,
+    "openIssues": 16,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-10T03:52:43Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:33:55.575Z",
+  "updatedAt": "2026-12-14T01:33:55.575Z"
+}

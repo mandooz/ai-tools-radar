@@ -1,6 +1,7 @@
 ---
 import type { ToolEntry } from '@/types/tool';
-import { CATEGORIES } from '@/config/site';
+import { CATEGORIES, SITE_CONFIG } from '@/config/site';
+import { getToolImages } from '@/lib/media';
 
 interface Props {
   tool: ToolEntry;
@@ -9,13 +10,16 @@ interface Props {
 const { tool } = Astro.props;
 const categoryObj = CATEGORIES.find((c) => c.slug === tool.category);
 const healthClass = tool.health.score >= 75 ? 'health-high' : 'health-mid';
+const { coverUrl, avatarUrl } = getToolImages(tool);
+const toolFullUrl = `${SITE_CONFIG.url}/tool/${tool.slug}`;
 ---
 
 <article
-  class="card-3d"
+  class="tool-card-pro"
   data-tool-card
   data-slug={tool.slug}
   data-name={tool.name.toLowerCase()}
+  data-tagline={tool.tagline.toLowerCase()}
   data-tags={tool.tags.join(',').toLowerCase()}
   data-category={tool.category}
   data-pricing={tool.pricingModel}
@@ -23,42 +27,82 @@ const healthClass = tool.health.score >= 75 ? 'health-high' : 'health-mid';
   data-stars={tool.health.stars || 0}
   data-date={new Date(tool.publishedAt).getTime()}
 >
-  <div class="card-top">
-    <h3 class="card-title">
-      <a href={`/tool/${tool.slug}`}>{tool.name}</a>
-    </h3>
-    <span class={`health-badge ${healthClass}`} title="Objective Project Health Score">
-      {tool.health.score}/100
-    </span>
-  </div>
-
-  <div class="health-bar-bg" aria-hidden="true">
-    <div class="health-bar-fill" style={`width: ${tool.health.score}%;`}></div>
-  </div>
-
-  <p class="card-tagline">{tool.tagline}</p>
-
-  <div class="card-meta">
-    {categoryObj && (
-      <span class="tag" data-en={`${categoryObj.icon} ${categoryObj.name}`} data-ar={`${categoryObj.icon} ${categoryObj.nameAr}`}>
-        {categoryObj.icon} {categoryObj.name}
-      </span>
-    )}
-    <span class="tag">{tool.pricingModel}</span>
-    {tool.health.stars !== undefined && (
-      <span class="tag">★ {tool.health.stars.toLocaleString('en-US')}</span>
-    )}
-  </div>
-
-  <div class="card-footer">
-    <div class="card-actions">
-      <button type="button" class="mini-btn" data-save-btn={tool.slug}>
-        ☆ Save
-      </button>
-      <button type="button" class="mini-btn" data-compare-btn={tool.slug} data-compare-name={tool.name} data-i18n="compare_btn">
-        ⚖️ Compare
-      </button>
+  <a href={`/tool/${tool.slug}`} class="card-media" aria-label={tool.name}>
+    <img
+      class="cover-img"
+      src={coverUrl}
+      alt={`${tool.name} preview`}
+      loading="lazy"
+      decoding="async"
+      onerror="this.onerror=null;this.src='/images/card-fallback.jpg';"
+    />
+    <div class="card-media-badges">
+      <span class="pricing-pill">{tool.pricingModel}</span>
+      <span class={`health-badge ${healthClass}`}>Health {tool.health.score}/100</span>
     </div>
-    <a href={`/tool/${tool.slug}`} data-i18n="details_btn">Details →</a>
+  </a>
+
+  <div class="card-body">
+    <div class="card-head-row">
+      <img
+        class="card-avatar"
+        src={avatarUrl}
+        alt=""
+        width="34"
+        height="34"
+        loading="lazy"
+        onerror="this.onerror=null;this.src='/icon.svg';"
+      />
+      <div style="min-width:0; flex:1;">
+        <h3 class="card-title">
+          <a href={`/tool/${tool.slug}`}>{tool.name}</a>
+        </h3>
+        {categoryObj && (
+          <span
+            style="font-size:0.75rem; color:var(--text-muted); font-weight:600;"
+            data-en={`${categoryObj.icon} ${categoryObj.name}`}
+            data-ar={`${categoryObj.icon} ${categoryObj.nameAr}`}
+          >
+            {categoryObj.icon} {categoryObj.name}
+          </span>
+        )}
+      </div>
+    </div>
+
+    <p class="card-tagline">{tool.tagline}</p>
+
+    <div class="card-meta">
+      {tool.health.stars !== undefined && (
+        <span class="tag">★ {tool.health.stars.toLocaleString('en-US')}</span>
+      )}
+      {tool.tags.slice(0, 2).map((tag) => (
+        <span class="tag">#{tag}</span>
+      ))}
+    </div>
+
+    <div class="card-footer">
+      <div class="card-actions">
+        <button type="button" class="mini-btn" data-save-btn={tool.slug}>☆ Save</button>
+        <button
+          type="button"
+          class="mini-btn"
+          data-compare-btn={tool.slug}
+          data-compare-name={tool.name}
+          data-i18n="compare_btn"
+        >
+          ⚖️ Compare
+        </button>
+        <button
+          type="button"
+          class="mini-btn"
+          data-quick-share={toolFullUrl}
+          data-quick-title={`${tool.name} — ${tool.tagline}`}
+          title="Share Tool"
+        >
+          ↗ Share
+        </button>
+      </div>
+      <a href={`/tool/${tool.slug}`} data-i18n="details_btn">Explore →</a>
+    </div>
   </div>
 </article>

@@ -1,0 +1,57 @@
+{
+  "slug": "anything-llm",
+  "name": "AnythingLLM",
+  "tagline": "The all-in-one desktop application for local-first AI agents, document embedding, and privacy-focused RAG.",
+  "summary": "AnythingLLM is a full-featured, local-first application designed to turn any documents into a smart chatbot workspace. It offers comprehensive agent orchestration and multi-user management while keeping your sensitive data private and secure on your own hardware.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://anythingllm.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Mintplex-Labs/anything-llm",
+  "imageUrl": "https://opengraph.githubassets.com/1/Mintplex-Labs/anything-llm",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/134426827?v=4",
+  "tags": [
+    "ai-agents",
+    "rag",
+    "local-first",
+    "privacy",
+    "document-embedding"
+  ],
+  "pros": [
+    "Complete data privacy with a local-first architecture",
+    "Supports multiple LLM providers and embedding models",
+    "Built-in workspace management for organizing different documents"
+  ],
+  "cons": [
+    "High local hardware requirements for running robust models",
+    "Initial setup for custom vector databases can be complex"
+  ],
+  "useCases": [
+    "Querying internal company documentation securely without cloud leaks",
+    "Building and testing local AI agents for workflow automation",
+    "Analyzing personal research libraries and PDFs offline"
+  ],
+  "quickStartPrompt": {
+    "title": "Run AnythingLLM via Docker",
+    "language": "bash",
+    "code": "docker run -d -p 3001:3001 --cap-add SYS_ADMIN -v anythingllm:/app/server/storage mintplexlabs/anythingllm:latest"
+  },
+  "openSourceAlternative": {
+    "name": "Open WebUI",
+    "repoUrl": "https://github.com/open-webui/open-webui",
+    "license": "MIT",
+    "whyChoose": "Open WebUI provides a rich, ChatGPT-like interface specifically designed for self-hosted LLM integration, making it a great alternative if you prefer a web-centric UI over a desktop app.",
+    "costSavings": "Completely free and open source, eliminating paid SaaS subscription fees for team-wide LLM interfaces and RAG pipelines."
+  },
+  "health": {
+    "score": 100,
+    "stars": 69197,
+    "forks": 7852,
+    "openIssues": 320,
+    "license": "MIT",
+    "lastUpdated": "2026-12-11T23:49:48Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:36:05.296Z",
+  "updatedAt": "2026-12-14T01:36:05.296Z"
+}

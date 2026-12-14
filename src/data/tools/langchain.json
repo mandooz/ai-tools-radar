@@ -1,0 +1,57 @@
+{
+  "slug": "langchain",
+  "name": "LangChain",
+  "tagline": "Build context-aware reasoning applications and autonomous agents with modular components.",
+  "summary": "LangChain is a comprehensive framework designed to simplify the creation of applications using large language models. It provides standard interfaces for chains, agents, and retrieval mechanisms, allowing developers to seamlessly connect LLMs with external data sources and APIs.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://docs.langchain.com/langchain/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/langchain-ai/langchain",
+  "imageUrl": "https://opengraph.githubassets.com/1/langchain-ai/langchain",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/126733545?v=4",
+  "tags": [
+    "agents",
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "chatgpt"
+  ],
+  "pros": [
+    "Extensive ecosystem of integrations with models, databases, and APIs",
+    "Modular abstractions make swapping LLMs and prompt templates easy",
+    "Active community and frequent updates aligned with latest AI breakthroughs"
+  ],
+  "cons": [
+    "Steep learning curve due to frequent API abstractions and updates",
+    "Can introduce unnecessary overhead and complexity for simple LLM calls"
+  ],
+  "useCases": [
+    "Building retrieval-augmented generation (RAG) chatbots over private document stores",
+    "Creating autonomous coding and task-execution agents",
+    "Developing automated customer support workflows with tool-calling capabilities"
+  ],
+  "quickStartPrompt": {
+    "title": "Install LangChain via pip",
+    "language": "bash",
+    "code": "pip install langchain"
+  },
+  "openSourceAlternative": {
+    "name": "LlamaIndex",
+    "repoUrl": "https://github.com/run-llama/llama_index",
+    "license": "MIT License",
+    "whyChoose": "LlamaIndex is often preferred for data-centric workflows and advanced search indexing over large document corpuses.",
+    "costSavings": "Free and open source alternative that reduces custom infrastructure overhead for data ingestion."
+  },
+  "health": {
+    "score": 100,
+    "stars": 150749,
+    "forks": 25291,
+    "openIssues": 845,
+    "license": "MIT",
+    "lastUpdated": "2026-12-14T01:19:09Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:33:03.869Z",
+  "updatedAt": "2026-12-14T01:33:03.869Z"
+}

@@ -6,6 +6,8 @@ interface Props {
   description: string;
   canonicalPath?: string;
   ogType?: 'website' | 'article';
+  ogImage?: string;
+  noindex?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
@@ -14,11 +16,16 @@ const {
   description,
   canonicalPath = Astro.url.pathname,
   ogType = 'website',
+  ogImage = `${SITE_CONFIG.url}/images/hero-bg.jpg`,
+  noindex = false,
   jsonLd,
 } = Astro.props;
 
 const canonicalUrl = new URL(canonicalPath, SITE_CONFIG.url).toString();
 const fullTitle = title === SITE_CONFIG.name ? title : `${title} | ${SITE_CONFIG.name}`;
+const resolvedOgImage = ogImage.startsWith('http')
+  ? ogImage
+  : new URL(ogImage, SITE_CONFIG.url).toString();
 
 const defaultWebsiteSchema = {
   '@context': 'https://schema.org',
@@ -45,7 +52,10 @@ const schemas = jsonLd
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
 <link rel="canonical" href={canonicalUrl} />
-<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta
+  name="robots"
+  content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'}
+/>
 
 <!-- Open Graph -->
 <meta property="og:type" content={ogType} />
@@ -53,11 +63,13 @@ const schemas = jsonLd
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonicalUrl} />
 <meta property="og:site_name" content={SITE_CONFIG.name} />
+<meta property="og:image" content={resolvedOgImage} />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={fullTitle} />
 <meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={resolvedOgImage} />
 
 <!-- PWA & Icons -->
 <link rel="manifest" href="/manifest.webmanifest" />

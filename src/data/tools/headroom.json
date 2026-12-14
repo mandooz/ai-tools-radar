@@ -1,0 +1,57 @@
+{
+  "slug": "headroom",
+  "name": "headroom",
+  "tagline": "Compress tool outputs, logs, and RAG chunks to reduce LLM tokens.",
+  "summary": "Headroom is a context-engineering library, proxy, and MCP server designed to compress tool outputs, logs, files, and RAG chunks before they reach the LLM. It delivers up to 95% token reduction for structured data like JSON and 20% for coding agents while maintaining output quality.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://docs.headroomlabs.ai/docs",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/headroomlabs-ai/headroom",
+  "imageUrl": "https://opengraph.githubassets.com/1/headroomlabs-ai/headroom",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/294291659?v=4",
+  "tags": [
+    "agent",
+    "ai",
+    "anthropic",
+    "claude-code",
+    "compression"
+  ],
+  "pros": [
+    "Significantly reduces API token costs for LLM applications",
+    "Works out-of-the-box as a library, proxy, or MCP server",
+    "Maintains high answer quality despite heavy compression"
+  ],
+  "cons": [
+    "May occasionally strip nuanced context needed for highly edge-case debugging",
+    "Requires proper integration setup within existing agent pipelines"
+  ],
+  "useCases": [
+    "Optimizing RAG retrieval chunks before injection into LLM context",
+    "Compressing bulky JSON payloads and tool outputs for coding agents",
+    "Reducing verbose terminal log files prior to diagnostic analysis"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via PIP",
+    "language": "bash",
+    "code": "pip install headroom-ai"
+  },
+  "openSourceAlternative": {
+    "name": "llm",
+    "repoUrl": "https://github.com/simonw/llm",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose headroom for specialized context compression and token reduction across agent workflows, whereas alternative CLI tools focus primarily on prompt execution and model management.",
+    "costSavings": "Reduces token consumption by up to 95% on structured data and logs, yielding immediate API cost savings over standard uncompressed pipelines."
+  },
+  "health": {
+    "score": 100,
+    "stars": 82035,
+    "forks": 6493,
+    "openIssues": 347,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-14T00:14:34Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:35:56.864Z",
+  "updatedAt": "2026-12-14T01:35:56.864Z"
+}

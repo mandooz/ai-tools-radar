@@ -1,0 +1,57 @@
+{
+  "slug": "ragflow",
+  "name": "RAGFlow",
+  "tagline": "An agent-native RAG engine and context infrastructure for advanced AI workflows.",
+  "summary": "RAGFlow is an agent-native retrieval-augmented generation engine that evolved into a comprehensive context infrastructure. It empowers developers to build sophisticated agentic retrieval and search systems with deep semantic understanding. Designed for scale, it bridges the gap between raw document stores and intelligent AI agents.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://ragflow.io",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/infiniflow/ragflow",
+  "imageUrl": "https://opengraph.githubassets.com/1/infiniflow/ragflow",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/69962740?v=4",
+  "tags": [
+    "rag",
+    "agent-native",
+    "search",
+    "database",
+    "ai-agents"
+  ],
+  "pros": [
+    "Advanced agentic retrieval and search capabilities",
+    "Seamless integration with modern AI agent harnesses",
+    "Open source with strong community support"
+  ],
+  "cons": [
+    "Steep learning curve for custom infrastructure setup",
+    "Requires significant resource allocation for large-scale document processing"
+  ],
+  "useCases": [
+    "Building enterprise-grade intelligent search systems",
+    "Powering domain-specific AI assistant memory",
+    "Automating complex document analysis and information retrieval"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run via Docker",
+    "language": "bash",
+    "code": "git clone https://github.com/infiniflow/ragflow.git && cd ragflow/docker && docker compose up -d"
+  },
+  "openSourceAlternative": {
+    "name": "Dify",
+    "repoUrl": "https://github.com/langgenius/dify",
+    "license": "Apache-2.0",
+    "whyChoose": "Dify provides an intuitive visual workflow builder for LLM apps and RAG pipelines, making it easier to orchestrate agents without writing boilerplate integration code.",
+    "costSavings": "Eliminates commercial licensing fees for workflow orchestration platforms while retaining enterprise-grade visual pipeline creation."
+  },
+  "health": {
+    "score": 100,
+    "stars": 95501,
+    "forks": 11603,
+    "openIssues": 1220,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-13T14:07:04Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T01:35:06.680Z",
+  "updatedAt": "2026-12-14T01:35:06.680Z"
+}
