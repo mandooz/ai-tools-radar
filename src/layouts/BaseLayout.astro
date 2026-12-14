@@ -57,9 +57,11 @@ const currentYear = new Date().getFullYear();
           <span data-i18n="brand_name">{SITE_CONFIG.name}</span>
         </a>
 
-        <nav class="nav-links" aria-label="Main Navigation">
+        <nav class="nav-links" id="main-nav" aria-label="Main Navigation">
           <a href="/" data-i18n="nav_all">Directory</a>
-          {CATEGORIES.slice(0, 3).map((cat) => (
+          <a href="/trending" data-i18n="nav_trending">🔥 Trending</a>
+          <a href="/top-open-source-ai-tools" data-i18n="nav_top">🏆 Top Open Source</a>
+          {CATEGORIES.slice(0, 2).map((cat) => (
             <a href={`/category/${cat.slug}`} data-en={`${cat.icon} ${cat.name}`} data-ar={`${cat.icon} ${cat.nameAr}`}>
               {cat.icon} {cat.name}
             </a>
@@ -74,6 +76,15 @@ const currentYear = new Date().getFullYear();
           </button>
           <button type="button" class="icon-btn" id="theme-toggle" title="Toggle Dark / Light Mode">
             <span id="theme-icon">☀️</span>
+          </button>
+          <button
+            type="button"
+            class="icon-btn mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+          >
+            ☰
           </button>
         </div>
       </div>
@@ -99,6 +110,8 @@ const currentYear = new Date().getFullYear();
           <span>© {currentYear} {SITE_CONFIG.name}.</span>
         </div>
         <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="/trending" data-i18n="nav_trending">🔥 Trending</a>
+          <a href="/top-open-source-ai-tools" data-i18n="nav_top">🏆 Top Open Source</a>
           <a href="/stats" data-i18n="footer_stats">Analytics</a>
           <a href="/admin" data-i18n="footer_admin">Control Panel</a>
           <a href="/about" data-i18n="footer_about">About</a>
@@ -118,6 +131,8 @@ const currentYear = new Date().getFullYear();
       const I18N: Record<string, { en: string; ar: string }> = {
         brand_name: { en: 'World360 AI Radar', ar: 'رادار الذكاء الاصطناعي' },
         nav_all: { en: 'Directory', ar: 'الدليل' },
+        nav_trending: { en: '🔥 Trending', ar: '🔥 الرائج' },
+        nav_top: { en: '🏆 Top Open Source', ar: '🏆 الأفضل مجاناً' },
         nav_stats: { en: '📊 Analytics', ar: '📊 الإحصائيات' },
         nav_admin: { en: '⚙️ Control', ar: '⚙️ لوحة التحكم' },
         hero_badge: { en: 'Live 3D AI Radar · Updated Daily', ar: 'رادار ذكاء اصطناعي ثلاثي الأبعاد · يتحدث يومياً' },
@@ -140,6 +155,28 @@ const currentYear = new Date().getFullYear();
         details_btn: { en: 'Details →', ar: 'التفاصيل ←' },
         empty_title: { en: 'No matching tools found', ar: 'لم يتم العثور على أدوات مطابقة' },
         empty_sub: { en: 'Try clearing your search query or switching filters.', ar: 'جرب مسح البحث أو تغيير الفلتر.' },
+        share_title: { en: 'Share this page:', ar: 'شارك الصفحة:' },
+        copy_link: { en: '🔗 Copy Link', ar: '🔗 نسخ الرابط' },
+        link_copied: { en: '✅ Copied!', ar: '✅ تم النسخ!' },
+        exec_summary: { en: 'Executive Summary', ar: 'الملخص التنفيذي' },
+        key_use_cases: { en: 'Key Use Cases', ar: 'أهم الاستخدامات' },
+        pros_lbl: { en: 'Pros', ar: 'المميزات' },
+        cons_lbl: { en: 'Limitations', ar: 'العيوب والقيود' },
+        os_alt_title: { en: 'Open-Source Alternative & Cost Savings', ar: 'البديل مفتوح المصدر وتوفير التكلفة' },
+        quick_start_title: { en: 'Quick-Start', ar: 'البدء السريع' },
+        health_metrics_title: { en: 'Live Health Metrics', ar: 'مؤشرات الصحة الحية' },
+        related_tools: { en: 'Related Tools', ar: 'أدوات مشابهة' },
+        visit_official: { en: 'Visit Official Website ↗', ar: 'زيارة الموقع الرسمي ↗' },
+        view_source: { en: 'View Source', ar: 'عرض المصدر' },
+        deploy_title: { en: '🚀 Deploy & Self-Host on Cloud', ar: '🚀 استضافة وتشغيل الأداة سحابياً' },
+        deploy_sub: { en: 'Run this open-source stack on your own server with full data privacy and zero monthly seat fees.', ar: 'شغّل الأداة على سيرفرك الخاص بخصوصية كاملة وبدون اشتراكات شهرية.' },
+        finder_title: { en: '🧭 Smart AI Stack Finder', ar: '🧭 مكتشف الأدوات الذكي' },
+        finder_sub: { en: 'Pick your goal and budget to instantly get the top 3 verified AI tools.', ar: 'اختر هدفك وميزانيتك للحصول فوراً على أفضل 3 أدوات موثوقة.' },
+        finder_goal: { en: '1. Choose Goal:', ar: '١. اختر الهدف:' },
+        finder_budget: { en: '2. Budget:', ar: '٢. الميزانية:' },
+        finder_btn: { en: 'Find Best 3 Tools ⚡', ar: 'اعرض أفضل 3 أدوات ⚡' },
+        badge_title: { en: 'Embed Live Health Badge (GitHub README)', ar: 'تضمين شارة التقييم الحية في GitHub' },
+        faq_title: { en: 'Frequently Asked Questions', ar: 'الأسئلة الشائعة' },
         footer_tag: { en: 'Automated AI & Open-Source Intelligence.', ar: 'ذكاء اصطناعي ومصادر مفتوحة بتحديث تلقائي.' },
         footer_stats: { en: 'Analytics', ar: 'الإحصائيات' },
         footer_admin: { en: 'Control Panel', ar: 'لوحة التحكم' },
@@ -202,6 +239,19 @@ const currentYear = new Date().getFullYear();
         const cur = document.documentElement.getAttribute('lang') === 'ar' ? 'ar' : 'en';
         applyLang(cur === 'en' ? 'ar' : 'en');
       });
+
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mainNav = document.getElementById('main-nav');
+      menuBtn?.addEventListener('click', () => {
+        const isOpen = mainNav?.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

@@ -1,0 +1,55 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ToolCard from '@/components/ToolCard.astro';
+import ShareBar from '@/components/ShareBar.astro';
+import AdSlot from '@/components/AdSlot.astro';
+import { getAllTools } from '@/lib/tools';
+import { SITE_CONFIG } from '@/config/site';
+
+const trending = [...getAllTools()]
+  .sort((a, b) => (b.health.stars || 0) - (a.health.stars || 0))
+  .slice(0, 15);
+
+const itemListSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Trending AI Tools & Repositories Today',
+  numberOfItems: trending.length,
+  itemListElement: trending.map((t, idx) => ({
+    '@type': 'ListItem',
+    position: idx + 1,
+    name: t.name,
+    url: `${SITE_CONFIG.url}/tool/${t.slug}`,
+  })),
+};
+---
+
+<BaseLayout
+  title="Trending AI Tools & Open-Source Repositories"
+  description="Live ranking of the fastest-growing AI tools, autonomous agents, and open-weight models updated daily."
+  canonicalPath="/trending"
+  jsonLd={itemListSchema}
+>
+  <section class="hero-3d" style="padding: 2.2rem 1.25rem;">
+    <div class="hero-content">
+      <span class="hero-badge">🔥 Daily Radar · Top 15</span>
+      <h1>Trending AI Tools &amp; Agents</h1>
+      <p>
+        Ranked automatically from official GitHub and HuggingFace community momentum and real
+        maintenance telemetry.
+      </p>
+      <ShareBar
+        title="Trending AI Tools & Agents Today"
+        url={`${SITE_CONFIG.url}/trending`}
+      />
+    </div>
+  </section>
+
+  <AdSlot slot="inArticleNative" />
+
+  <section class="tools-grid">
+    {trending.map((tool) => (
+      <ToolCard tool={tool} />
+    ))}
+  </section>
+</BaseLayout>

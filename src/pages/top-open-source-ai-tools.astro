@@ -1,0 +1,56 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ToolCard from '@/components/ToolCard.astro';
+import ShareBar from '@/components/ShareBar.astro';
+import AdSlot from '@/components/AdSlot.astro';
+import { getAllTools } from '@/lib/tools';
+import { SITE_CONFIG } from '@/config/site';
+
+const year = new Date().getFullYear();
+const openTools = getAllTools()
+  .filter((t) => t.pricingModel.includes('Open Source'))
+  .sort((a, b) => b.health.score - a.health.score || (b.health.stars || 0) - (a.health.stars || 0));
+
+const itemListSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: `Best Free Open-Source AI Tools (${year})`,
+  numberOfItems: openTools.length,
+  itemListElement: openTools.slice(0, 20).map((t, idx) => ({
+    '@type': 'ListItem',
+    position: idx + 1,
+    name: t.name,
+    url: `${SITE_CONFIG.url}/tool/${t.slug}`,
+  })),
+};
+---
+
+<BaseLayout
+  title={`Best Free Open-Source AI Tools (${year})`}
+  description={`Explore the top ${openTools.length} free and open-source AI tools ranked by live GitHub Health Score, stars, and license clarity.`}
+  canonicalPath="/top-open-source-ai-tools"
+  jsonLd={itemListSchema}
+>
+  <section class="hero-3d" style="padding: 2.2rem 1.25rem;">
+    <div class="hero-content">
+      <span class="hero-badge">🏆 Ranked by Objective Health Score · {year}</span>
+      <h1>Best Free &amp; Open-Source AI Tools ({year})</h1>
+      <p>
+        Self-hostable, community-verified AI frameworks, agents, and local LLM stacks with zero
+        monthly subscription lock-in.
+      </p>
+      <ShareBar
+        title={`Best Free & Open-Source AI Tools (${year})`}
+        url={`${SITE_CONFIG.url}/top-open-source-ai-tools`}
+      />
+    </div>
+  </section>
+
+  <AdSlot slot="inArticleNative" />
+
+  <section class="tools-grid">
+    {openTools.map((tool) => (
+      <ToolCard tool={tool} />
+    ))}
+  </section>
+</BaseLayout>

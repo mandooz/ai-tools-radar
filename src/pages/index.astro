@@ -11,6 +11,15 @@ const avgHealth = tools.length
   ? Math.round(tools.reduce((acc, t) => acc + t.health.score, 0) / tools.length)
   : 0;
 const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source')).length;
+const finderTools = tools.map((t) => ({
+  slug: t.slug,
+  name: t.name,
+  tagline: t.tagline,
+  category: t.category,
+  pricingModel: t.pricingModel,
+  score: t.health.score,
+  stars: t.health.stars || 0,
+}));
 ---
 
 <BaseLayout title={SITE_CONFIG.name} description={SITE_CONFIG.description} canonicalPath="/">
@@ -46,6 +55,42 @@ const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source
         </div>
       </div>
     </div>
+  </section>
+
+  <!-- Smart AI Stack Finder -->
+  <section class="finder-card" aria-label="Smart AI Stack Finder">
+    <h2 style="margin:0 0 0.35rem; font-size:1.2rem;" data-i18n="finder_title">🧭 Smart AI Stack Finder</h2>
+    <p style="margin:0 0 0.85rem; color:var(--text-muted); font-size:0.9rem;" data-i18n="finder_sub">
+      Pick your goal and budget to instantly get the top 3 verified AI tools.
+    </p>
+
+    <div style="font-size:0.82rem; font-weight:700; color:var(--text-muted);" data-i18n="finder_goal">1. Choose Goal:</div>
+    <div class="finder-chips" id="finder-goals">
+      {CATEGORIES.map((cat, idx) => (
+        <button
+          type="button"
+          class={`finder-chip ${idx === 0 ? 'active' : ''}`}
+          data-finder-goal={cat.slug}
+          data-en={`${cat.icon} ${cat.name}`}
+          data-ar={`${cat.icon} ${cat.nameAr}`}
+        >
+          {cat.icon} {cat.name}
+        </button>
+      ))}
+    </div>
+
+    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem;">
+      <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+        <span style="font-size:0.82rem; font-weight:700; color:var(--text-muted);" data-i18n="finder_budget">2. Budget:</span>
+        <button type="button" class="finder-chip active" data-finder-budget="open-source" data-en="100% Free Open Source" data-ar="مجاني مفتوح المصدر 100%">100% Free Open Source</button>
+        <button type="button" class="finder-chip" data-finder-budget="any" data-en="Any Pricing" data-ar="أي سعر">Any Pricing</button>
+      </div>
+      <button type="button" id="finder-run-btn" class="btn btn-primary" data-i18n="finder_btn">
+        Find Best 3 Tools ⚡
+      </button>
+    </div>
+
+    <div id="finder-results" style="display:none; margin-top:1rem; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.85rem;"></div>
   </section>
 
   <div class="toolbar">
@@ -116,6 +161,55 @@ const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source
     </div>
     <div id="compare-body"></div>
   </dialog>
+
+  <script define:vars={{ finderTools }}>
+    // 0. Smart AI Stack Finder
+    let selectedGoal = 'agents-automation';
+    let selectedBudget = 'open-source';
+    const finderResults = document.getElementById('finder-results');
+
+    document.querySelectorAll('[data-finder-goal]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-finder-goal]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        selectedGoal = btn.dataset.finderGoal;
+      });
+    });
+
+    document.querySelectorAll('[data-finder-budget]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-finder-budget]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        selectedBudget = btn.dataset.finderBudget;
+      });
+    });
+
+    document.getElementById('finder-run-btn')?.addEventListener('click', () => {
+      if (!finderResults) return;
+      let matches = finderTools.filter((t) => t.category === selectedGoal);
+      if (selectedBudget === 'open-source') {
+        const os = matches.filter((t) => t.pricingModel.includes('Open Source'));
+        if (os.length > 0) matches = os;
+      }
+      matches = matches.sort((a, b) => b.score - a.score || b.stars - a.stars).slice(0, 3);
+      finderResults.style.display = 'grid';
+      finderResults.innerHTML = matches.length
+        ? matches
+            .map(
+              (m) => `
+          <a href="/tool/${m.slug}" style="display:block; padding:0.9rem; border-radius:12px; border:1px solid var(--border); background:var(--bg-card); color:var(--text); text-decoration:none;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+              <strong>${m.name}</strong>
+              <span class="health-badge health-high">${m.score}/100</span>
+            </div>
+            <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.4rem;">${m.tagline}</div>
+            <div style="font-size:0.76rem; color:var(--accent-hover); font-weight:700;">★ ${m.stars.toLocaleString('en-US')} · ${m.pricingModel} →</div>
+          </a>`
+            )
+            .join('')
+        : '<div style="color:var(--text-muted);">No exact matches yet — try switching budget to Any Pricing.</div>';
+    });
+  </script>
 
   <script>
     // 1. Interactive 3D Neural Sphere Canvas in Hero

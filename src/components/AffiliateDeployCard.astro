@@ -1,0 +1,47 @@
+---
+import { AFFILIATES_CONFIG } from '@/config/affiliates';
+
+interface Props {
+  toolName: string;
+  sourceUrl?: string;
+}
+
+const { toolName, sourceUrl } = Astro.props;
+const activeProviders = Object.values(AFFILIATES_CONFIG.cloudProviders).filter(
+  (p) => p.enabled && p.url
+);
+---
+
+<section class="deploy-card">
+  <h2 style="margin-top:0;" data-i18n="deploy_title">🚀 Deploy &amp; Self-Host on Cloud</h2>
+  <p style="color:var(--text-muted); margin-top:0;" data-i18n="deploy_sub">
+    Run this open-source stack on your own server with full data privacy and zero monthly seat fees.
+  </p>
+
+  {activeProviders.length > 0 ? (
+    <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+      {activeProviders.map((provider) => (
+        <a
+          href={provider.url}
+          target="_blank"
+          rel="noopener noreferrer sponsored nofollow"
+          class="btn btn-primary"
+          title={provider.tagline}
+        >
+          Deploy {toolName} on {provider.name} ↗
+        </a>
+      ))}
+    </div>
+  ) : (
+    <div style="display:flex; gap:0.75rem; flex-wrap:wrap; align-items:center;">
+      <span style="font-size:0.88rem; color:var(--text-muted);">
+        Self-host <strong>{toolName}</strong> via Docker or Python on any Linux/Windows VPS.
+      </span>
+      {sourceUrl && (
+        <a href={sourceUrl} target="_blank" rel="noopener noreferrer nofollow" class="btn btn-outline">
+          Read Install Docs ↗
+        </a>
+      )}
+    </div>
+  )}
+</section>

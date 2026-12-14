@@ -2,8 +2,11 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import AdSlot from '@/components/AdSlot.astro';
 import ToolCard from '@/components/ToolCard.astro';
+import ShareBar from '@/components/ShareBar.astro';
+import AffiliateDeployCard from '@/components/AffiliateDeployCard.astro';
 import { getAllTools, getRelatedTools } from '@/lib/tools';
 import { CATEGORIES, SITE_CONFIG } from '@/config/site';
+import { resolveToolUrl } from '@/config/affiliates';
 
 export function getStaticPaths() {
   const tools = getAllTools();
@@ -17,6 +20,8 @@ const { tool } = Astro.props;
 const category = CATEGORIES.find((c) => c.slug === tool.category);
 const related = getRelatedTools(tool, 3);
 const healthClass = tool.health.score >= 75 ? 'health-high' : 'health-mid';
+const targetOfficialUrl = resolveToolUrl(tool.slug, tool.officialUrl);
+const pageUrl = `${SITE_CONFIG.url}/tool/${tool.slug}`;
 
 const softwareSchema = {
   '@context': 'https://schema.org',
@@ -97,20 +102,22 @@ const breadcrumbSchema = {
         </div>
 
         <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
-          <a href={tool.officialUrl} target="_blank" rel="noopener noreferrer nofollow" class="btn btn-primary">
+          <a href={targetOfficialUrl} target="_blank" rel="noopener noreferrer nofollow" class="btn btn-primary" data-i18n="visit_official">
             Visit Official Website ↗
           </a>
           <a href={tool.sourceUrl} target="_blank" rel="noopener noreferrer nofollow" class="btn btn-outline">
-            View Source ({tool.sourcePlatform})
+            <span data-i18n="view_source">View Source</span> ({tool.sourcePlatform})
           </a>
         </div>
+
+        <ShareBar title={`${tool.name} — ${tool.tagline}`} url={pageUrl} />
       </header>
 
       <section class="panel">
-        <h2>Executive Summary</h2>
+        <h2 data-i18n="exec_summary">Executive Summary</h2>
         <p>{tool.summary}</p>
 
-        <h3>Key Use Cases</h3>
+        <h3 data-i18n="key_use_cases">Key Use Cases</h3>
         <ul>
           {tool.useCases.map((uc) => (
             <li>{uc}</li>
@@ -119,7 +126,7 @@ const breadcrumbSchema = {
 
         <div class="pros-cons">
           <div>
-            <h3 style="color: var(--green);">Pros</h3>
+            <h3 style="color: var(--green);" data-i18n="pros_lbl">Pros</h3>
             <ul>
               {tool.pros.map((p) => (
                 <li>{p}</li>
@@ -127,7 +134,7 @@ const breadcrumbSchema = {
             </ul>
           </div>
           <div>
-            <h3 style="color: var(--amber);">Limitations</h3>
+            <h3 style="color: var(--amber);" data-i18n="cons_lbl">Limitations</h3>
             <ul>
               {tool.cons.map((c) => (
                 <li>{c}</li>
@@ -141,7 +148,7 @@ const breadcrumbSchema = {
 
       {tool.openSourceAlternative && (
         <section class="panel" style="border-color: rgba(16, 185, 129, 0.4);">
-          <h2>Open-Source Alternative &amp; Cost Savings</h2>
+          <h2 data-i18n="os_alt_title">Open-Source Alternative &amp; Cost Savings</h2>
           <p>
             Looking for a self-hosted or free alternative to <strong>{tool.name}</strong>?
           </p>
@@ -169,7 +176,7 @@ const breadcrumbSchema = {
       )}
 
       <section class="panel">
-        <h2>Quick-Start: {tool.quickStartPrompt.title}</h2>
+        <h2><span data-i18n="quick_start_title">Quick-Start</span>: {tool.quickStartPrompt.title}</h2>
         <div class="code-box">
           <button class="copy-btn" type="button" data-copy={tool.quickStartPrompt.code}>
             Copy
@@ -178,8 +185,10 @@ const breadcrumbSchema = {
         </div>
       </section>
 
+      <AffiliateDeployCard toolName={tool.name} sourceUrl={tool.sourceUrl} />
+
       <section class="panel">
-        <h2>Embed Live Health Badge (GitHub README)</h2>
+        <h2 data-i18n="badge_title">Embed Live Health Badge (GitHub README)</h2>
         <p style="color:var(--text-muted); font-size:0.9rem;">
           Maintain or love <strong>{tool.name}</strong>? Embed this live Health Score badge in your README:
         </p>
@@ -201,7 +210,7 @@ const breadcrumbSchema = {
 
     <aside>
       <div class="panel">
-        <h2>Live Health Metrics</h2>
+        <h2 data-i18n="health_metrics_title">Live Health Metrics</h2>
         <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem;">
           <li><strong>Health Score:</strong> {tool.health.score} / 100</li>
           <li><strong>Status:</strong> {tool.health.statusLabel}</li>
@@ -224,7 +233,7 @@ const breadcrumbSchema = {
 
   {related.length > 0 && (
     <section style="margin-top: 2.5rem;">
-      <h2>Related Tools</h2>
+      <h2 data-i18n="related_tools">Related Tools</h2>
       <div class="tools-grid">
         {related.map((item) => (
           <ToolCard tool={item} />

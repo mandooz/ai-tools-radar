@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import AdSlot from '@/components/AdSlot.astro';
+import ShareBar from '@/components/ShareBar.astro';
 import { getAllTools, getRelatedTools } from '@/lib/tools';
 import { SITE_CONFIG } from '@/config/site';
 
@@ -111,12 +112,17 @@ const faqSchema = {
         View Full {tool.name} Review &amp; Prompt →
       </a>
     </div>
+
+    <ShareBar
+      title={`Best Open-Source Alternative to ${tool.name}: ${alt.name}`}
+      url={`${SITE_CONFIG.url}/alternatives/${tool.slug}`}
+    />
   </section>
 
   <AdSlot slot="inArticleNative" />
 
   <section class="panel">
-    <h2>Frequently Asked Questions</h2>
+    <h2 data-i18n="faq_title">Frequently Asked Questions</h2>
     <h3>What is the best open-source alternative to {tool.name}?</h3>
     <p>{alt.name} ({alt.license}) — {alt.whyChoose}</p>
 

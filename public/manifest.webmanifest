@@ -1,0 +1,17 @@
+{
+  "name": "World360 AI Radar",
+  "short_name": "AI Radar",
+  "description": "Daily Automated Intelligence on AI Tools & Open-Source Models",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040711",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

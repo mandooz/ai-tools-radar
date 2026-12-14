@@ -325,6 +325,10 @@ async function main() {
   console.log(`Done! Created ${created} new tool pages.`);
 
   if (newUrls.length > 0) {
+    newUrls.push(
+      'https://world360hub.com/trending',
+      'https://world360hub.com/top-open-source-ai-tools'
+    );
     try {
       const idxRes = await fetch('https://api.indexnow.org/indexnow', {
         method: 'POST',

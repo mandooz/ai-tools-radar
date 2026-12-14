@@ -170,7 +170,9 @@ a:hover {
 .icon-btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.35rem;
+  min-height: 40px;
   padding: 0.45rem 0.8rem;
   border-radius: 10px;
   border: 1px solid var(--border);
@@ -182,6 +184,32 @@ a:hover {
   font-family: inherit;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   transition: all 0.18s ease;
+}
+
+.mobile-menu-btn {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+  .nav-links {
+    display: none;
+    width: 100%;
+    order: 4;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.35rem;
+    padding: 0.85rem 0 1rem;
+    border-top: 1px solid var(--border);
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .nav-links a {
+    padding: 0.6rem 0.75rem;
+  }
 }
 
 .icon-btn:hover {
@@ -378,7 +406,7 @@ main {
 /* 3D Tilt Cards */
 .tools-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(335px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
   gap: 1.4rem;
   perspective: 1200px;
 }
@@ -722,7 +750,7 @@ main {
 
 .site-footer {
   border-top: 1px solid var(--border);
-  padding: 2.25rem 0;
+  padding: 2.25rem 0 calc(2.25rem + env(safe-area-inset-bottom));
   background: var(--bg-glass);
   backdrop-filter: blur(14px);
   color: var(--text-muted);
@@ -744,4 +772,94 @@ main {
 
 .footer-links a {
   color: var(--text-muted);
+}
+
+/* Share Bar */
+.share-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 38px;
+  padding: 0.4rem 0.78rem;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  color: var(--text);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.share-btn:hover {
+  border-color: var(--border-glow);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+/* AI Stack Finder */
+.finder-card {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.12), rgba(6, 182, 212, 0.09));
+  border: 1px solid var(--border-glow);
+  border-radius: var(--radius);
+  padding: 1.35rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-3d);
+  backdrop-filter: blur(14px);
+}
+
+.finder-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.65rem 0 1rem;
+}
+
+.finder-chip {
+  min-height: 38px;
+  padding: 0.42rem 0.88rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  font-size: 0.83rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.finder-chip.active {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  border-color: transparent;
+}
+
+/* Affiliate Deploy Card */
+.deploy-card {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.11), rgba(99, 102, 241, 0.1));
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  border-radius: var(--radius);
+  padding: 1.4rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-3d,
+  .brand-cube,
+  .stat-glass,
+  .icon-btn {
+    transition: none !important;
+    transform: none !important;
+  }
 }
