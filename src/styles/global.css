@@ -969,9 +969,13 @@ main {
 
 .detail-layout {
   display: grid;
-  grid-template-columns: 1fr 330px;
+  grid-template-columns: minmax(0, 1fr) 330px;
   gap: 1.75rem;
   align-items: start;
+}
+
+.detail-layout > * {
+  min-width: 0;
 }
 
 @media (max-width: 900px) {
