@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ai-radar-v2';
+const CACHE_NAME = 'ai-radar-v3';
 const CORE_ASSETS = ['/manifest.webmanifest', '/icon.svg'];
 
 self.addEventListener('install', (event) => {

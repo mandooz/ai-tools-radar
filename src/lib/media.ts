@@ -14,7 +14,7 @@ export function getToolImages(tool: ToolEntry): { coverUrl: string; avatarUrl: s
   }
 
   return {
-    coverUrl: tool.imageUrl || '/images/card-fallback.jpg',
+    coverUrl: tool.imageUrl || '/images/card-serene.jpg',
     avatarUrl: tool.avatarUrl || '/icon.svg',
   };
 }

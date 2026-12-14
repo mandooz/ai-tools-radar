@@ -20,12 +20,12 @@ const currentYear = new Date().getFullYear();
 ---
 
 <!doctype html>
-<html lang="en" data-theme="dark" dir="ltr">
+<html lang="en" data-theme="light" dir="ltr">
   <head>
     <SeoHead {...props} />
     <script is:inline>
       (function () {
-        const theme = localStorage.getItem('radar_theme') || 'dark';
+        const theme = localStorage.getItem('radar_theme_v2') || 'light';
         const lang = localStorage.getItem('radar_lang') || 'en';
         document.documentElement.setAttribute('data-theme', theme);
         document.documentElement.setAttribute('lang', lang);
@@ -300,12 +300,12 @@ const currentYear = new Date().getFullYear();
 
       function applyTheme(theme: 'dark' | 'light') {
         document.documentElement.setAttribute('data-theme', theme);
-        localStorage.setItem('radar_theme', theme);
+        localStorage.setItem('radar_theme_v2', theme);
         const icon = document.getElementById('theme-icon');
         if (icon) icon.textContent = theme === 'dark' ? '☀️' : '🌙';
       }
 
-      const initTheme = (localStorage.getItem('radar_theme') as 'dark' | 'light') || 'dark';
+      const initTheme = (localStorage.getItem('radar_theme_v2') as 'dark' | 'light') || 'light';
       const initLang = (localStorage.getItem('radar_lang') as 'en' | 'ar') || 'en';
       applyTheme(initTheme);
       applyLang(initLang);
