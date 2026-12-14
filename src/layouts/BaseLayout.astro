@@ -18,9 +18,19 @@ const currentYear = new Date().getFullYear();
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark" dir="ltr">
   <head>
     <SeoHead {...props} />
+    <script is:inline>
+      // Prevent flash of wrong theme/language before render
+      (function () {
+        const theme = localStorage.getItem('radar_theme') || 'dark';
+        const lang = localStorage.getItem('radar_lang') || 'en';
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.setAttribute('lang', lang);
+        document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      })();
+    </script>
     {ADS_CONFIG.globalScripts.monetagTag.enabled && ADS_CONFIG.globalScripts.monetagTag.scriptSrc && (
       <script
         src={ADS_CONFIG.globalScripts.monetagTag.scriptSrc}
@@ -32,21 +42,41 @@ const currentYear = new Date().getFullYear();
     {ADS_CONFIG.globalScripts.propPushMe.enabled && ADS_CONFIG.globalScripts.propPushMe.scriptSrc && (
       <script src={ADS_CONFIG.globalScripts.propPushMe.scriptSrc} async />
     )}
+    {SITE_CONFIG.cloudflareAnalyticsToken && (
+      <script
+        defer
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon={`{"token": "${SITE_CONFIG.cloudflareAnalyticsToken}"}`}
+      />
+    )}
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
         <a href="/" class="brand">
-          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-logo" aria-hidden="true">⚡</span>
           <span>{SITE_CONFIG.name}</span>
         </a>
+
         <nav class="nav-links" aria-label="Main Navigation">
-          <a href="/">All Tools</a>
-          {CATEGORIES.slice(0, 4).map((cat) => (
-            <a href={`/category/${cat.slug}`}>{cat.name}</a>
+          <a href="/" data-i18n="nav_all">Directory</a>
+          {CATEGORIES.slice(0, 3).map((cat) => (
+            <a href={`/category/${cat.slug}`} data-en={cat.name} data-ar={cat.nameAr}>
+              {cat.icon} {cat.name}
+            </a>
           ))}
-          <a href="/about">About</a>
+          <a href="/stats" data-i18n="nav_stats">📊 Analytics</a>
+          <a href="/admin" data-i18n="nav_admin">⚙️ Control</a>
         </nav>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="lang-toggle" title="Switch Language (EN / AR)">
+            🌐 <span id="lang-label">AR</span>
+          </button>
+          <button type="button" class="icon-btn" id="theme-toggle" title="Toggle Dark / Light Mode">
+            <span id="theme-icon">☀️</span>
+          </button>
+        </div>
       </div>
     </header>
 
@@ -70,10 +100,12 @@ const currentYear = new Date().getFullYear();
           <span>© {currentYear} {SITE_CONFIG.name}. All rights reserved.</span>
         </div>
         <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="/stats">Analytics</a>
+          <a href="/admin">Control Panel</a>
           <a href="/about">About</a>
           <a href="/editorial-policy">Editorial Policy</a>
           <a href="/privacy-policy">Privacy Policy</a>
-          <a href="/terms">Terms of Service</a>
+          <a href="/terms">Terms</a>
           <a href="/contact">Contact</a>
         </nav>
       </div>
@@ -82,5 +114,55 @@ const currentYear = new Date().getFullYear();
     {ADS_CONFIG.globalScripts.adsterraSocialBar.enabled && ADS_CONFIG.globalScripts.adsterraSocialBar.scriptSrc && (
       <script src={ADS_CONFIG.globalScripts.adsterraSocialBar.scriptSrc} async />
     )}
+
+    <script>
+      const I18N: Record<string, { en: string; ar: string }> = {
+        nav_all: { en: 'Directory', ar: 'الدليل' },
+        nav_stats: { en: '📊 Analytics', ar: '📊 الإحصائيات' },
+        nav_admin: { en: '⚙️ Control', ar: '⚙️ لوحة التحكم' },
+        hero_badge: { en: 'Live Automated AI Radar · Updated Daily', ar: 'رادار ذكاء اصطناعي تلقائي · يتحدث يومياً' },
+        hero_title: { en: 'Discover Verified AI Tools & Open-Source Alternatives', ar: 'اكتشف أقوى أدوات الذكاء الاصطناعي وبدائلها المجانية' },
+        hero_sub: { en: 'Every tool includes an objective Project Health Score, open-source alternatives, and copy-ready quick-start prompts.', ar: 'كل أداة مزودة بمؤشر صحة موضوعي، بديل مفتوح المصدر، وأوامر تشغيل جاهزة للنسخ.' },
+      };
+
+      function applyLang(lang: 'en' | 'ar') {
+        document.documentElement.setAttribute('lang', lang);
+        document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+        localStorage.setItem('radar_lang', lang);
+        const langLabel = document.getElementById('lang-label');
+        if (langLabel) langLabel.textContent = lang === 'ar' ? 'EN' : 'AR';
+
+        document.querySelectorAll<HTMLElement>('[data-i18n]').forEach((el) => {
+          const key = el.dataset.i18n!;
+          if (I18N[key]) el.textContent = I18N[key][lang];
+        });
+
+        document.querySelectorAll<HTMLElement>('[data-en][data-ar]').forEach((el) => {
+          el.textContent = lang === 'ar' ? el.dataset.ar! : el.dataset.en!;
+        });
+      }
+
+      function applyTheme(theme: 'dark' | 'light') {
+        document.documentElement.setAttribute('data-theme', theme);
+        localStorage.setItem('radar_theme', theme);
+        const icon = document.getElementById('theme-icon');
+        if (icon) icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+      }
+
+      const initTheme = (localStorage.getItem('radar_theme') as 'dark' | 'light') || 'dark';
+      const initLang = (localStorage.getItem('radar_lang') as 'en' | 'ar') || 'en';
+      applyTheme(initTheme);
+      applyLang(initLang);
+
+      document.getElementById('theme-toggle')?.addEventListener('click', () => {
+        const cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+        applyTheme(cur === 'dark' ? 'light' : 'dark');
+      });
+
+      document.getElementById('lang-toggle')?.addEventListener('click', () => {
+        const cur = document.documentElement.getAttribute('lang') === 'ar' ? 'ar' : 'en';
+        applyLang(cur === 'en' ? 'ar' : 'en');
+      });
+    </script>
   </body>
 </html>

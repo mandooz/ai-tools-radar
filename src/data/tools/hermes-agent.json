@@ -1,0 +1,55 @@
+{
+  "slug": "hermes-agent",
+  "name": "hermes-agent",
+  "tagline": "The adaptable AI agent that evolves with your workflow and tasks.",
+  "summary": "Hermes Agent by Nous Research is an intelligent assistant designed to adapt and scale with user needs. Integrating seamlessly with leading LLM backends like Anthropic and OpenAI, it provides flexible task execution and continuous learning capabilities for developers.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://hermesagent.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/NousResearch/hermes-agent",
+  "tags": [
+    "ai-agent",
+    "automation",
+    "llm",
+    "nous-research",
+    "developer-tools"
+  ],
+  "pros": [
+    "Seamless integration with top-tier LLM providers",
+    "Adaptable framework that learns user workflows",
+    "Active open-source community development"
+  ],
+  "cons": [
+    "Requires technical setup and configuration",
+    "API costs apply depending on the chosen LLM backend"
+  ],
+  "useCases": [
+    "Automating repetitive developer tasks",
+    "Building custom autonomous agent workflows",
+    "Enhancing conversational coding assistance"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Install Hermes Agent",
+    "language": "bash",
+    "code": "git clone https://github.com/NousResearch/hermes-agent.git && cd hermes-agent && pip install -e ."
+  },
+  "openSourceAlternative": {
+    "name": "AutoGPT",
+    "repoUrl": "https://github.com/Significant-Gravitas/AutoGPT",
+    "license": "MIT License",
+    "whyChoose": "Hermes Agent offers a more modular and adaptable approach focused on evolving with user interactions, whereas AutoGPT is traditionally rigid in its pre-configured goal execution loops.",
+    "costSavings": "Both are open source and free to use, saving thousands compared to proprietary enterprise agent orchestration platforms."
+  },
+  "health": {
+    "score": 90,
+    "stars": 271657,
+    "forks": 62434,
+    "openIssues": 55929,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-14T00:09:56Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:27:52.160Z",
+  "updatedAt": "2026-12-14T00:27:52.160Z"
+}

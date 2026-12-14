@@ -1,0 +1,55 @@
+{
+  "slug": "comfyui",
+  "name": "ComfyUI",
+  "tagline": "The most powerful and modular diffusion model GUI, API, and backend.",
+  "summary": "ComfyUI is a node-based graphical user interface and backend for generative AI diffusion models. It allows users to design complex, custom image and video generation pipelines using a flexible graph-based node architecture. Highly optimized for performance, it delivers exceptionally fast local inference speeds.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://www.comfy.org/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Comfy-Org/ComfyUI",
+  "tags": [
+    "ai",
+    "comfy",
+    "comfyui",
+    "python",
+    "pytorch"
+  ],
+  "pros": [
+    "Unmatched flexibility through a node-based graph interface for custom pipelines",
+    "Extremely fast local inference engine with robust optimization options",
+    "Comprehensive API support enabling seamless integration into backend services"
+  ],
+  "cons": [
+    "Steep learning curve for beginners due to the graph-based workflow complexity",
+    "Interface can become cluttered and hard to manage in very large pipelines"
+  ],
+  "useCases": [
+    "Building custom Stable Diffusion and Flux generation workflows",
+    "Automating high-volume batch image processing via API backends",
+    "Advanced video generation and frame interpolation pipelines"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run Locally",
+    "language": "bash",
+    "code": "git clone https://github.com/Comfy-Org/ComfyUI.git && cd ComfyUI && pip install -r requirements.txt && python main.py"
+  },
+  "openSourceAlternative": {
+    "name": "AUTOMATIC1111/stable-diffusion-webui",
+    "repoUrl": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "license": "AGPL-3.0",
+    "whyChoose": "Choose AUTOMATIC1111 for a traditional, tab-based UI that is immediately familiar to most Stable Diffusion users, whereas ComfyUI is better suited for developers and power users who need complete control over every step of the generation process via nodes.",
+    "costSavings": "Both are completely free and open source, meaning 100 percent cost savings compared to proprietary cloud-based generation platforms when running on local hardware."
+  },
+  "health": {
+    "score": 100,
+    "stars": 151192,
+    "forks": 18159,
+    "openIssues": 5843,
+    "license": "GPL-3.0",
+    "lastUpdated": "2026-12-14T00:08:50Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:29:17.899Z",
+  "updatedAt": "2026-12-14T00:29:17.899Z"
+}

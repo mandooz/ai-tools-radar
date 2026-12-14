@@ -1,0 +1,55 @@
+{
+  "slug": "ecc",
+  "name": "ECC",
+  "tagline": "The agent harness performance optimization system for Claude Code and beyond.",
+  "summary": "ECC is an agent harness performance optimization system designed to supercharge developer tools like Claude Code, Codex, and Cursor. It integrates skills, instincts, memory, security, and research-first development methodologies to enhance AI coding agents. Developers can leverage this framework to push the limits of automated software engineering safely and efficiently.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://ecc.tools",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/affaan-m/ECC",
+  "tags": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools"
+  ],
+  "pros": [
+    "Significantly enhances agent memory and performance",
+    "Integrates robust security measures for AI workflows",
+    "Compatible with multiple coding assistants like Cursor and Claude Code"
+  ],
+  "cons": [
+    "Requires a learning curve to configure agent instincts and skills properly",
+    "Heavy reliance on underlying LLM API stability and performance"
+  ],
+  "useCases": [
+    "Optimizing multi-file codebase refactoring with Claude Code",
+    "Implementing secure research-first development pipelines",
+    "Boosting developer productivity through persistent agent memory"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and install ECC repository",
+    "language": "bash",
+    "code": "git clone https://github.com/affaan-m/ECC.git && cd ECC"
+  },
+  "openSourceAlternative": {
+    "name": "Aider",
+    "repoUrl": "https://github.com/Aider-AI/aider",
+    "license": "Apache-2.0",
+    "whyChoose": "Aider provides robust command-line AI pair programming out of the box with seamless Git integration, making it ideal for rapid iterative coding.",
+    "costSavings": "Free and open-source, reducing expensive trial-and-error API calls by automating context management efficiently."
+  },
+  "health": {
+    "score": 100,
+    "stars": 322450,
+    "forks": 47179,
+    "openIssues": 317,
+    "license": "MIT",
+    "lastUpdated": "2026-12-10T04:25:46Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:29:39.501Z",
+  "updatedAt": "2026-12-14T00:29:39.501Z"
+}

@@ -1,0 +1,159 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '@/config/site';
+import { ADS_CONFIG } from '@/config/ads';
+import { getAllTools } from '@/lib/tools';
+
+const tools = getAllTools();
+const activeAdsCount = Object.values(ADS_CONFIG.slots).filter((s) => s.enabled).length;
+---
+
+<BaseLayout
+  title="Control Center"
+  description={`Site operations, GitHub Actions automation status, and quick management for ${SITE_CONFIG.name}.`}
+  canonicalPath="/admin"
+>
+  <meta slot="head" name="robots" content="noindex, nofollow" />
+
+  <section class="hero" style="padding: 1.75rem 1rem;">
+    <h1>⚙️ Site Control Center</h1>
+    <p>Monitor automated daily updates, trigger manual AI crawls, and jump directly to Cloudflare &amp; Ad Networks.</p>
+  </section>
+
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div style="color:var(--text-muted); font-size:0.85rem;">Indexed Pages</div>
+      <div class="kpi-num">{tools.length} Tools</div>
+      <a href="/stats" style="font-size:0.82rem;">View Full Analytics →</a>
+    </div>
+    <div class="kpi-card">
+      <div style="color:var(--text-muted); font-size:0.85rem;">Active Ad Slots</div>
+      <div class="kpi-num">{activeAdsCount} / 4</div>
+      <span style="font-size:0.8rem; color:var(--text-muted);">Configured in src/config/ads.ts</span>
+    </div>
+    <div class="kpi-card">
+      <div style="color:var(--text-muted); font-size:0.85rem;">Hosting &amp; CDN</div>
+      <div class="kpi-num" style="font-size:1.15rem;">Cloudflare Pages</div>
+      <a href="https://dash.cloudflare.com" target="_blank" rel="noopener" style="font-size:0.82rem;">Manage Domains &amp; Traffic ↗</a>
+    </div>
+    <div class="kpi-card">
+      <div style="color:var(--text-muted); font-size:0.85rem;">Automation Engine</div>
+      <div class="kpi-num" style="font-size:1.15rem;">GitHub Actions</div>
+      <a href={`https://github.com/${SITE_CONFIG.githubRepo}/actions`} target="_blank" rel="noopener" style="font-size:0.82rem;">View Cron Logs ↗</a>
+    </div>
+  </div>
+
+  <div class="detail-layout">
+    <section class="panel">
+      <h2>Live GitHub Automation Control</h2>
+      <p style="color:var(--text-muted); font-size:0.9rem;">
+        Your automation runs daily at <strong>06:00 UTC</strong>. You can also view recent runs or trigger an instant update right here (stored only in your browser's localStorage).
+      </p>
+
+      <div style="display:flex; gap:0.6rem; flex-wrap:wrap; margin-bottom:1rem;">
+        <input
+          id="gh-token-input"
+          type="password"
+          class="search-input"
+          style="flex:1; min-width:220px;"
+          placeholder="Optional GitHub PAT (repo + workflow) for 1-click trigger"
+        />
+        <button type="button" id="save-token-btn" class="btn btn-outline">Save Token Locally</button>
+        <button type="button" id="trigger-run-btn" class="btn btn-primary">▶ Run AI Update Now</button>
+      </div>
+
+      <div id="action-msg" style="font-size:0.88rem; margin-bottom:1rem; color:var(--green);"></div>
+
+      <h3>Recent Automation Runs</h3>
+      <div id="runs-list" style="display:grid; gap:0.5rem; font-size:0.88rem; color:var(--text-muted);">
+        Loading recent GitHub Actions runs...
+      </div>
+    </section>
+
+    <aside class="panel">
+      <h2>Quick Links</h2>
+      <ul style="list-style:none; padding:0; margin:0; display:grid; gap:0.7rem; font-size:0.9rem;">
+        <li><a href={`https://github.com/${SITE_CONFIG.githubRepo}/edit/main/src/config/ads.ts`} target="_blank" rel="noopener">💰 Edit Adsterra / Monetag Codes</a></li>
+        <li><a href={`https://github.com/${SITE_CONFIG.githubRepo}/edit/main/public/ads.txt`} target="_blank" rel="noopener">📄 Edit ads.txt</a></li>
+        <li><a href="https://search.google.com/search-console" target="_blank" rel="noopener">🔍 Google Search Console</a></li>
+        <li><a href="/sitemap-index.xml" target="_blank" rel="noopener">🗺️ View Sitemap XML</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <script define:vars={{ repo: SITE_CONFIG.githubRepo }}>
+    const tokenInput = document.getElementById('gh-token-input');
+    const saveBtn = document.getElementById('save-token-btn');
+    const triggerBtn = document.getElementById('trigger-run-btn');
+    const msgEl = document.getElementById('action-msg');
+    const runsEl = document.getElementById('runs-list');
+
+    const stored = localStorage.getItem('radar_gh_pat') || '';
+    if (tokenInput && stored) tokenInput.value = stored;
+
+    saveBtn?.addEventListener('click', () => {
+      if (tokenInput) {
+        localStorage.setItem('radar_gh_pat', tokenInput.value.trim());
+        if (msgEl) msgEl.textContent = 'Token saved locally in your browser.';
+      }
+    });
+
+    async function loadRuns() {
+      try {
+        const res = await fetch(`https://api.github.com/repos/${repo}/actions/runs?per_page=5`);
+        if (!res.ok) throw new Error('Could not fetch runs');
+        const data = await res.json();
+        const runs = data.workflow_runs || [];
+        if (runs.length === 0) {
+          if (runsEl) runsEl.textContent = 'No workflow runs recorded yet.';
+          return;
+        }
+        if (runsEl) {
+          runsEl.innerHTML = runs
+            .map(
+              (r) =>
+                `<div style="display:flex; justify-content:space-between; padding:0.5rem; border:1px solid var(--border); border-radius:8px;">
+                  <span><strong>${r.name}</strong> · ${r.conclusion || r.status}</span>
+                  <a href="${r.html_url}" target="_blank" rel="noopener">${new Date(r.created_at).toLocaleString()} ↗</a>
+                </div>`
+            )
+            .join('');
+        }
+      } catch {
+        if (runsEl) runsEl.textContent = 'Unable to load public GitHub Actions status right now.';
+      }
+    }
+
+    triggerBtn?.addEventListener('click', async () => {
+      const pat = localStorage.getItem('radar_gh_pat') || tokenInput?.value?.trim() || '';
+      if (!pat) {
+        if (msgEl) msgEl.textContent = 'Please paste a GitHub PAT with workflow scope first.';
+        return;
+      }
+      if (msgEl) msgEl.textContent = 'Triggering workflow...';
+      try {
+        const res = await fetch(
+          `https://api.github.com/repos/${repo}/actions/workflows/daily-update.yml/dispatches`,
+          {
+            method: 'POST',
+            headers: {
+              Authorization: `Bearer ${pat}`,
+              Accept: 'application/vnd.github+json',
+            },
+            body: JSON.stringify({ ref: 'main' }),
+          }
+        );
+        if (res.status === 204) {
+          if (msgEl) msgEl.textContent = '✅ Automation triggered! Refreshing runs in 3 seconds...';
+          setTimeout(loadRuns, 3000);
+        } else {
+          if (msgEl) msgEl.textContent = `❌ GitHub returned ${res.status}. Check token permissions.`;
+        }
+      } catch (e) {
+        if (msgEl) msgEl.textContent = '❌ Network error while triggering workflow.';
+      }
+    });
+
+    loadRuns();
+  </script>
+</BaseLayout>

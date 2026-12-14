@@ -1,0 +1,55 @@
+{
+  "slug": "caveman",
+  "name": "caveman",
+  "tagline": "Why use many token when few token do trick. Local proxy for coding agents.",
+  "summary": "Caveman is a skill and local proxy for coding agents designed to dramatically reduce token consumption. It works by generating shorter answers and smaller tool outputs while ensuring every original output remains fully recoverable.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://docs.caveman.so/caveman",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/JuliusBrussee/caveman",
+  "tags": [
+    "ai",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "llm"
+  ],
+  "pros": [
+    "Significantly reduces API token usage and cost for coding agents",
+    "Maintains full recoverability of original outputs when needed",
+    "Easy to integrate as a local proxy alongside existing workflows"
+  ],
+  "cons": [
+    "Slightly terse responses may require occasional clarification",
+    "Requires local setup and configuration of proxy routing"
+  ],
+  "useCases": [
+    "Optimizing Claude Code token budgets during heavy refactoring",
+    "Reducing developer API costs for routine code generation tasks",
+    "Speeding up agent responses over constrained network connections"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and run the caveman proxy",
+    "language": "bash",
+    "code": "git clone https://github.com/JuliusBrussee/caveman.git && cd caveman && ./setup.sh"
+  },
+  "openSourceAlternative": {
+    "name": "Aider",
+    "repoUrl": "https://github.com/Aider-AI/aider",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose Aider if you need a fully-featured command-line AI pair programmer with robust git integration, whereas Caveman specifically targets token optimization via proxying.",
+    "costSavings": "Aider provides efficient repository-level coding assistance out of the box, while Caveman can be combined with other tools to specifically slash token consumption overhead."
+  },
+  "health": {
+    "score": 100,
+    "stars": 126578,
+    "forks": 7404,
+    "openIssues": 155,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-08T21:35:11Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:30:11.646Z",
+  "updatedAt": "2026-12-14T00:30:11.646Z"
+}

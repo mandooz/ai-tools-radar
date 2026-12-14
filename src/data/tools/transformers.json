@@ -1,0 +1,55 @@
+{
+  "slug": "transformers",
+  "name": "Transformers",
+  "tagline": "State-of-the-art machine learning models for text, vision, audio, and multimodal tasks.",
+  "summary": "Transformers by Hugging Face is the definitive model-definition framework providing thousands of pretrained models to perform tasks on text, computer vision, and audio. It streamlines both training and inference for deep learning practitioners. The library integrates seamlessly with major machine learning frameworks like PyTorch and TensorFlow.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/transformers",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/huggingface/transformers",
+  "tags": [
+    "deep-learning",
+    "pytorch",
+    "nlp",
+    "computer-vision",
+    "audio"
+  ],
+  "pros": [
+    "Massive repository of state-of-the-art pretrained models",
+    "Unified API across PyTorch, TensorFlow, and JAX",
+    "Active community and extensive documentation"
+  ],
+  "cons": [
+    "Steep learning curve for advanced custom pipeline configurations",
+    "Heavy dependency footprint can bloat deployment environments"
+  ],
+  "useCases": [
+    "Fine-tuning large language models for text classification",
+    "Building real-time automatic speech recognition systems",
+    "Implementing multimodal image-captioning pipelines"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and load a pre-trained pipeline",
+    "language": "python",
+    "code": "from transformers import pipeline\nclassifier = pipeline('sentiment-analysis')\nprint(classifier('Hugging Face makes AI accessible and fast!'))"
+  },
+  "openSourceAlternative": {
+    "name": "Fairseq",
+    "repoUrl": "https://github.com/facebookresearch/fairseq",
+    "license": "MIT License",
+    "whyChoose": "Fairseq is optimized for sequence-to-sequence modeling with a strong emphasis on machine translation and speech recognition research from Meta.",
+    "costSavings": "Completely free and open source, potentially saving hundreds in commercial API subscription fees for custom model hosting."
+  },
+  "health": {
+    "score": 100,
+    "stars": 169796,
+    "forks": 35489,
+    "openIssues": 1270,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-13T23:59:11Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:29:52.540Z",
+  "updatedAt": "2026-12-14T00:29:52.540Z"
+}

@@ -65,51 +65,72 @@ async function getExistingSlugs() {
 }
 
 async function fetchTrendingGitHubAI() {
-  const sevenDaysAgo = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
-  const url = `https://api.github.com/search/repositories?q=topic:ai+pushed:>=${sevenDaysAgo}+stars:>=250&sort=stars&order=desc&per_page=15`;
+  const fourteenDaysAgo = new Date(Date.now() - 14 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  const queries = [
+    `topic:ai+pushed:>=${fourteenDaysAgo}+stars:>=200`,
+    `topic:llm+pushed:>=${fourteenDaysAgo}+stars:>=200`,
+    `topic:ai-agent+pushed:>=${fourteenDaysAgo}+stars:>=150`,
+    `topic:rag+pushed:>=${fourteenDaysAgo}+stars:>=150`,
+    `topic:generative-ai+pushed:>=${fourteenDaysAgo}+stars:>=200`,
+  ];
   const headers = {
     Accept: 'application/vnd.github+json',
     'User-Agent': 'AI-Tools-Radar-Bot/1.0',
   };
   if (GITHUB_TOKEN) headers.Authorization = `Bearer ${GITHUB_TOKEN}`;
 
-  const res = await fetch(url, { headers });
-  if (!res.ok) {
-    console.warn(`GitHub API warning: ${res.status} ${res.statusText}`);
-    return [];
-  }
-  const data = await res.json();
-  return (data.items || []).map((repo) => {
-    const daysSinceUpdate = Math.floor(
-      (Date.now() - new Date(repo.pushed_at).getTime()) / (1000 * 60 * 60 * 24)
-    );
-    const license = repo.license?.spdx_id && repo.license.spdx_id !== 'NOASSERTION' ? repo.license.spdx_id : undefined;
-    const { score, statusLabel } = computeHealthScore({
-      stars: repo.stargazers_count,
-      forks: repo.forks_count,
-      hasLicense: Boolean(license),
-      daysSinceUpdate,
-    });
+  const seen = new Set();
+  const results = [];
 
-    return {
-      slug: slugify(repo.name),
-      rawName: repo.name,
-      rawDescription: repo.description || 'Open-source AI repository on GitHub.',
-      officialUrl: repo.homepage && repo.homepage.startsWith('http') ? repo.homepage : repo.html_url,
-      sourcePlatform: 'GitHub',
-      sourceUrl: repo.html_url,
-      topics: (repo.topics || []).slice(0, 6),
-      health: {
-        score,
+  for (const q of queries) {
+    const url = `https://api.github.com/search/repositories?q=${q}&sort=stars&order=desc&per_page=15`;
+    const res = await fetch(url, { headers });
+    if (!res.ok) {
+      console.warn(`GitHub API warning for ${q}: ${res.status}`);
+      continue;
+    }
+    const data = await res.json();
+    for (const repo of data.items || []) {
+      const slug = slugify(repo.name);
+      if (!slug || seen.has(slug)) continue;
+      seen.add(slug);
+
+      const daysSinceUpdate = Math.floor(
+        (Date.now() - new Date(repo.pushed_at).getTime()) / (1000 * 60 * 60 * 24)
+      );
+      const license =
+        repo.license?.spdx_id && repo.license.spdx_id !== 'NOASSERTION'
+          ? repo.license.spdx_id
+          : undefined;
+      const { score, statusLabel } = computeHealthScore({
         stars: repo.stargazers_count,
         forks: repo.forks_count,
-        openIssues: repo.open_issues_count,
-        license: license || 'See Repository',
-        lastUpdated: repo.pushed_at,
-        statusLabel,
-      },
-    };
-  });
+        hasLicense: Boolean(license),
+        daysSinceUpdate,
+      });
+
+      results.push({
+        slug,
+        rawName: repo.name,
+        rawDescription: repo.description || 'Open-source AI repository on GitHub.',
+        officialUrl: repo.homepage && repo.homepage.startsWith('http') ? repo.homepage : repo.html_url,
+        sourcePlatform: 'GitHub',
+        sourceUrl: repo.html_url,
+        topics: (repo.topics || []).slice(0, 6),
+        health: {
+          score,
+          stars: repo.stargazers_count,
+          forks: repo.forks_count,
+          openIssues: repo.open_issues_count,
+          license: license || 'See Repository',
+          lastUpdated: repo.pushed_at,
+          statusLabel,
+        },
+      });
+    }
+    await sleep(600);
+  }
+  return results;
 }
 
 async function fetchTrendingHuggingFace() {

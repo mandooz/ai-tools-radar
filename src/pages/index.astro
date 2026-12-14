@@ -6,61 +6,259 @@ import { getAllTools } from '@/lib/tools';
 import { SITE_CONFIG, CATEGORIES } from '@/config/site';
 
 const tools = getAllTools();
+const totalStars = tools.reduce((acc, t) => acc + (t.health.stars || 0), 0);
+const avgHealth = tools.length
+  ? Math.round(tools.reduce((acc, t) => acc + t.health.score, 0) / tools.length)
+  : 0;
+const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source')).length;
 ---
 
 <BaseLayout title={SITE_CONFIG.name} description={SITE_CONFIG.description} canonicalPath="/">
   <section class="hero">
-    <span class="hero-badge">Updated Daily via Official APIs + AI Analysis</span>
-    <h1>Discover Verified AI Tools &amp; Open-Source Alternatives</h1>
-    <p>
+    <span class="hero-badge">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span data-i18n="hero_badge">Live Automated AI Radar · Updated Daily</span>
+    </span>
+    <h1 data-i18n="hero_title">Discover Verified AI Tools &amp; Open-Source Alternatives</h1>
+    <p data-i18n="hero_sub">
       Every tool includes an objective <strong>Project Health Score</strong>, free
       open-source alternatives, and copy-ready quick-start prompts.
     </p>
-    <div class="search-bar">
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-val">{tools.length}</span>
+        <span class="stat-lbl">Indexed Tools</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-val">{avgHealth}/100</span>
+        <span class="stat-lbl">Avg Health Score</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-val">{openSourceCount}</span>
+        <span class="stat-lbl">100% Open Source</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-val">{(totalStars / 1000).toFixed(0)}K+</span>
+        <span class="stat-lbl">Combined Stars</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="search-wrap">
       <input
         id="tool-search"
         type="search"
         class="search-input"
-        placeholder="Search tools, models, tags (e.g. rag, agent, local)..."
+        placeholder="Search tools, models, tags (e.g. rag, agent, docker, llm)..."
         aria-label="Search AI tools"
       />
     </div>
-  </section>
+    <div class="filter-controls">
+      <select id="pricing-filter" class="select-input" aria-label="Filter by pricing">
+        <option value="all">All Pricing</option>
+        <option value="Open Source (Free)">Open Source (Free)</option>
+        <option value="Freemium">Freemium</option>
+        <option value="API Usage-Based">API Usage-Based</option>
+        <option value="Paid">Paid</option>
+      </select>
+      <select id="sort-select" class="select-input" aria-label="Sort tools">
+        <option value="newest">Sort: Newest</option>
+        <option value="health">Sort: Health Score</option>
+        <option value="stars">Sort: Most Stars</option>
+      </select>
+      <button type="button" id="saved-only-btn" class="icon-btn">
+        ★ Saved (<span id="saved-count">0</span>)
+      </button>
+    </div>
+  </div>
 
   <nav class="cat-pills" aria-label="Filter by category">
     <a href="/" class="pill active">All ({tools.length})</a>
     {CATEGORIES.map((cat) => (
-      <a href={`/category/${cat.slug}`} class="pill">{cat.name}</a>
+      <a href={`/category/${cat.slug}`} class="pill" data-en={`${cat.icon} ${cat.name}`} data-ar={`${cat.icon} ${cat.nameAr}`}>
+        {cat.icon} {cat.name}
+      </a>
     ))}
   </nav>
 
   <AdSlot slot="inArticleNative" />
 
-  {tools.length === 0 ? (
-    <div class="panel" style="text-align:center;">
-      <h2>No tools indexed yet</h2>
-      <p>Run <code>npm run update-content</code> to fetch and analyze the latest AI tools.</p>
+  <section class="tools-grid" id="tools-grid" aria-label="AI Tools Directory">
+    {tools.map((tool) => (
+      <ToolCard tool={tool} />
+    ))}
+  </section>
+
+  <div id="empty-state" class="panel" style="display:none; text-align:center; margin-top:1.5rem;">
+    <h3>No matching tools found</h3>
+    <p>Try clearing your search query or switching filters.</p>
+  </div>
+
+  <!-- Floating Comparison Bar -->
+  <div id="compare-bar" class="compare-bar" role="region" aria-label="Tool Comparison">
+    <span id="compare-status">Select 2 tools to compare</span>
+    <button type="button" id="compare-open-btn" class="btn btn-primary" disabled>Compare Now</button>
+    <button type="button" id="compare-clear-btn" class="mini-btn">Clear</button>
+  </div>
+
+  <!-- Comparison Modal -->
+  <dialog id="compare-modal" style="max-width:860px; width:92%; border-radius:16px; border:1px solid var(--border); background:var(--bg-card); color:var(--text); padding:1.5rem;">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+      <h2 style="margin:0;">Side-by-Side Comparison</h2>
+      <button type="button" id="compare-close-btn" class="icon-btn">✕ Close</button>
     </div>
-  ) : (
-    <section class="tools-grid" id="tools-grid" aria-label="AI Tools Directory">
-      {tools.map((tool) => (
-        <ToolCard tool={tool} />
-      ))}
-    </section>
-  )}
+    <div id="compare-body"></div>
+  </dialog>
 
   <script>
-    const input = document.getElementById('tool-search') as HTMLInputElement | null;
+    const grid = document.getElementById('tools-grid');
     const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-tool-card]'));
+    const searchInput = document.getElementById('tool-search') as HTMLInputElement | null;
+    const pricingSelect = document.getElementById('pricing-filter') as HTMLSelectElement | null;
+    const sortSelect = document.getElementById('sort-select') as HTMLSelectElement | null;
+    const savedOnlyBtn = document.getElementById('saved-only-btn');
+    const savedCountEl = document.getElementById('saved-count');
+    const emptyState = document.getElementById('empty-state');
 
-    input?.addEventListener('input', () => {
-      const q = input.value.trim().toLowerCase();
-      cards.forEach((card) => {
+    let savedOnly = false;
+    const getSaved = (): string[] => JSON.parse(localStorage.getItem('radar_saved') || '[]');
+    const setSaved = (list: string[]) => localStorage.setItem('radar_saved', JSON.stringify(list));
+
+    function updateSavedUI() {
+      const saved = getSaved();
+      if (savedCountEl) savedCountEl.textContent = String(saved.length);
+      document.querySelectorAll<HTMLButtonElement>('[data-save-btn]').forEach((btn) => {
+        const slug = btn.dataset.saveBtn!;
+        const isSaved = saved.includes(slug);
+        btn.classList.toggle('active', isSaved);
+        btn.textContent = isSaved ? '★ Saved' : '☆ Save';
+      });
+    }
+
+    function applyFiltersAndSort() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      const pricing = pricingSelect?.value || 'all';
+      const sortBy = sortSelect?.value || 'newest';
+      const saved = getSaved();
+
+      const sorted = [...cards].sort((a, b) => {
+        if (sortBy === 'health') return Number(b.dataset.health) - Number(a.dataset.health);
+        if (sortBy === 'stars') return Number(b.dataset.stars) - Number(a.dataset.stars);
+        return Number(b.dataset.date) - Number(a.dataset.date);
+      });
+
+      let visibleCount = 0;
+      sorted.forEach((card) => {
+        grid?.appendChild(card);
         const name = card.dataset.name || '';
         const tags = card.dataset.tags || '';
-        const match = !q || name.includes(q) || tags.includes(q);
-        card.style.display = match ? '' : 'none';
+        const cardPricing = card.dataset.pricing || '';
+        const slug = card.dataset.slug || '';
+
+        const matchQ = !q || name.includes(q) || tags.includes(q);
+        const matchP = pricing === 'all' || cardPricing === pricing;
+        const matchS = !savedOnly || saved.includes(slug);
+        const show = matchQ && matchP && matchS;
+
+        card.style.display = show ? '' : 'none';
+        if (show) visibleCount++;
+      });
+
+      if (emptyState) emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
+    }
+
+    document.querySelectorAll<HTMLButtonElement>('[data-save-btn]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const slug = btn.dataset.saveBtn!;
+        const saved = getSaved();
+        const next = saved.includes(slug) ? saved.filter((s) => s !== slug) : [...saved, slug];
+        setSaved(next);
+        updateSavedUI();
+        if (savedOnly) applyFiltersAndSort();
       });
     });
+
+    savedOnlyBtn?.addEventListener('click', () => {
+      savedOnly = !savedOnly;
+      savedOnlyBtn.style.borderColor = savedOnly ? 'var(--accent)' : 'var(--border)';
+      applyFiltersAndSort();
+    });
+
+    searchInput?.addEventListener('input', applyFiltersAndSort);
+    pricingSelect?.addEventListener('change', applyFiltersAndSort);
+    sortSelect?.addEventListener('change', applyFiltersAndSort);
+
+    // Compare logic
+    let compareList: { slug: string; name: string; health: string; stars: string; pricing: string; cat: string }[] = [];
+    const compareBar = document.getElementById('compare-bar');
+    const compareStatus = document.getElementById('compare-status');
+    const compareOpenBtn = document.getElementById('compare-open-btn') as HTMLButtonElement | null;
+    const compareClearBtn = document.getElementById('compare-clear-btn');
+    const compareModal = document.getElementById('compare-modal') as HTMLDialogElement | null;
+    const compareBody = document.getElementById('compare-body');
+    const compareCloseBtn = document.getElementById('compare-close-btn');
+
+    function updateCompareUI() {
+      document.querySelectorAll<HTMLButtonElement>('[data-compare-btn]').forEach((btn) => {
+        const active = compareList.some((x) => x.slug === btn.dataset.compareBtn);
+        btn.classList.toggle('active', active);
+      });
+      if (compareBar) compareBar.classList.toggle('visible', compareList.length > 0);
+      if (compareStatus) {
+        compareStatus.textContent =
+          compareList.length === 2
+            ? `Ready: ${compareList[0].name} vs ${compareList[1].name}`
+            : `Selected ${compareList[0]?.name || ''} (pick 1 more)`;
+      }
+      if (compareOpenBtn) compareOpenBtn.disabled = compareList.length < 2;
+    }
+
+    document.querySelectorAll<HTMLButtonElement>('[data-compare-btn]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const slug = btn.dataset.compareBtn!;
+        const card = btn.closest<HTMLElement>('[data-tool-card]');
+        if (compareList.some((x) => x.slug === slug)) {
+          compareList = compareList.filter((x) => x.slug !== slug);
+        } else {
+          if (compareList.length >= 2) compareList.shift();
+          compareList.push({
+            slug,
+            name: btn.dataset.compareName || slug,
+            health: card?.dataset.health || '0',
+            stars: Number(card?.dataset.stars || 0).toLocaleString('en-US'),
+            pricing: card?.dataset.pricing || '-',
+            cat: card?.dataset.category || '-',
+          });
+        }
+        updateCompareUI();
+      });
+    });
+
+    compareClearBtn?.addEventListener('click', () => {
+      compareList = [];
+      updateCompareUI();
+    });
+
+    compareOpenBtn?.addEventListener('click', () => {
+      if (compareList.length < 2 || !compareBody) return;
+      const [a, b] = compareList;
+      compareBody.innerHTML = `
+        <table class="data-table">
+          <thead><tr><th>Metric</th><th>${a.name}</th><th>${b.name}</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Health Score</strong></td><td>${a.health}/100</td><td>${b.health}/100</td></tr>
+            <tr><td><strong>GitHub Stars</strong></td><td>★ ${a.stars}</td><td>★ ${b.stars}</td></tr>
+            <tr><td><strong>Pricing</strong></td><td>${a.pricing}</td><td>${b.pricing}</td></tr>
+            <tr><td><strong>Category</strong></td><td>${a.cat}</td><td>${b.cat}</td></tr>
+            <tr><td><strong>Full Review</strong></td><td><a href="/tool/${a.slug}">Open ${a.name} →</a></td><td><a href="/tool/${b.slug}">Open ${b.name} →</a></td></tr>
+          </tbody>
+        </table>`;
+      compareModal?.showModal();
+    });
+
+    compareCloseBtn?.addEventListener('click', () => compareModal?.close());
+    updateSavedUI();
   </script>
 </BaseLayout>

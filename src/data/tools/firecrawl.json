@@ -1,0 +1,55 @@
+{
+  "slug": "firecrawl",
+  "name": "Firecrawl",
+  "tagline": "Turn entire websites into clean markdown for AI agents and LLMs with a single API call.",
+  "summary": "Firecrawl is an open-source web crawler designed specifically for AI applications. It converts complex websites into structured markdown or JSON data, handling dynamic JavaScript rendering and bypassing anti-bot protections seamlessly.",
+  "category": "agents-automation",
+  "pricingModel": "Freemium",
+  "officialUrl": "https://firecrawl.dev",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/firecrawl/firecrawl",
+  "tags": [
+    "ai-agents",
+    "ai-crawler",
+    "ai-scraping",
+    "web-scraping",
+    "markdown"
+  ],
+  "pros": [
+    "Converts entire websites to LLM-ready markdown automatically",
+    "Handles JavaScript-heavy pages and modern web apps",
+    "Provides an easy-to-use API and open-source self-hosting option"
+  ],
+  "cons": [
+    "Rate limits apply on the free hosted tier",
+    "Self-hosting requires managing infrastructure for headless browsers"
+  ],
+  "useCases": [
+    "Feeding up-to-date web data into RAG pipelines",
+    "Training custom AI agents with domain-specific web content",
+    "Automating large-scale market research and competitor monitoring"
+  ],
+  "quickStartPrompt": {
+    "title": "Scrape a URL using Python",
+    "language": "python",
+    "code": "from firecrawl import FirecrawlApp\napp = FirecrawlApp(api_key=\"fc-YOUR_API_KEY\")\nresult = app.scrape_url('https://example.com')\nprint(result['markdown'])"
+  },
+  "openSourceAlternative": {
+    "name": "Crawlee",
+    "repoUrl": "https://github.com/apify/crawlee",
+    "license": "Apache-2.0",
+    "whyChoose": "Crawlee is a mature web scraping and browser automation library for Node.js that gives you complete programmatic control over complex crawling tasks.",
+    "costSavings": "Free and open-source with no API per-request fees when self-hosting."
+  },
+  "health": {
+    "score": 100,
+    "stars": 220068,
+    "forks": 11603,
+    "openIssues": 919,
+    "license": "AGPL-3.0",
+    "lastUpdated": "2026-12-13T20:48:44Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:28:01.087Z",
+  "updatedAt": "2026-12-14T00:28:01.087Z"
+}

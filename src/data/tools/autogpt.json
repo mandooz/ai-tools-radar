@@ -1,0 +1,55 @@
+{
+  "slug": "autogpt",
+  "name": "AutoGPT",
+  "tagline": "Empower your projects with autonomous AI agents for research and tasks.",
+  "summary": "AutoGPT is an experimental open-source application showcasing the capabilities of the GPT-4 language model. It chains together LLM 'thoughts' to autonomously achieve whatever goal you set, making it a foundational project in the agentic AI landscape.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://agpt.co",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Significant-Gravitas/AutoGPT",
+  "tags": [
+    "agentic-ai",
+    "agents",
+    "ai-agent-builder",
+    "autonomous-agents",
+    "workflow-automation"
+  ],
+  "pros": [
+    "Fully autonomous execution of multi-step complex tasks",
+    "Extensible plugin system for internet access and file management",
+    "Active open-source community with continuous updates and contributions"
+  ],
+  "cons": [
+    "Can easily enter infinite loops leading to high API costs",
+    "Reliability on complex, unstructured long-term tasks remains inconsistent"
+  ],
+  "useCases": [
+    "Autonomous market research and competitive analysis reporting",
+    "Automated software bug fixing and code generation workflows",
+    "Content generation and SEO optimization strategy planning"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Install Dependencies via Bash",
+    "language": "bash",
+    "code": "git clone https://github.com/Significant-Gravitas/AutoGPT.git && cd AutoGPT && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "LangChain",
+    "repoUrl": "https://github.com/langchain-ai/langchain",
+    "license": "MIT License",
+    "whyChoose": "LangChain offers a more robust, programmatic framework for building custom LLM applications and agents compared to the out-of-the-box rigid autonomous loop of AutoGPT.",
+    "costSavings": "LangChain is entirely free and open-source under the MIT license, helping developers avoid commercial platform lock-in while building bespoke agent architectures."
+  },
+  "health": {
+    "score": 90,
+    "stars": 188498,
+    "forks": 45795,
+    "openIssues": 876,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-14T00:07:19Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:28:28.777Z",
+  "updatedAt": "2026-12-14T00:28:28.777Z"
+}

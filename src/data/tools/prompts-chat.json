@@ -1,0 +1,55 @@
+{
+  "slug": "prompts-chat",
+  "name": "prompts.chat",
+  "tagline": "Discover, share, and collect community-curated prompts for ChatGPT and LLMs.",
+  "summary": "Prompts.chat (formerly Awesome ChatGPT Prompts) is a community-driven repository of prompts designed to get the best responses from conversational AI models. It offers an open-source platform where users can discover, test, and share prompts, and easily self-host the collection for internal organizational use.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://prompts.chat",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/f/prompts.chat",
+  "tags": [
+    "ai",
+    "chatgpt",
+    "prompts",
+    "community",
+    "open-source"
+  ],
+  "pros": [
+    "Extensive library of community-tested prompts",
+    "Completely free and open-source for self-hosting",
+    "Regularly updated with new use cases and models"
+  ],
+  "cons": [
+    "Lacks native execution environment for testing prompts inline",
+    "Quality of community-submitted prompts can vary"
+  ],
+  "useCases": [
+    "Bootstrapping system prompts for custom AI applications",
+    "Discovering specialized developer and writer personas",
+    "Self-hosting a private prompt library for enterprise teams"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and run locally",
+    "language": "bash",
+    "code": "git clone https://github.com/f/prompts.chat.git && cd prompts.chat && npm install && npm run dev"
+  },
+  "openSourceAlternative": {
+    "name": "Langfuse Prompt Management",
+    "repoUrl": "https://github.com/langfuse/langfuse",
+    "license": "MIT",
+    "whyChoose": "Choose Langfuse if you need advanced prompt versioning, analytics, and API integration rather than just a static list of community prompts.",
+    "costSavings": "Save hundreds of dollars a month on commercial LLM ops and prompt management platforms by utilizing a self-hosted open-source alternative."
+  },
+  "health": {
+    "score": 90,
+    "stars": 179970,
+    "forks": 22860,
+    "openIssues": 106,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-12T07:00:13Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:28:39.060Z",
+  "updatedAt": "2026-12-14T00:28:39.060Z"
+}

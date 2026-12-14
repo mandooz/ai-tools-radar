@@ -1,0 +1,55 @@
+{
+  "slug": "spec-kit",
+  "name": "spec-kit",
+  "tagline": "A comprehensive toolkit to bootstrap specification-driven development.",
+  "summary": "Spec-kit is a development toolkit designed to help engineering teams kickstart Specification-Driven Development (SDD) and structured PRD workflows. It streamlines the creation of engineering requirements and aligns AI coding assistants with project specifications. By standardizing the design phase, it bridges the gap between high-level product goals and technical execution.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.github.com/spec-kit/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/github/spec-kit",
+  "tags": [
+    "ai",
+    "copilot",
+    "development",
+    "engineering",
+    "prd"
+  ],
+  "pros": [
+    "Accelerates project initialization with structured templates",
+    "Improves alignment between product requirements and AI coding assistants",
+    "Promotes consistent engineering documentation practices"
+  ],
+  "cons": [
+    "Requires adoption of a specific specification-driven workflow",
+    "Limited utility for projects that do not rely on structured PRDs"
+  ],
+  "useCases": [
+    "Bootstrapping new software engineering projects with clear PRDs",
+    "Guiding AI code generation tools using precise technical specifications",
+    "Standardizing team-wide architectural planning and design documentation"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and initialize spec-kit via CLI",
+    "language": "bash",
+    "code": "pip install spec-kit && spec-kit init"
+  },
+  "openSourceAlternative": {
+    "name": "Cookiecutter",
+    "repoUrl": "https://github.com/cookiecutter/cookiecutter",
+    "license": "BSD-3-Clause",
+    "whyChoose": "While Cookiecutter provides general-purpose project scaffolding, spec-kit is specifically tailored for AI-assisted engineering and specification-driven development workflows.",
+    "costSavings": "Zero software licensing costs as both tools are fully open-source, with savings gained from reduced rework and faster specification phases."
+  },
+  "health": {
+    "score": 100,
+    "stars": 155438,
+    "forks": 13945,
+    "openIssues": 269,
+    "license": "MIT",
+    "lastUpdated": "2026-12-11T20:40:56Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:29:08.580Z",
+  "updatedAt": "2026-12-14T00:29:08.580Z"
+}

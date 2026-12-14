@@ -1,0 +1,55 @@
+{
+  "slug": "n8n",
+  "name": "n8n",
+  "tagline": "Fair-code workflow automation platform with native AI capabilities and visual builder.",
+  "summary": "n8n is a powerful workflow automation tool that allows developers and businesses to connect APIs, build complex data flows, and integrate AI agents. It features a node-based visual interface combined with custom JavaScript or Python code execution, and can be easily self-hosted for data privacy.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://n8n.io",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/n8n-io/n8n",
+  "tags": [
+    "ai",
+    "apis",
+    "automation",
+    "cli",
+    "data-flow"
+  ],
+  "pros": [
+    "Over 400 native integrations with popular apps and APIs",
+    "Fair-code license allowing easy self-hosting and full data control",
+    "Combines intuitive visual workflow building with custom code execution"
+  ],
+  "cons": [
+    "Complex self-hosted setups require maintenance and resource monitoring",
+    "Community edition has specific licensing restrictions for commercial hosted offerings"
+  ],
+  "useCases": [
+    "Building autonomous AI agent workflows with memory and tools",
+    "Automating data sync between disparate SaaS applications",
+    "Creating custom webhook receivers and event-driven backend pipelines"
+  ],
+  "quickStartPrompt": {
+    "title": "Run via Docker",
+    "language": "bash",
+    "code": "docker run -it --rm --name n8n -p 5678:5678 -v ~/.n8n:/home/node/.n8n docker.n8n.io/n8nio/n8n"
+  },
+  "openSourceAlternative": {
+    "name": "Apache Airflow",
+    "repoUrl": "https://github.com/apache/airflow",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose n8n over Airflow if you prefer visual node-based workflow creation, out-of-the-box native AI agent building nodes, and rapid integration with hundreds of third-party SaaS APIs without writing boilerplate integration code.",
+    "costSavings": "n8n saves hundreds of hours of custom integration development and maintenance by providing pre-built connectors for hundreds of popular services, reducing operational overhead for automation engineering teams."
+  },
+  "health": {
+    "score": 90,
+    "stars": 214052,
+    "forks": 61846,
+    "openIssues": 1205,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-14T00:27:13Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:28:13.458Z",
+  "updatedAt": "2026-12-14T00:28:13.458Z"
+}

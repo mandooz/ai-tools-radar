@@ -1,0 +1,55 @@
+{
+  "slug": "tradingagents",
+  "name": "TradingAgents",
+  "tagline": "Multi-agent LLM framework for automated finance research and trading strategies.",
+  "summary": "TradingAgents is a specialized multi-agent framework designed to conduct deep financial research and simulate investment strategies using large language models. By orchestrating specialized agent roles, it automates the synthesis of market data and trading hypotheses. This project aims to empower developers and researchers with an open-source platform for agentic finance exploration.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://tauric.ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/TauricResearch/TradingAgents",
+  "tags": [
+    "agent",
+    "finance",
+    "investment",
+    "llm",
+    "multiagent"
+  ],
+  "pros": [
+    "Leverages multi-agent architecture to simulate diverse financial expert roles",
+    "Open-source foundation allows custom agent integration and logic extension",
+    "Automates complex financial research workflows and data synthesis"
+  ],
+  "cons": [
+    "LLM-generated financial analyses may hallucinate or lack real-time risk validation",
+    "Requires significant API token usage and management for extensive research tasks"
+  ],
+  "useCases": [
+    "Simulating algorithmic trading strategies using multi-agent discussions",
+    "Automating macroeconomic research reports and asset valuation analysis",
+    "Developing custom financial assistant tools driven by LLM agents"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Setup Repository",
+    "language": "bash",
+    "code": "git clone https://github.com/TauricResearch/TradingAgents.git && cd TradingAgents && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "AutoGPT",
+    "repoUrl": "https://github.com/Significant-Gravitas/AutoGPT",
+    "license": "MIT",
+    "whyChoose": "Choose AutoGPT for a more mature, general-purpose agentic execution framework with a massive community, whereas TradingAgents is specifically tailored for niche financial research and multi-agent investment simulations.",
+    "costSavings": "Both are free and open-source, but AutoGPT features extensive out-of-the-box integrations that reduce custom development overhead for general agent workflows."
+  },
+  "health": {
+    "score": 100,
+    "stars": 126265,
+    "forks": 24132,
+    "openIssues": 174,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-13T20:12:36Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:30:18.106Z",
+  "updatedAt": "2026-12-14T00:30:18.106Z"
+}

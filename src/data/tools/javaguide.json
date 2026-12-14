@@ -1,0 +1,55 @@
+{
+  "slug": "javaguide",
+  "name": "JavaGuide",
+  "tagline": "The ultimate Java backend interview and technical guide for developers.",
+  "summary": "JavaGuide is a comprehensive knowledge repository designed for backend engineers and technical interviews. It covers core computer science principles, databases, distributed systems, high concurrency, and emerging AI application development.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://javaguide.cn",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Snailclimb/JavaGuide",
+  "tags": [
+    "java",
+    "interview",
+    "backend",
+    "distributed-systems",
+    "ai"
+  ],
+  "pros": [
+    "Extremely comprehensive coverage of Java backend and CS fundamentals",
+    "Regularly updated with modern industry trends like AI applications",
+    "Available in multiple languages with strong community backing"
+  ],
+  "cons": [
+    "Primarily tailored for the Chinese job market interview style",
+    "Some sections rely heavily on rote memorization rather than deep conceptual tutorials"
+  ],
+  "useCases": [
+    "Preparing for senior backend Java engineering interviews",
+    "Reviewing fundamental database and distributed systems architecture",
+    "Learning best practices for integrating AI features into backend services"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone repository via Git",
+    "language": "bash",
+    "code": "git clone https://github.com/Snailclimb/JavaGuide.git"
+  },
+  "openSourceAlternative": {
+    "name": "Coding Interviews",
+    "repoUrl": "https://github.com/geekxh/hello-algorithm",
+    "license": "MIT License",
+    "whyChoose": "Coding Interviews provides algorithmic problem-solving frameworks alongside technical interview preparation, making it broader for general software engineering.",
+    "costSavings": "Free and open-source alternative saving hundreds of dollars on premium coding interview bootcamps."
+  },
+  "health": {
+    "score": 100,
+    "stars": 159874,
+    "forks": 46059,
+    "openIssues": 22,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-11T11:22:55Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:29:00.295Z",
+  "updatedAt": "2026-12-14T00:29:00.295Z"
+}

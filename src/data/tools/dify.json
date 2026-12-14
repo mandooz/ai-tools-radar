@@ -1,0 +1,55 @@
+{
+  "slug": "dify",
+  "name": "Dify",
+  "tagline": "Open-source LLM app development platform for building agentic workflows and RAG pipelines.",
+  "summary": "Dify is an open-source LLM application development platform that combines workflow orchestration, RAG pipelines, agentic capabilities, and model management into an intuitive visual interface. It empowers teams to easily transition from prototyping to enterprise-grade production with robust self-hosting options.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://dify.ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/langgenius/dify",
+  "tags": [
+    "agentic-workflow",
+    "rag",
+    "llm",
+    "orchestration",
+    "self-hosted"
+  ],
+  "pros": [
+    "Combines visual workflow orchestration with powerful RAG pipeline management",
+    "Offers flexible deployment options including cloud, VPC, and self-hosted environments",
+    "Provides extensive native support for multiple LLM providers and external tools"
+  ],
+  "cons": [
+    "Can present a steep learning curve for users unfamiliar with advanced prompt engineering and orchestration",
+    "Deep customization of complex enterprise pipelines may require diving into the source code"
+  ],
+  "useCases": [
+    "Building enterprise knowledge retrieval systems using advanced RAG pipelines",
+    "Automating multi-step customer support workflows with autonomous AI agents",
+    "Rapidly prototyping and testing LLM-powered applications before production deployment"
+  ],
+  "quickStartPrompt": {
+    "title": "Deploy via Docker Compose",
+    "language": "bash",
+    "code": "git clone https://github.com/langgenius/dify.git && cd dify/docker && cp .env.example .env && docker compose up -d"
+  },
+  "openSourceAlternative": {
+    "name": "Flowise",
+    "repoUrl": "https://github.com/FlowiseAI/Flowise",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose Flowise if you prefer a Node.js-based drag-and-drop UI specifically built on LangChainJS for chaining LLM components, whereas Dify provides a more comprehensive out-of-the-box product experience with built-in RAG datasets and team collaboration features.",
+    "costSavings": "Both Dify and Flowise are free and open-source under permissive licenses, eliminating expensive commercial per-seat software subscription fees."
+  },
+  "health": {
+    "score": 90,
+    "stars": 162995,
+    "forks": 25791,
+    "openIssues": 1502,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-13T23:55:09Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:28:47.717Z",
+  "updatedAt": "2026-12-14T00:28:47.717Z"
+}

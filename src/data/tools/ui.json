@@ -1,0 +1,55 @@
+{
+  "slug": "ui",
+  "name": "shadcn/ui",
+  "tagline": "Beautifully designed, accessible components that you can copy, paste, and customize.",
+  "summary": "shadcn/ui is a collection of re-usable components that you can easily copy and paste into your web apps. Unlike traditional component libraries, it provides full ownership of the source code directly in your repository, allowing seamless modifications.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://ui.shadcn.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/shadcn-ui/ui",
+  "tags": [
+    "components",
+    "accessibility",
+    "tailwind",
+    "react",
+    "generative-ui"
+  ],
+  "pros": [
+    "Full ownership and control over component source code",
+    "Built on top of Tailwind CSS for easy styling",
+    "High accessibility standards using Radix UI primitives"
+  ],
+  "cons": [
+    "Not a traditional dependency package, so updates require manual copying",
+    "Limited to React and Tailwind CSS ecosystems"
+  ],
+  "useCases": [
+    "Building modern SaaS application dashboards",
+    "Developing accessible, custom design systems quickly",
+    "Integrating AI-generated user interfaces in developer tools"
+  ],
+  "quickStartPrompt": {
+    "title": "Initialize shadcn/ui in your project",
+    "language": "bash",
+    "code": "npx shadcn@latest init"
+  },
+  "openSourceAlternative": {
+    "name": "Radix UI Primitives",
+    "repoUrl": "https://github.com/radix-ui/primitives",
+    "license": "MIT License",
+    "whyChoose": "Choose Radix UI if you prefer an unstyled, headless component library distributed as an npm package with automated version updates.",
+    "costSavings": "Eliminates the maintenance overhead of managing multiple individual component files across large team codebases."
+  },
+  "health": {
+    "score": 100,
+    "stars": 130543,
+    "forks": 11423,
+    "openIssues": 1811,
+    "license": "MIT",
+    "lastUpdated": "2026-12-10T16:15:37Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:29:28.871Z",
+  "updatedAt": "2026-12-14T00:29:28.871Z"
+}

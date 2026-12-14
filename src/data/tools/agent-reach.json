@@ -1,0 +1,55 @@
+{
+  "slug": "agent-reach",
+  "name": "Agent-Reach",
+  "tagline": "Give your AI agent eyes to search and read the entire internet via CLI.",
+  "summary": "Agent-Reach is a powerful developer utility that equips AI agents with web-browsing and platform-searching capabilities. By bypassing expensive third-party APIs, it allows developers to extract content from major social platforms and web sources using a single command-line interface.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/Panniantong/Agent-Reach",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Panniantong/Agent-Reach",
+  "tags": [
+    "agent-infrastructure",
+    "ai-agent",
+    "ai-search",
+    "automation",
+    "bilibili"
+  ],
+  "pros": [
+    "Zero API fees for fetching data from major platforms",
+    "Single unified CLI for multi-platform search and reading",
+    "Integrates seamlessly with local workflows and Claude Code"
+  ],
+  "cons": [
+    "Subject to rate limiting and blocking by target platforms",
+    "Requires ongoing maintenance to handle web UI and schema changes"
+  ],
+  "useCases": [
+    "Gathering social sentiment analysis from Twitter and Reddit for AI pipelines",
+    "Extracting video transcripts and metadata from YouTube and Bilibili",
+    "Automating competitive research and developer content curation via CLI"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and Run Search via CLI",
+    "language": "bash",
+    "code": "git clone https://github.com/Panniantong/Agent-Reach.git && cd Agent-Reach && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "Browserbase",
+    "repoUrl": "https://github.com/browserbase/browserbase",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose Agent-Reach for lightweight, zero-cost CLI platform scraping, or use Browserbase for robust cloud-based browser automation infrastructure.",
+    "costSavings": "Agent-Reach saves hundreds of dollars in monthly API fees by scraping platforms directly instead of relying on paid enterprise connectors."
+  },
+  "health": {
+    "score": 100,
+    "stars": 120075,
+    "forks": 10884,
+    "openIssues": 224,
+    "license": "MIT",
+    "lastUpdated": "2026-12-12T07:17:28Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:30:26.546Z",
+  "updatedAt": "2026-12-14T00:30:26.546Z"
+}

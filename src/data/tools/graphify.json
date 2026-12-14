@@ -1,0 +1,55 @@
+{
+  "slug": "graphify",
+  "name": "graphify",
+  "tagline": "Turn any codebase into a queryable knowledge graph using deterministic AST parsing.",
+  "summary": "Graphify converts codebases, documentation, SQL schemas, configs, and PDFs into a rich, queryable knowledge graph without relying on vector stores. Designed as a skill for modern AI tools like Claude Code and Cursor, it uses local deterministic AST parsing to explain every edge.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/Graphify-Labs/graphify",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Graphify-Labs/graphify",
+  "tags": [
+    "ai-agents",
+    "ast",
+    "code-analysis",
+    "code-search",
+    "knowledge-graph"
+  ],
+  "pros": [
+    "No vector store required for semantic and structural queries",
+    "Local deterministic AST parsing ensures accurate relationship mapping",
+    "Seamless integration as a skill for popular developer tools like Cursor and Claude Code"
+  ],
+  "cons": [
+    "Initial graph generation can be resource-intensive on massive codebases",
+    "Steeper learning curve for developers unfamiliar with graph-based query structures"
+  ],
+  "useCases": [
+    "Mapping complex legacy codebases for rapid onboarding and navigation",
+    "Analyzing dependencies across multi-language projects and documentation",
+    "Enabling AI coding assistants to understand deep architectural relationships"
+  ],
+  "quickStartPrompt": {
+    "title": "Run via CLI",
+    "language": "bash",
+    "code": "npx graphify ./src"
+  },
+  "openSourceAlternative": {
+    "name": "CodeSee",
+    "repoUrl": "https://github.com/Codesee-io/codesee",
+    "license": "Apache 2.0",
+    "whyChoose": "Graphify focuses on local deterministic AST parsing and direct AI assistant integration without needing heavy vector databases.",
+    "costSavings": "Eliminates third-party hosted vector database costs and commercial proprietary code mapping SaaS subscriptions."
+  },
+  "health": {
+    "score": 100,
+    "stars": 160608,
+    "forks": 15488,
+    "openIssues": 1946,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-13T21:58:48Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:29:58.749Z",
+  "updatedAt": "2026-12-14T00:29:58.749Z"
+}
