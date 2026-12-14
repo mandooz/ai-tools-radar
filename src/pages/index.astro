@@ -14,33 +14,36 @@ const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source
 ---
 
 <BaseLayout title={SITE_CONFIG.name} description={SITE_CONFIG.description} canonicalPath="/">
-  <section class="hero">
-    <span class="hero-badge">
-      <span class="live-dot" aria-hidden="true"></span>
-      <span data-i18n="hero_badge">Live Automated AI Radar · Updated Daily</span>
-    </span>
-    <h1 data-i18n="hero_title">Discover Verified AI Tools &amp; Open-Source Alternatives</h1>
-    <p data-i18n="hero_sub">
-      Every tool includes an objective <strong>Project Health Score</strong>, free
-      open-source alternatives, and copy-ready quick-start prompts.
-    </p>
+  <section class="hero-3d">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-content">
+      <span class="hero-badge">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span data-i18n="hero_badge">Live 3D AI Radar · Updated Daily</span>
+      </span>
+      <h1 data-i18n="hero_title">Discover Verified AI Tools &amp; Open-Source Alternatives</h1>
+      <p data-i18n="hero_sub">
+        Every tool includes an objective <strong>Project Health Score</strong>, free
+        open-source alternatives, and copy-ready quick-start prompts.
+      </p>
 
-    <div class="hero-stats">
-      <div class="stat-item">
-        <span class="stat-val">{tools.length}</span>
-        <span class="stat-lbl">Indexed Tools</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-val">{avgHealth}/100</span>
-        <span class="stat-lbl">Avg Health Score</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-val">{openSourceCount}</span>
-        <span class="stat-lbl">100% Open Source</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-val">{(totalStars / 1000).toFixed(0)}K+</span>
-        <span class="stat-lbl">Combined Stars</span>
+      <div class="hero-stats">
+        <div class="stat-glass">
+          <span class="stat-val">{tools.length}</span>
+          <span class="stat-lbl" data-i18n="stat_tools">Indexed Tools</span>
+        </div>
+        <div class="stat-glass">
+          <span class="stat-val">{avgHealth}/100</span>
+          <span class="stat-lbl" data-i18n="stat_health">Avg Health Score</span>
+        </div>
+        <div class="stat-glass">
+          <span class="stat-val">{openSourceCount}</span>
+          <span class="stat-lbl" data-i18n="stat_os">100% Open Source</span>
+        </div>
+        <div class="stat-glass">
+          <span class="stat-val">{(totalStars / 1000).toFixed(0)}K+</span>
+          <span class="stat-lbl" data-i18n="stat_stars">Combined Stars</span>
+        </div>
       </div>
     </div>
   </section>
@@ -57,25 +60,27 @@ const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source
     </div>
     <div class="filter-controls">
       <select id="pricing-filter" class="select-input" aria-label="Filter by pricing">
-        <option value="all">All Pricing</option>
-        <option value="Open Source (Free)">Open Source (Free)</option>
-        <option value="Freemium">Freemium</option>
-        <option value="API Usage-Based">API Usage-Based</option>
-        <option value="Paid">Paid</option>
+        <option value="all" data-i18n="pricing_all">All Pricing</option>
+        <option value="Open Source (Free)" data-i18n="pricing_os">Open Source (Free)</option>
+        <option value="Freemium" data-i18n="pricing_free">Freemium</option>
+        <option value="API Usage-Based" data-i18n="pricing_api">API Usage-Based</option>
+        <option value="Paid" data-i18n="pricing_paid">Paid</option>
       </select>
       <select id="sort-select" class="select-input" aria-label="Sort tools">
-        <option value="newest">Sort: Newest</option>
-        <option value="health">Sort: Health Score</option>
-        <option value="stars">Sort: Most Stars</option>
+        <option value="newest" data-i18n="sort_newest">Sort: Newest</option>
+        <option value="health" data-i18n="sort_health">Sort: Health Score</option>
+        <option value="stars" data-i18n="sort_stars">Sort: Most Stars</option>
       </select>
       <button type="button" id="saved-only-btn" class="icon-btn">
-        ★ Saved (<span id="saved-count">0</span>)
+        ★ <span data-i18n="saved_label">Saved</span> (<span id="saved-count">0</span>)
       </button>
     </div>
   </div>
 
   <nav class="cat-pills" aria-label="Filter by category">
-    <a href="/" class="pill active">All ({tools.length})</a>
+    <a href="/" class="pill active" data-en={`All (${tools.length})`} data-ar={`الكل (${tools.length})`}>
+      All ({tools.length})
+    </a>
     {CATEGORIES.map((cat) => (
       <a href={`/category/${cat.slug}`} class="pill" data-en={`${cat.icon} ${cat.name}`} data-ar={`${cat.icon} ${cat.nameAr}`}>
         {cat.icon} {cat.name}
@@ -92,8 +97,8 @@ const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source
   </section>
 
   <div id="empty-state" class="panel" style="display:none; text-align:center; margin-top:1.5rem;">
-    <h3>No matching tools found</h3>
-    <p>Try clearing your search query or switching filters.</p>
+    <h3 data-i18n="empty_title">No matching tools found</h3>
+    <p data-i18n="empty_sub">Try clearing your search query or switching filters.</p>
   </div>
 
   <!-- Floating Comparison Bar -->
@@ -104,17 +109,123 @@ const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source
   </div>
 
   <!-- Comparison Modal -->
-  <dialog id="compare-modal" style="max-width:860px; width:92%; border-radius:16px; border:1px solid var(--border); background:var(--bg-card); color:var(--text); padding:1.5rem;">
+  <dialog id="compare-modal" style="max-width:860px; width:92%; border-radius:18px; border:1px solid var(--border); background:var(--bg-card); color:var(--text); padding:1.5rem; backdrop-filter:blur(20px);">
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
       <h2 style="margin:0;">Side-by-Side Comparison</h2>
-      <button type="button" id="compare-close-btn" class="icon-btn">✕ Close</button>
+      <button type="button" id="compare-close-btn" class="icon-btn">✕</button>
     </div>
     <div id="compare-body"></div>
   </dialog>
 
   <script>
-    const grid = document.getElementById('tools-grid');
+    // 1. Interactive 3D Neural Sphere Canvas in Hero
+    const canvas = document.getElementById('hero-canvas') as HTMLCanvasElement | null;
+    if (canvas) {
+      const ctx = canvas.getContext('2d');
+      let w = (canvas.width = canvas.offsetWidth);
+      let h = (canvas.height = canvas.offsetHeight);
+      window.addEventListener('resize', () => {
+        w = canvas.width = canvas.offsetWidth;
+        h = canvas.height = canvas.offsetHeight;
+      });
+
+      const N = 58;
+      const pts = Array.from({ length: N }, (_, i) => {
+        const phi = Math.acos(1 - (2 * (i + 0.5)) / N);
+        const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+        return {
+          x: Math.sin(phi) * Math.cos(theta),
+          y: Math.sin(phi) * Math.sin(theta),
+          z: Math.cos(phi),
+        };
+      });
+
+      let rotY = 0;
+      let rotX = 0.2;
+      let targetX = 0.2;
+      let targetY = 0;
+
+      canvas.parentElement?.addEventListener('mousemove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        targetY = ((e.clientX - rect.left) / rect.width - 0.5) * 0.9;
+        targetX = ((e.clientY - rect.top) / rect.height - 0.5) * 0.6;
+      });
+
+      function render3D() {
+        if (!ctx) return;
+        ctx.clearRect(0, 0, w, h);
+        rotY += 0.004 + (targetY - rotY) * 0.02;
+        rotX += (targetX - rotX) * 0.03;
+
+        const r = Math.min(w, h) * 0.42;
+        const cx = w / 2;
+        const cy = h / 2;
+        const cosY = Math.cos(rotY);
+        const sinY = Math.sin(rotY);
+        const cosX = Math.cos(rotX);
+        const sinX = Math.sin(rotX);
+
+        const projected = pts.map((p) => {
+          const x1 = p.x * cosY - p.z * sinY;
+          const z1 = p.z * cosY + p.x * sinY;
+          const y2 = p.y * cosX - z1 * sinX;
+          const z2 = z1 * cosX + p.y * sinX;
+          const scale = 2.4 / (2.4 - z2);
+          return { sx: cx + x1 * r * scale, sy: cy + y2 * r * scale, z: z2, scale };
+        });
+
+        // Connections
+        ctx.lineWidth = 0.8;
+        for (let i = 0; i < N; i++) {
+          for (let j = i + 1; j < N; j++) {
+            const dx = projected[i].sx - projected[j].sx;
+            const dy = projected[i].sy - projected[j].sy;
+            const d = Math.hypot(dx, dy);
+            if (d < r * 0.68) {
+              const alpha = (1 - d / (r * 0.68)) * 0.28;
+              ctx.strokeStyle = `rgba(99, 102, 241, ${alpha})`;
+              ctx.beginPath();
+              ctx.moveTo(projected[i].sx, projected[i].sy);
+              ctx.lineTo(projected[j].sx, projected[j].sy);
+              ctx.stroke();
+            }
+          }
+        }
+
+        // Nodes
+        projected.forEach((p) => {
+          const alpha = 0.25 + ((p.z + 1) / 2) * 0.65;
+          ctx.fillStyle = p.z > 0 ? `rgba(6, 182, 212, ${alpha})` : `rgba(129, 140, 248, ${alpha})`;
+          ctx.beginPath();
+          ctx.arc(p.sx, p.sy, 2.2 * p.scale, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        requestAnimationFrame(render3D);
+      }
+      render3D();
+    }
+
+    // 2. 3D Mouse-Tilt & Spotlight on Cards
     const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-tool-card]'));
+    cards.forEach((card) => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const rx = ((y / rect.height) - 0.5) * -9;
+        const ry = ((x / rect.width) - 0.5) * 9;
+        card.style.setProperty('--mx', `${x}px`);
+        card.style.setProperty('--my', `${y}px`);
+        card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-4px)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
+
+    // 3. Filter, Sort, Save, Compare Logic
+    const grid = document.getElementById('tools-grid');
     const searchInput = document.getElementById('tool-search') as HTMLInputElement | null;
     const pricingSelect = document.getElementById('pricing-filter') as HTMLSelectElement | null;
     const sortSelect = document.getElementById('sort-select') as HTMLSelectElement | null;
@@ -128,12 +239,13 @@ const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source
 
     function updateSavedUI() {
       const saved = getSaved();
+      const isAr = document.documentElement.getAttribute('lang') === 'ar';
       if (savedCountEl) savedCountEl.textContent = String(saved.length);
       document.querySelectorAll<HTMLButtonElement>('[data-save-btn]').forEach((btn) => {
         const slug = btn.dataset.saveBtn!;
         const isSaved = saved.includes(slug);
         btn.classList.toggle('active', isSaved);
-        btn.textContent = isSaved ? '★ Saved' : '☆ Save';
+        btn.textContent = isSaved ? (isAr ? '★ محفوظ' : '★ Saved') : (isAr ? '☆ حفظ' : '☆ Save');
       });
     }
 
@@ -182,13 +294,14 @@ const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source
 
     savedOnlyBtn?.addEventListener('click', () => {
       savedOnly = !savedOnly;
-      savedOnlyBtn.style.borderColor = savedOnly ? 'var(--accent)' : 'var(--border)';
+      savedOnlyBtn.style.borderColor = savedOnly ? 'var(--border-glow)' : 'var(--border)';
       applyFiltersAndSort();
     });
 
     searchInput?.addEventListener('input', applyFiltersAndSort);
     pricingSelect?.addEventListener('change', applyFiltersAndSort);
     sortSelect?.addEventListener('change', applyFiltersAndSort);
+    window.addEventListener('radar:langchange', updateSavedUI);
 
     // Compare logic
     let compareList: { slug: string; name: string; health: string; stars: string; pricing: string; cat: string }[] = [];
@@ -209,8 +322,8 @@ const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source
       if (compareStatus) {
         compareStatus.textContent =
           compareList.length === 2
-            ? `Ready: ${compareList[0].name} vs ${compareList[1].name}`
-            : `Selected ${compareList[0]?.name || ''} (pick 1 more)`;
+            ? `${compareList[0].name} vs ${compareList[1].name}`
+            : `${compareList[0]?.name || ''} (+1)`;
       }
       if (compareOpenBtn) compareOpenBtn.disabled = compareList.length < 2;
     }
@@ -252,7 +365,7 @@ const openSourceCount = tools.filter((t) => t.pricingModel.includes('Open Source
             <tr><td><strong>GitHub Stars</strong></td><td>★ ${a.stars}</td><td>★ ${b.stars}</td></tr>
             <tr><td><strong>Pricing</strong></td><td>${a.pricing}</td><td>${b.pricing}</td></tr>
             <tr><td><strong>Category</strong></td><td>${a.cat}</td><td>${b.cat}</td></tr>
-            <tr><td><strong>Full Review</strong></td><td><a href="/tool/${a.slug}">Open ${a.name} →</a></td><td><a href="/tool/${b.slug}">Open ${b.name} →</a></td></tr>
+            <tr><td><strong>Review</strong></td><td><a href="/tool/${a.slug}">${a.name} →</a></td><td><a href="/tool/${b.slug}">${b.name} →</a></td></tr>
           </tbody>
         </table>`;
       compareModal?.showModal();

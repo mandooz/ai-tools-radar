@@ -12,7 +12,7 @@ const healthClass = tool.health.score >= 75 ? 'health-high' : 'health-mid';
 ---
 
 <article
-  class="card"
+  class="card-3d"
   data-tool-card
   data-slug={tool.slug}
   data-name={tool.name.toLowerCase()}
@@ -40,7 +40,9 @@ const healthClass = tool.health.score >= 75 ? 'health-high' : 'health-mid';
 
   <div class="card-meta">
     {categoryObj && (
-      <span class="tag">{categoryObj.icon} {categoryObj.name}</span>
+      <span class="tag" data-en={`${categoryObj.icon} ${categoryObj.name}`} data-ar={`${categoryObj.icon} ${categoryObj.nameAr}`}>
+        {categoryObj.icon} {categoryObj.name}
+      </span>
     )}
     <span class="tag">{tool.pricingModel}</span>
     {tool.health.stars !== undefined && (
@@ -50,13 +52,13 @@ const healthClass = tool.health.score >= 75 ? 'health-high' : 'health-mid';
 
   <div class="card-footer">
     <div class="card-actions">
-      <button type="button" class="mini-btn" data-save-btn={tool.slug} title="Save to Favorites">
+      <button type="button" class="mini-btn" data-save-btn={tool.slug}>
         ☆ Save
       </button>
-      <button type="button" class="mini-btn" data-compare-btn={tool.slug} data-compare-name={tool.name} title="Compare Tool">
+      <button type="button" class="mini-btn" data-compare-btn={tool.slug} data-compare-name={tool.name} data-i18n="compare_btn">
         ⚖️ Compare
       </button>
     </div>
-    <a href={`/tool/${tool.slug}`}>Details →</a>
+    <a href={`/tool/${tool.slug}`} data-i18n="details_btn">Details →</a>
   </div>
 </article>
