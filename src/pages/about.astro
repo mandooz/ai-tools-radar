@@ -1,0 +1,24 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '@/config/site';
+---
+
+<BaseLayout
+  title="About Us"
+  description={`Learn how ${SITE_CONFIG.name} tracks AI tools and open-source repositories using official APIs and objective health metrics.`}
+  canonicalPath="/about"
+>
+  <article class="panel" style="max-width: 820px; margin: 0 auto;">
+    <h1>About {SITE_CONFIG.name}</h1>
+    <p>
+      <strong>{SITE_CONFIG.name}</strong> is an independent directory and intelligence radar for
+      artificial intelligence tools, open-weight models, and developer utilities.
+    </p>
+    <h2>How Our Data Works</h2>
+    <ul>
+      <li><strong>Official Sources Only:</strong> We index trending projects from public, authorized APIs including GitHub, HuggingFace, and HackerNews.</li>
+      <li><strong>Objective Health Score:</strong> Every repository and tool is scored transparently using real activity signals (stars, forks, license clarity, and recent maintenance).</li>
+      <li><strong>Open-Source First:</strong> Whenever a commercial tool is listed, we highlight free or self-hosted open-source alternatives to help builders save costs.</li>
+    </ul>
+  </article>
+</BaseLayout>

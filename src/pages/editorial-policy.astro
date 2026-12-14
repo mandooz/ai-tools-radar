@@ -1,0 +1,29 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '@/config/site';
+---
+
+<BaseLayout
+  title="Editorial Policy"
+  description={`Editorial standards, AI-assisted analysis disclosure, and scoring methodology for ${SITE_CONFIG.name}.`}
+  canonicalPath="/editorial-policy"
+>
+  <article class="panel" style="max-width: 820px; margin: 0 auto;">
+    <h1>Editorial Policy &amp; Methodology</h1>
+    <p>
+      At <strong>{SITE_CONFIG.name}</strong>, transparency and accuracy are our top priorities.
+    </p>
+    <h2>AI-Assisted Curation</h2>
+    <p>
+      We combine real-time repository telemetry from official APIs with structured AI synthesis to
+      summarize features, identify open-source alternatives, and generate quick-start prompts.
+      Metrics such as GitHub stars, forks, and software licenses are pulled directly from source APIs
+      without manual inflation.
+    </p>
+    <h2>Affiliate &amp; Advertising Disclosure</h2>
+    <p>
+      This site may display third-party advertisements and affiliate links. Commissions earned do not
+      influence a tool's Project Health Score or our open-source alternative recommendations.
+    </p>
+  </article>
+</BaseLayout>

@@ -1,0 +1,20 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '@/config/site';
+---
+
+<BaseLayout
+  title="Contact"
+  description={`Contact ${SITE_CONFIG.name} to submit an AI tool or report outdated information.`}
+  canonicalPath="/contact"
+>
+  <article class="panel" style="max-width: 820px; margin: 0 auto;">
+    <h1>Contact Us</h1>
+    <p>
+      Have a correction, open-source project suggestion, or partnership inquiry? Reach out to us at:
+    </p>
+    <p>
+      <strong>Email:</strong> <a href={`mailto:${SITE_CONFIG.email}`}>{SITE_CONFIG.email}</a>
+    </p>
+  </article>
+</BaseLayout>

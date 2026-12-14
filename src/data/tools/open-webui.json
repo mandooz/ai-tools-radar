@@ -1,0 +1,49 @@
+{
+  "slug": "open-webui",
+  "name": "Open WebUI",
+  "tagline": "Extensible, self-hosted ChatGPT-style interface for Ollama and OpenAI-compatible LLMs.",
+  "summary": "Open WebUI is a feature-rich, offline-first web interface for running local and remote large language models. It supports Ollama, OpenAI-compatible APIs, built-in RAG document search, web search integration, and multi-user role management without vendor lock-in.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://openwebui.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/open-webui/open-webui",
+  "tags": ["ollama", "self-hosted", "rag", "chat-ui", "local-llm"],
+  "pros": [
+    "Runs completely offline with local models via Ollama",
+    "Built-in RAG pipeline for PDFs, docs, and web pages",
+    "Active community with frequent updates and Docker support"
+  ],
+  "cons": [
+    "Requires Docker or local Python/Node setup",
+    "Heavy local models still need capable GPU VRAM"
+  ],
+  "useCases": [
+    "Private company AI chat portal with zero data leakage",
+    "Local document Q&A and research assistant",
+    "Unified dashboard for switching between local and cloud models"
+  ],
+  "quickStartPrompt": {
+    "title": "Launch Open WebUI with Docker",
+    "language": "bash",
+    "code": "docker run -d -p 3000:8080 --add-host=host.docker.internal:host.docker.internal -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main"
+  },
+  "openSourceAlternative": {
+    "name": "LibreChat",
+    "repoUrl": "https://github.com/danny-avila/LibreChat",
+    "license": "MIT",
+    "whyChoose": "Lighter multi-provider chat interface focused on API orchestration and assistants.",
+    "costSavings": "Saves $20+/month per seat compared to ChatGPT Team or Plus."
+  },
+  "health": {
+    "score": 96,
+    "stars": 85000,
+    "forks": 10200,
+    "openIssues": 420,
+    "license": "MIT",
+    "lastUpdated": "2026-12-10T00:00:00Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:00:00Z",
+  "updatedAt": "2026-12-14T00:00:00Z"
+}

@@ -1,0 +1,49 @@
+name: Daily AI Tools Radar Update
+
+on:
+  schedule:
+    # Runs automatically every day at 06:00 UTC
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch trending AI tools & enrich with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: 'gemini-3.5-flash-lite'
+          MAX_NEW_PER_RUN: '5'
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run update-content
+
+      - name: Verify Astro typecheck and build
+        run: npm run build
+
+      - name: Commit and push new tools
+        run: |
+          git config user.name "AI Tools Radar Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add src/data/tools/
+          if git diff --staged --quiet; then
+            echo "No new tools to commit."
+          else
+            git commit -m "chore: add daily AI tools update"
+            git push
+          fi

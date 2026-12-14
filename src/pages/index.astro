@@ -1,0 +1,66 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ToolCard from '@/components/ToolCard.astro';
+import AdSlot from '@/components/AdSlot.astro';
+import { getAllTools } from '@/lib/tools';
+import { SITE_CONFIG, CATEGORIES } from '@/config/site';
+
+const tools = getAllTools();
+---
+
+<BaseLayout title={SITE_CONFIG.name} description={SITE_CONFIG.description} canonicalPath="/">
+  <section class="hero">
+    <span class="hero-badge">Updated Daily via Official APIs + AI Analysis</span>
+    <h1>Discover Verified AI Tools &amp; Open-Source Alternatives</h1>
+    <p>
+      Every tool includes an objective <strong>Project Health Score</strong>, free
+      open-source alternatives, and copy-ready quick-start prompts.
+    </p>
+    <div class="search-bar">
+      <input
+        id="tool-search"
+        type="search"
+        class="search-input"
+        placeholder="Search tools, models, tags (e.g. rag, agent, local)..."
+        aria-label="Search AI tools"
+      />
+    </div>
+  </section>
+
+  <nav class="cat-pills" aria-label="Filter by category">
+    <a href="/" class="pill active">All ({tools.length})</a>
+    {CATEGORIES.map((cat) => (
+      <a href={`/category/${cat.slug}`} class="pill">{cat.name}</a>
+    ))}
+  </nav>
+
+  <AdSlot slot="inArticleNative" />
+
+  {tools.length === 0 ? (
+    <div class="panel" style="text-align:center;">
+      <h2>No tools indexed yet</h2>
+      <p>Run <code>npm run update-content</code> to fetch and analyze the latest AI tools.</p>
+    </div>
+  ) : (
+    <section class="tools-grid" id="tools-grid" aria-label="AI Tools Directory">
+      {tools.map((tool) => (
+        <ToolCard tool={tool} />
+      ))}
+    </section>
+  )}
+
+  <script>
+    const input = document.getElementById('tool-search') as HTMLInputElement | null;
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-tool-card]'));
+
+    input?.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      cards.forEach((card) => {
+        const name = card.dataset.name || '';
+        const tags = card.dataset.tags || '';
+        const match = !q || name.includes(q) || tags.includes(q);
+        card.style.display = match ? '' : 'none';
+      });
+    });
+  </script>
+</BaseLayout>

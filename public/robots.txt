@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://world360hub.com/sitemap-index.xml

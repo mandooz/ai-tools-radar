@@ -1,0 +1,24 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE_CONFIG } from '@/config/site';
+---
+
+<BaseLayout
+  title="Terms of Service"
+  description={`Terms of Service for ${SITE_CONFIG.name}.`}
+  canonicalPath="/terms"
+>
+  <article class="panel" style="max-width: 820px; margin: 0 auto;">
+    <h1>Terms of Service</h1>
+    <p>
+      By accessing {SITE_CONFIG.name}, you agree to use the information provided for lawful
+      informational and educational purposes.
+    </p>
+    <h2>Disclaimer</h2>
+    <p>
+      All tool descriptions, pricing models, and quick-start prompts are provided "as is" without
+      warranty of any kind. Always verify software licenses, pricing, and security before deploying
+      third-party tools in production.
+    </p>
+  </article>
+</BaseLayout>

@@ -1,0 +1,49 @@
+{
+  "slug": "n8n-ai-workflows",
+  "name": "n8n",
+  "tagline": "Fair-code workflow automation platform with native AI agent nodes and self-hosting.",
+  "summary": "n8n combines visual node-based automation with full JavaScript/Python code flexibility and native LangChain AI agent nodes. You can connect 400+ apps, trigger webhooks, and orchestrate autonomous LLM workflows on your own server.",
+  "category": "agents-automation",
+  "pricingModel": "Freemium",
+  "officialUrl": "https://n8n.io",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/n8n-io/n8n",
+  "tags": ["automation", "ai-agents", "workflows", "webhooks", "self-hosted"],
+  "pros": [
+    "Self-hostable for free on any basic VPS",
+    "Visual debugger with custom JS/Python code nodes",
+    "Native support for Gemini, OpenAI, and local Ollama models"
+  ],
+  "cons": [
+    "Fair-code license restricts reselling as a hosted SaaS",
+    "Complex multi-agent loops require careful error handling"
+  ],
+  "useCases": [
+    "Automated RSS/API content summarization and publishing",
+    "Customer support triage and CRM enrichment",
+    "Scheduled data scraping and report generation"
+  ],
+  "quickStartPrompt": {
+    "title": "Run n8n Locally via Docker",
+    "language": "bash",
+    "code": "docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n"
+  },
+  "openSourceAlternative": {
+    "name": "Activepieces",
+    "repoUrl": "https://github.com/activepieces/activepieces",
+    "license": "MIT",
+    "whyChoose": "Fully MIT-licensed Zapier alternative with clean TypeScript pieces.",
+    "costSavings": "Saves $50–$300/month compared to Zapier or Make enterprise plans."
+  },
+  "health": {
+    "score": 95,
+    "stars": 72000,
+    "forks": 18500,
+    "openIssues": 350,
+    "license": "Sustainable Use License",
+    "lastUpdated": "2026-12-12T00:00:00Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:00:00Z",
+  "updatedAt": "2026-12-14T00:00:00Z"
+}

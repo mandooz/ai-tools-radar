@@ -1,0 +1,55 @@
+{
+  "slug": "openclaw",
+  "name": "openclaw",
+  "tagline": "The open-source AI assistant that executes real tasks across any OS.",
+  "summary": "OpenClaw is a versatile AI assistant designed to take direct action across multiple operating systems and platforms. Emphasizing data ownership and flexibility, it bridges the gap between conversational AI and practical system-level automation.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://openclaw.ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/openclaw/openclaw",
+  "tags": [
+    "ai",
+    "assistant",
+    "automation",
+    "cross-platform",
+    "open-source"
+  ],
+  "pros": [
+    "Cross-platform support across any operating system",
+    "Strong focus on data privacy and ownership",
+    "Capable of executing real system-level tasks"
+  ],
+  "cons": [
+    "Steeper setup curve compared to cloud-only tools",
+    "Potential security risks if granted broad system permissions"
+  ],
+  "useCases": [
+    "Automating repetitive local file management tasks",
+    "Cross-platform developer workflow orchestration",
+    "Self-hosted privacy-focused personal productivity"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via Bash",
+    "language": "bash",
+    "code": "git clone https://github.com/openclaw/openclaw.git && cd openclaw && ./install.sh"
+  },
+  "openSourceAlternative": {
+    "name": "AutoGPT",
+    "repoUrl": "https://github.com/Significant-Gravitas/AutoGPT",
+    "license": "MIT License",
+    "whyChoose": "Choose OpenClaw for its robust multi-OS architecture and emphasis on user data ownership compared to AutoGPT.",
+    "costSavings": "Free and open source, eliminating subscription fees for commercial agent platforms."
+  },
+  "health": {
+    "score": 100,
+    "stars": 396121,
+    "forks": 83233,
+    "openIssues": 10757,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T23:56:19Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-13T23:57:54.313Z",
+  "updatedAt": "2026-12-13T23:57:54.313Z"
+}

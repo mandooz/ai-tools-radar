@@ -1,0 +1,55 @@
+{
+  "slug": "rea",
+  "name": "rea",
+  "tagline": "Reverse engineer anything from app behavior down to native binaries using AI.",
+  "summary": "rea is an AI-powered CLI tool designed to reverse engineer applications, analyzing everything from high-level app behavior down to low-level native binaries. It integrates seamlessly with modern developer workflows and agent systems to accelerate code comprehension and auditing.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://rea.tools",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/morluto/rea",
+  "tags": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code",
+    "cli"
+  ],
+  "pros": [
+    "Capable of analyzing both high-level app behavior and low-level native binaries",
+    "Integrates smoothly with CLI workflows and AI agent ecosystems",
+    "Accelerates the reverse engineering process for complex applications"
+  ],
+  "cons": [
+    "Steep learning curve for developers unfamiliar with binary analysis",
+    "May require fine-tuning prompts for highly obfuscated codebases"
+  ],
+  "useCases": [
+    "Auditing closed-source binaries and application behavior",
+    "Analyzing Android applications for security vulnerabilities",
+    "Understanding legacy or undocumented C/C++ codebases"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via Bash",
+    "language": "bash",
+    "code": "git clone https://github.com/morluto/rea.git && cd rea && cargo build --release"
+  },
+  "openSourceAlternative": {
+    "name": "Ghidra",
+    "repoUrl": "https://github.com/NationalSecurityAgency/ghidra",
+    "license": "Apache-2.0",
+    "whyChoose": "Ghidra is an industry-standard software reverse engineering suite developed by the NSA, offering robust static analysis and a massive community, whereas rea leverages modern AI agents for streamlined automation.",
+    "costSavings": "Completely free and open-source, saving thousands on enterprise reverse engineering tool licenses."
+  },
+  "health": {
+    "score": 100,
+    "stars": 498408,
+    "forks": 119745,
+    "openIssues": 1160,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T23:52:50Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-13T23:57:48.151Z",
+  "updatedAt": "2026-12-13T23:57:48.151Z"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "superpowers",
+  "name": "superpowers",
+  "tagline": "An agentic skills framework and software development methodology that actually works.",
+  "summary": "Superpowers is an innovative agentic skills framework and software development methodology designed to streamline the software life cycle. It bridges the gap between AI capabilities and structured engineering practices, helping developers build more reliable systems.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/obra/superpowers",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/obra/superpowers",
+  "tags": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc"
+  ],
+  "pros": [
+    "Provides a structured methodology for AI agents",
+    "Improves brainstorming and coding workflows",
+    "Integrates seamlessly into existing software development life cycles"
+  ],
+  "cons": [
+    "Requires familiarity with agentic workflows",
+    "Documentation may still be evolving as an early-stage framework"
+  ],
+  "useCases": [
+    "Automating software design and brainstorming sessions",
+    "Guiding AI coding agents through complex development steps",
+    "Standardizing the SDLC using agent-driven methodologies"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Explore",
+    "language": "bash",
+    "code": "git clone https://github.com/obra/superpowers.git && cd superpowers"
+  },
+  "openSourceAlternative": {
+    "name": "AutoGPT",
+    "repoUrl": "https://github.com/Significant-Gravitas/AutoGPT",
+    "license": "MIT",
+    "whyChoose": "Choose AutoGPT if you need a fully autonomous agent loop out of the box, whereas superpowers focuses specifically on a methodology and skills framework for software development.",
+    "costSavings": "Free and open source under its respective license, saving thousands on proprietary agent orchestration tools."
+  },
+  "health": {
+    "score": 100,
+    "stars": 337320,
+    "forks": 30114,
+    "openIssues": 236,
+    "license": "MIT",
+    "lastUpdated": "2026-12-12T00:33:23Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-13T23:58:00.322Z",
+  "updatedAt": "2026-12-13T23:58:00.322Z"
+}

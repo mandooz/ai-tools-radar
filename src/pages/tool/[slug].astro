@@ -1,0 +1,224 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AdSlot from '@/components/AdSlot.astro';
+import ToolCard from '@/components/ToolCard.astro';
+import { getAllTools, getRelatedTools } from '@/lib/tools';
+import { CATEGORIES, SITE_CONFIG } from '@/config/site';
+
+export function getStaticPaths() {
+  const tools = getAllTools();
+  return tools.map((tool) => ({
+    params: { slug: tool.slug },
+    props: { tool },
+  }));
+}
+
+const { tool } = Astro.props;
+const category = CATEGORIES.find((c) => c.slug === tool.category);
+const related = getRelatedTools(tool, 3);
+const healthClass = tool.health.score >= 75 ? 'health-high' : 'health-mid';
+
+const softwareSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: tool.name,
+  description: tool.tagline,
+  applicationCategory: category?.name || 'AI Application',
+  operatingSystem: 'Web, Cross-Platform',
+  url: tool.officialUrl,
+  datePublished: tool.publishedAt,
+  dateModified: tool.updatedAt,
+  offers: {
+    '@type': 'Offer',
+    price: tool.pricingModel.includes('Free') ? '0' : undefined,
+    priceCurrency: 'USD',
+  },
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_CONFIG.url },
+    ...(category
+      ? [
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: category.name,
+            item: `${SITE_CONFIG.url}/category/${category.slug}`,
+          },
+        ]
+      : []),
+    {
+      '@type': 'ListItem',
+      position: category ? 3 : 2,
+      name: tool.name,
+      item: `${SITE_CONFIG.url}/tool/${tool.slug}`,
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={`${tool.name} Review, Health Score & Open-Source Alternative`}
+  description={tool.tagline}
+  canonicalPath={`/tool/${tool.slug}`}
+  ogType="article"
+  jsonLd={[softwareSchema, breadcrumbSchema]}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> /{' '}
+    {category && (
+      <>
+        <a href={`/category/${category.slug}`}>{category.name}</a> /{' '}
+      </>
+    )}
+    <span>{tool.name}</span>
+  </nav>
+
+  <div class="detail-layout">
+    <article>
+      <header class="panel">
+        <div class="card-top" style="margin-bottom: 0.75rem;">
+          <h1 style="margin: 0; font-size: clamp(1.6rem, 3vw, 2.2rem);">{tool.name}</h1>
+          <span class={`health-badge ${healthClass}`}>
+            Health {tool.health.score}/100 · {tool.health.statusLabel}
+          </span>
+        </div>
+        <p style="font-size: 1.1rem; color: var(--text-muted); margin-top: 0;">{tool.tagline}</p>
+
+        <div class="card-meta" style="margin-bottom: 1.25rem;">
+          <span class="tag">{tool.pricingModel}</span>
+          <span class="tag">Source: {tool.sourcePlatform}</span>
+          {tool.tags.map((tag) => (
+            <span class="tag">#{tag}</span>
+          ))}
+        </div>
+
+        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+          <a href={tool.officialUrl} target="_blank" rel="noopener noreferrer nofollow" class="btn btn-primary">
+            Visit Official Website ↗
+          </a>
+          <a href={tool.sourceUrl} target="_blank" rel="noopener noreferrer nofollow" class="btn btn-outline">
+            View Source ({tool.sourcePlatform})
+          </a>
+        </div>
+      </header>
+
+      <section class="panel">
+        <h2>Executive Summary</h2>
+        <p>{tool.summary}</p>
+
+        <h3>Key Use Cases</h3>
+        <ul>
+          {tool.useCases.map((uc) => (
+            <li>{uc}</li>
+          ))}
+        </ul>
+
+        <div class="pros-cons">
+          <div>
+            <h3 style="color: var(--green);">Pros</h3>
+            <ul>
+              {tool.pros.map((p) => (
+                <li>{p}</li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3 style="color: var(--amber);">Limitations</h3>
+            <ul>
+              {tool.cons.map((c) => (
+                <li>{c}</li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <AdSlot slot="inArticleNative" />
+
+      {tool.openSourceAlternative && (
+        <section class="panel" style="border-color: rgba(16, 185, 129, 0.4);">
+          <h2>Open-Source Alternative &amp; Cost Savings</h2>
+          <p>
+            Looking for a self-hosted or free alternative to <strong>{tool.name}</strong>?
+          </p>
+          <p>
+            <strong>{tool.openSourceAlternative.name}</strong> ({tool.openSourceAlternative.license}) —{' '}
+            {tool.openSourceAlternative.whyChoose}
+          </p>
+          <p>
+            <strong>Estimated Savings:</strong> {tool.openSourceAlternative.costSavings}
+          </p>
+          <a
+            href={tool.openSourceAlternative.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer nofollow"
+            class="btn btn-outline"
+          >
+            Explore {tool.openSourceAlternative.name} Repository ↗
+          </a>
+        </section>
+      )}
+
+      <section class="panel">
+        <h2>Quick-Start: {tool.quickStartPrompt.title}</h2>
+        <div class="code-box">
+          <button class="copy-btn" type="button" data-copy={tool.quickStartPrompt.code}>
+            Copy
+          </button>
+          <pre style="margin: 0;"><code>{tool.quickStartPrompt.code}</code></pre>
+        </div>
+      </section>
+    </article>
+
+    <aside>
+      <div class="panel">
+        <h2>Live Health Metrics</h2>
+        <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem;">
+          <li><strong>Health Score:</strong> {tool.health.score} / 100</li>
+          <li><strong>Status:</strong> {tool.health.statusLabel}</li>
+          {tool.health.stars !== undefined && (
+            <li><strong>GitHub Stars:</strong> {tool.health.stars.toLocaleString('en-US')}</li>
+          )}
+          {tool.health.forks !== undefined && (
+            <li><strong>Forks:</strong> {tool.health.forks.toLocaleString('en-US')}</li>
+          )}
+          {tool.health.license && (
+            <li><strong>License:</strong> {tool.health.license}</li>
+          )}
+          <li><strong>Last Verified:</strong> {new Date(tool.updatedAt).toLocaleDateString('en-US')}</li>
+        </ul>
+      </div>
+
+      <AdSlot slot="sidebarSquare" />
+    </aside>
+  </div>
+
+  {related.length > 0 && (
+    <section style="margin-top: 2.5rem;">
+      <h2>Related Tools</h2>
+      <div class="tools-grid">
+        {related.map((item) => (
+          <ToolCard tool={item} />
+        ))}
+      </div>
+    </section>
+  )}
+
+  <script>
+    document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const text = btn.dataset.copy || '';
+        await navigator.clipboard.writeText(text);
+        const orig = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => {
+          btn.textContent = orig;
+        }, 1500);
+      });
+    });
+  </script>
+</BaseLayout>

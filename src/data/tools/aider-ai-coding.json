@@ -1,0 +1,49 @@
+{
+  "slug": "aider-ai-coding",
+  "name": "Aider",
+  "tagline": "AI pair programming in your terminal that edits multiple files and commits clean Git diffs.",
+  "summary": "Aider is an open-source CLI coding assistant that maps your entire Git repository, applies coordinated edits across multiple files, runs linters/tests, and automatically creates clean Git commits. It works with Gemini, Claude, GPT, and local models.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://aider.chat",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Aider-AI/aider",
+  "tags": ["cli", "coding-assistant", "git", "pair-programming", "python"],
+  "pros": [
+    "Deep Git integration with automatic undoable commits",
+    "Works with almost any LLM API or local Ollama model",
+    "Repository map keeps context tokens low and accurate"
+  ],
+  "cons": [
+    "Terminal-only workflow may intimidate non-CLI users",
+    "Large repositories still require selective file context"
+  ],
+  "useCases": [
+    "Refactoring legacy codebases with automated test verification",
+    "Building new features from terminal specifications",
+    "Zero-subscription coding assistant using pay-as-you-go APIs"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and Start Aider with Gemini",
+    "language": "bash",
+    "code": "pip install aider-install && aider-install && aider --model gemini/gemini-2.5-flash"
+  },
+  "openSourceAlternative": {
+    "name": "Continue.dev",
+    "repoUrl": "https://github.com/continuedev/continue",
+    "license": "Apache-2.0",
+    "whyChoose": "Best choice if you prefer an in-IDE sidebar inside VS Code or JetBrains.",
+    "costSavings": "Saves $10–$20/month compared to proprietary IDE subscriptions."
+  },
+  "health": {
+    "score": 92,
+    "stars": 31000,
+    "forks": 2900,
+    "openIssues": 210,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-11T00:00:00Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-14T00:00:00Z",
+  "updatedAt": "2026-12-14T00:00:00Z"
+}

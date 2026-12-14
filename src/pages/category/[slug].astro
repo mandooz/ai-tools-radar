@@ -1,0 +1,58 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ToolCard from '@/components/ToolCard.astro';
+import AdSlot from '@/components/AdSlot.astro';
+import { CATEGORIES } from '@/config/site';
+import { getToolsByCategory } from '@/lib/tools';
+
+export function getStaticPaths() {
+  return CATEGORIES.map((cat) => ({
+    params: { slug: cat.slug },
+    props: { category: cat },
+  }));
+}
+
+const { category } = Astro.props;
+const tools = getToolsByCategory(category.slug);
+---
+
+<BaseLayout
+  title={category.name}
+  description={`${category.description} Explore ${tools.length} verified tools with health scores and open-source alternatives.`}
+  canonicalPath={`/category/${category.slug}`}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> / <span>{category.name}</span>
+  </nav>
+
+  <section class="hero" style="padding-top: 1rem;">
+    <h1>{category.name}</h1>
+    <p>{category.description}</p>
+  </section>
+
+  <nav class="cat-pills" aria-label="Categories">
+    <a href="/" class="pill">All Tools</a>
+    {CATEGORIES.map((cat) => (
+      <a
+        href={`/category/${cat.slug}`}
+        class={`pill ${cat.slug === category.slug ? 'active' : ''}`}
+      >
+        {cat.name}
+      </a>
+    ))}
+  </nav>
+
+  <AdSlot slot="inArticleNative" />
+
+  {tools.length === 0 ? (
+    <div class="panel" style="text-align:center;">
+      <p>New tools in this category are added automatically during daily updates.</p>
+    </div>
+  ) : (
+    <section class="tools-grid">
+      {tools.map((tool) => (
+        <ToolCard tool={tool} />
+      ))}
+    </section>
+  )}
+</BaseLayout>
