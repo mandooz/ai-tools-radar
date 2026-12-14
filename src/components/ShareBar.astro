@@ -68,10 +68,10 @@ const encTitle = encodeURIComponent(title);
     Reddit
   </a>
   <button type="button" class="share-btn" data-native-share style="display:none;">
-    📤 Share
+    Share
   </button>
   <button type="button" class="share-btn" data-copy-link={url} data-i18n="copy_link">
-    🔗 Copy Link
+    Copy Link
   </button>
 </div>
 
@@ -93,7 +93,7 @@ const encTitle = encodeURIComponent(title);
       await navigator.clipboard.writeText(url);
       const isAr = document.documentElement.getAttribute('lang') === 'ar';
       const orig = copyBtn.textContent;
-      copyBtn.textContent = isAr ? '✅ تم النسخ!' : '✅ Copied!';
+      copyBtn.textContent = isAr ? 'تم النسخ' : 'Copied!';
       setTimeout(() => {
         copyBtn.textContent = orig;
       }, 1600);

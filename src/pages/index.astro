@@ -62,10 +62,10 @@ const ecosystems = [
       <div class="dock-top">
         <div class="dock-tabs">
           <button type="button" class="dock-tab active" data-dock-tab="trending" data-i18n="dock_featured">
-            🔥 Trending Picks
+            Trending Picks
           </button>
           <button type="button" class="dock-tab" data-dock-tab="opensource" data-i18n="dock_opensource">
-            🏆 Top Free
+            Top Free
           </button>
         </div>
         <span style="font-size:0.78rem; color:#94a3b8; font-weight:700;">
@@ -144,17 +144,17 @@ const ecosystems = [
         All Tools
       </button>
       <button type="button" class="tab-btn" data-cat-tab="top" data-i18n="tab_top">
-        🔥 Top Rated
+        Top Rated
       </button>
       {CATEGORIES.map((cat) => (
         <button
           type="button"
           class="tab-btn"
           data-cat-tab={cat.slug}
-          data-en={`${cat.icon} ${cat.name}`}
-          data-ar={`${cat.icon} ${cat.nameAr}`}
+          data-en={cat.name}
+          data-ar={cat.nameAr}
         >
-          {cat.icon} {cat.name}
+          {cat.name}
         </button>
       ))}
     </div>
@@ -173,7 +173,7 @@ const ecosystems = [
         <option value="newest" data-i18n="sort_newest">Sort: Newest</option>
       </select>
       <button type="button" id="saved-only-btn" class="icon-btn">
-        ★ <span data-i18n="saved_label">Saved</span> (<span id="saved-count">0</span>)
+        <span data-i18n="saved_label">Saved</span> (<span id="saved-count">0</span>)
       </button>
     </div>
   </div>
@@ -199,7 +199,7 @@ const ecosystems = [
 
   <!-- Smart AI Stack Finder -->
   <section class="finder-card" aria-label="Smart AI Stack Finder">
-    <h2 style="margin:0 0 0.35rem; font-size:1.25rem;" data-i18n="finder_title">🧭 Smart AI Stack Finder</h2>
+    <h2 style="margin:0 0 0.35rem; font-size:1.25rem;" data-i18n="finder_title">Smart AI Stack Finder</h2>
     <p style="margin:0 0 0.9rem; color:var(--text-muted); font-size:0.9rem;" data-i18n="finder_sub">
       Pick your goal and budget to instantly get the top 3 verified AI tools.
     </p>
@@ -211,10 +211,10 @@ const ecosystems = [
           type="button"
           class={`finder-chip ${idx === 0 ? 'active' : ''}`}
           data-finder-goal={cat.slug}
-          data-en={`${cat.icon} ${cat.name}`}
-          data-ar={`${cat.icon} ${cat.nameAr}`}
+          data-en={cat.name}
+          data-ar={cat.nameAr}
         >
-          {cat.icon} {cat.name}
+          {cat.name}
         </button>
       ))}
     </div>
@@ -226,7 +226,7 @@ const ecosystems = [
         <button type="button" class="finder-chip" data-finder-budget="any" data-en="Any Pricing" data-ar="أي سعر">Any Pricing</button>
       </div>
       <button type="button" id="finder-run-btn" class="btn btn-primary" data-i18n="finder_btn">
-        Find Best 3 Tools ⚡
+        Find Best 3 Tools
       </button>
     </div>
 
@@ -235,7 +235,7 @@ const ecosystems = [
 
   <!-- Free Open-Source Alternatives Showcase -->
   <section class="panel" style="margin-top:2rem;">
-    <h2 data-i18n="alt_showcase_title">💸 Popular Paid vs Free Open-Source Alternatives</h2>
+    <h2 data-i18n="alt_showcase_title">Popular Paid vs Free Open-Source Alternatives</h2>
     <div style="overflow-x:auto;">
       <table class="data-table">
         <thead>
@@ -265,7 +265,7 @@ const ecosystems = [
   {featuredPromptTool && (
     <section class="panel" style="margin-top:2rem;">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
-        <h2 style="margin:0;" data-i18n="daily_prompt_title">⚡ Daily Power Prompt — Ready to Copy</h2>
+        <h2 style="margin:0;" data-i18n="daily_prompt_title">Daily Power Prompt — Ready to Copy</h2>
         <a href={`/tool/${featuredPromptTool.slug}`} style="font-size:0.86rem; font-weight:700;">
           {featuredPromptTool.name}: {featuredPromptTool.quickStartPrompt.title} →
         </a>
@@ -282,7 +282,7 @@ const ecosystems = [
   {latestNews.length > 0 && (
     <section style="margin-top:2.25rem;">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
-        <h2 style="margin:0;" data-i18n="home_news_title">📰 Latest AI News &amp; ArXiv Research</h2>
+        <h2 style="margin:0;" data-i18n="home_news_title">Latest AI News &amp; ArXiv Research</h2>
         <a href="/news" class="btn btn-outline">View All AI News →</a>
       </div>
       <div class="tools-grid">
@@ -309,14 +309,14 @@ const ecosystems = [
   {latestGuides.length > 0 && (
     <section style="margin-top:2.25rem;">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
-        <h2 style="margin:0;" data-i18n="home_guides_title">📖 Deep Comparison Guides</h2>
+        <h2 style="margin:0;" data-i18n="home_guides_title">Deep Comparison Guides</h2>
         <a href="/guides" class="btn btn-outline">All Guides &amp; Cost Calc →</a>
       </div>
       <div class="tools-grid">
         {latestGuides.map((g) => (
           <article class="tool-card-pro">
             <div class="card-body">
-              <span class="tag" style="align-self:flex-start;">📖 {g.readMinutes} min read</span>
+              <span class="tag" style="align-self:flex-start;">{g.readMinutes} min read</span>
               <h3 class="card-title"><a href={`/guides/${g.slug}`}>{g.title}</a></h3>
               <p class="card-tagline">{g.tagline}</p>
               <div class="card-footer">
@@ -446,7 +446,7 @@ const ecosystems = [
         const slug = btn.dataset.saveBtn!;
         const isSaved = saved.includes(slug);
         btn.classList.toggle('active', isSaved);
-        btn.textContent = isSaved ? (isAr ? '★ محفوظ' : '★ Saved') : (isAr ? '☆ حفظ' : '☆ Save');
+        btn.textContent = isSaved ? (isAr ? 'محفوظ' : 'Saved') : (isAr ? 'حفظ' : 'Save');
       });
     }
 
@@ -533,7 +533,7 @@ const ecosystems = [
         } else {
           await navigator.clipboard.writeText(url);
           const orig = btn.textContent;
-          btn.textContent = '✅ Copied';
+          btn.textContent = 'Copied';
           setTimeout(() => {
             btn.textContent = orig;
           }, 1400);

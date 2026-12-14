@@ -53,28 +53,42 @@ const currentYear = new Date().getFullYear();
   </head>
   <body>
     <div class="top-ribbon">
-      <span data-i18n="ribbon_text">⚡ Live Automated AI Intelligence · Updated Daily with Free Open-Source Alternatives</span>
+      <span data-i18n="ribbon_text">Live Automated AI Intelligence — Updated Daily with Free Open-Source Alternatives</span>
       <a href="/trending" data-i18n="ribbon_cta">Explore Trending →</a>
     </div>
 
     <header class="site-header">
       <div class="container header-inner">
         <a href="/" class="brand">
-          <span class="brand-cube" aria-hidden="true">⚡</span>
+          <img
+            src="/images/logo.jpg"
+            alt={SITE_CONFIG.name}
+            class="brand-logo-img"
+            width="34"
+            height="34"
+          />
           <span data-i18n="brand_name">{SITE_CONFIG.name}</span>
         </a>
 
         <nav class="nav-links" id="main-nav" aria-label="Main Navigation">
-          <a href="/" class="nav-item" data-i18n="nav_all">Directory</a>
+          <a href="/" class="nav-item" data-i18n="nav_all">Tools</a>
 
           <div class="mega-wrap" id="mega-wrap">
             <button type="button" class="nav-item" id="mega-btn" aria-expanded="false">
-              <span data-i18n="nav_explore">Explore</span> ▾
+              <span data-i18n="nav_explore">Explore</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
             </button>
             <div class="mega-menu" id="mega-menu">
               {CATEGORIES.map((cat) => (
                 <a href={`/category/${cat.slug}`} class="mega-link">
-                  <span class="mega-icon">{cat.icon}</span>
+                  <span class="mega-icon">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 8v8M8 12h8" />
+                    </svg>
+                  </span>
                   <div>
                     <strong style="display:block; font-size:0.88rem;" data-en={cat.name} data-ar={cat.nameAr}>
                       {cat.name}
@@ -83,28 +97,65 @@ const currentYear = new Date().getFullYear();
                   </div>
                 </a>
               ))}
+              <a href="/trending" class="mega-link">
+                <span class="mega-icon">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M3 17l6-6 4 4 8-8" />
+                    <path d="M17 7h4v4" />
+                  </svg>
+                </span>
+                <div>
+                  <strong style="display:block; font-size:0.88rem;" data-i18n="nav_trending">Trending</strong>
+                  <span style="font-size:0.76rem; color:var(--text-muted);">Fastest-growing AI tools &amp; agents.</span>
+                </div>
+              </a>
+              <a href="/top-open-source-ai-tools" class="mega-link">
+                <span class="mega-icon">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polygon points="12 2 15 9 22 9 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9 9 9" />
+                  </svg>
+                </span>
+                <div>
+                  <strong style="display:block; font-size:0.88rem;" data-i18n="nav_top">Top Open Source</strong>
+                  <span style="font-size:0.76rem; color:var(--text-muted);">Best 100% free self-hosted AI stacks.</span>
+                </div>
+              </a>
             </div>
           </div>
 
-          <a href="/trending" class="nav-item" data-i18n="nav_trending">🔥 Trending</a>
-          <a href="/news" class="nav-item" data-i18n="nav_news">📰 AI News</a>
-          <a href="/guides" class="nav-item" data-i18n="nav_guides">📖 Guides</a>
-          <a href="/calculator" class="nav-item" data-i18n="nav_calc">🧮 Cost Calc</a>
-          <a href="/top-open-source-ai-tools" class="nav-item" data-i18n="nav_top">🏆 Top Free</a>
+          <a href="/news" class="nav-item" data-i18n="nav_news">AI News</a>
+          <a href="/guides" class="nav-item" data-i18n="nav_guides">Guides</a>
+          <a href="/calculator" class="nav-item" data-i18n="nav_calc">Calculator</a>
         </nav>
 
         <div class="header-actions">
           <button type="button" class="header-search-btn" id="open-global-search" aria-label="Global Search">
-            <span>🔍</span>
-            <span class="search-kbd-hide" data-i18n="header_search">Search AI tools...</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M21 21l-4.3-4.3" />
+            </svg>
+            <span class="search-kbd-hide" data-i18n="header_search">Search</span>
             <span class="kbd search-kbd-hide">Ctrl K</span>
           </button>
+
           <button type="button" class="icon-btn" id="lang-toggle" title="Switch Language (EN / AR)">
-            🌐 <span id="lang-label">العربية</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            <span id="lang-label">العربية</span>
           </button>
-          <button type="button" class="icon-btn" id="theme-toggle" title="Toggle Dark / Light Mode">
-            <span id="theme-icon">☀️</span>
+
+          <button type="button" class="icon-btn" id="theme-toggle" title="Toggle Dark / Light Mode" aria-label="Toggle Theme">
+            <svg id="theme-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg id="theme-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" style="display:none;" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
           </button>
+
           <button
             type="button"
             class="icon-btn mobile-menu-btn"
@@ -112,7 +163,9 @@ const currentYear = new Date().getFullYear();
             aria-label="Toggle Menu"
             aria-expanded="false"
           >
-            ☰
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
           </button>
         </div>
       </div>
@@ -139,11 +192,11 @@ const currentYear = new Date().getFullYear();
           <span>© {currentYear} {SITE_CONFIG.name}.</span>
         </div>
         <nav class="footer-links" aria-label="Footer Navigation">
-          <a href="/trending" data-i18n="nav_trending">🔥 Trending</a>
-          <a href="/news" data-i18n="nav_news">📰 AI News</a>
-          <a href="/guides" data-i18n="nav_guides">📖 Guides</a>
-          <a href="/calculator" data-i18n="nav_calc">🧮 Cost Calc</a>
-          <a href="/top-open-source-ai-tools" data-i18n="nav_top">🏆 Top Free</a>
+          <a href="/trending" data-i18n="nav_trending">Trending</a>
+          <a href="/news" data-i18n="nav_news">AI News</a>
+          <a href="/guides" data-i18n="nav_guides">Guides</a>
+          <a href="/calculator" data-i18n="nav_calc">Calculator</a>
+          <a href="/top-open-source-ai-tools" data-i18n="nav_top">Top Open Source</a>
           <a href="/about" data-i18n="footer_about">About</a>
           <a href="/editorial-policy" data-i18n="footer_editorial">Editorial Policy</a>
           <a href="/privacy-policy" data-i18n="footer_privacy">Privacy Policy</a>
@@ -153,7 +206,7 @@ const currentYear = new Date().getFullYear();
       </div>
     </footer>
 
-    <!-- Global Instant Search Modal (Available on ALL Pages) -->
+    <!-- Global Instant Search Modal -->
     <dialog id="global-search-modal" class="search-modal" aria-label="Global AI Tool Search">
       <div style="display:flex; gap:0.5rem; align-items:center;">
         <input
@@ -163,7 +216,7 @@ const currentYear = new Date().getFullYear();
           placeholder="Search 50+ AI tools, agents, LLMs, tags..."
           autofocus
         />
-        <button type="button" id="close-global-search" class="icon-btn">✕</button>
+        <button type="button" id="close-global-search" class="icon-btn">Close</button>
       </div>
       <div id="global-search-results" class="global-search-results">
         <div style="color:var(--text-muted); font-size:0.86rem; padding:0.5rem;">
@@ -179,19 +232,19 @@ const currentYear = new Date().getFullYear();
     <script>
       const I18N: Record<string, { en: string; ar: string }> = {
         ribbon_text: {
-          en: '⚡ Live Automated AI Intelligence · Updated Daily with Free Open-Source Alternatives',
-          ar: '⚡ رادار ذكاء اصطناعي تلقائي · يتحدث يومياً بالبدائل المجانية والمفتوحة',
+          en: 'Live Automated AI Intelligence — Updated Daily with Free Open-Source Alternatives',
+          ar: 'رادار ذكاء اصطناعي تلقائي — يتحدث يومياً بالبدائل المجانية والمفتوحة',
         },
         ribbon_cta: { en: 'Explore Trending →', ar: 'استكشف الرائج ←' },
         brand_name: { en: 'World360 AI Radar', ar: 'رادار الذكاء الاصطناعي' },
-        nav_all: { en: 'Directory', ar: 'الدليل' },
+        nav_all: { en: 'Tools', ar: 'الأدوات' },
         nav_explore: { en: 'Explore', ar: 'الأقسام' },
-        nav_trending: { en: '🔥 Trending', ar: '🔥 الرائج' },
-        nav_news: { en: '📰 AI News', ar: '📰 أخبار والأبحاث' },
-        nav_guides: { en: '📖 Guides', ar: '📖 الأدلة والمقارنات' },
-        nav_calc: { en: '🧮 Cost Calc', ar: '🧮 حاسبة التكلفة' },
-        nav_top: { en: '🏆 Top Free', ar: '🏆 الأفضل مجاناً' },
-        header_search: { en: 'Search AI tools...', ar: 'ابحث عن أداة...' },
+        nav_trending: { en: 'Trending', ar: 'الرائج' },
+        nav_news: { en: 'AI News', ar: 'الأخبار والأبحاث' },
+        nav_guides: { en: 'Guides', ar: 'الأدلة' },
+        nav_calc: { en: 'Calculator', ar: 'الحاسبة' },
+        nav_top: { en: 'Top Open Source', ar: 'الأفضل مجاناً' },
+        header_search: { en: 'Search', ar: 'بحث' },
         hero_badge: { en: 'Live AI Radar · Updated Daily via Official APIs', ar: 'رادار ذكاء اصطناعي حي · يتحدث يومياً' },
         hero_title_1: { en: 'Discover, Compare & Self-Host', ar: 'اكتشف وقارن وشغّل' },
         hero_title_hi: { en: 'The Best AI Stack', ar: 'أفضل أدوات الذكاء الاصطناعي' },
@@ -199,11 +252,11 @@ const currentYear = new Date().getFullYear();
           en: 'Objective Project Health Scores, visual previews, free open-source alternatives, and copy-ready prompts.',
           ar: 'تقييمات صحة حقيقية، معاينات مرئية، بدائل مفتوحة المصدر مجانية، وأوامر تشغيل جاهزة للنسخ.',
         },
-        dock_featured: { en: '🔥 Trending Picks', ar: '🔥 مختارات رائجة' },
-        dock_opensource: { en: '🏆 Top Free', ar: '🏆 الأعلى مجاناً' },
+        dock_featured: { en: 'Trending Picks', ar: 'مختارات رائجة' },
+        dock_opensource: { en: 'Top Free', ar: 'الأعلى مجاناً' },
         marquee_lbl: { en: 'TRACKING LEADING OPEN-SOURCE ECOSYSTEMS & AI FRAMEWORKS', ar: 'نتابع أقوى أنظمة ومشاريع الذكاء الاصطناعي المفتوحة عالمياً' },
         tab_all: { en: 'All Tools', ar: 'كل الأدوات' },
-        tab_top: { en: '🔥 Top Rated', ar: '🔥 الأعلى تقييماً' },
+        tab_top: { en: 'Top Rated', ar: 'الأعلى تقييماً' },
         pricing_all: { en: 'All Pricing', ar: 'كل الأسعار' },
         pricing_os: { en: 'Open Source (Free)', ar: 'مفتوح المصدر (مجاني)' },
         pricing_free: { en: 'Freemium', ar: 'مجاني جزئياً' },
@@ -213,13 +266,13 @@ const currentYear = new Date().getFullYear();
         sort_health: { en: 'Sort: Health Score', ar: 'الترتيب: الأعلى صحة' },
         sort_stars: { en: 'Sort: Most Stars', ar: 'الترتيب: الأكثر نجوماً' },
         saved_label: { en: 'Saved', ar: 'المحفوظة' },
-        compare_btn: { en: '⚖️ Compare', ar: '⚖️ مقارنة' },
+        compare_btn: { en: 'Compare', ar: 'مقارنة' },
         details_btn: { en: 'Explore →', ar: 'استكشف ←' },
         load_more: { en: 'Show All Tools', ar: 'عرض كل الأدوات' },
         empty_title: { en: 'No matching tools found', ar: 'لم يتم العثور على أدوات مطابقة' },
         empty_sub: { en: 'Try clearing your search query or switching filters.', ar: 'جرب مسح البحث أو تغيير الفلتر.' },
         share_title: { en: 'Share this page:', ar: 'شارك الصفحة:' },
-        copy_link: { en: '🔗 Copy Link', ar: '🔗 نسخ الرابط' },
+        copy_link: { en: 'Copy Link', ar: 'نسخ الرابط' },
         exec_summary: { en: 'Executive Summary', ar: 'الملخص التنفيذي' },
         key_use_cases: { en: 'Key Use Cases', ar: 'أهم الاستخدامات' },
         pros_lbl: { en: 'Pros', ar: 'المميزات' },
@@ -230,31 +283,40 @@ const currentYear = new Date().getFullYear();
         related_tools: { en: 'Related Tools', ar: 'أدوات مشابهة' },
         visit_official: { en: 'Visit Official Website ↗', ar: 'زيارة الموقع الرسمي ↗' },
         view_source: { en: 'View Source', ar: 'عرض المصدر' },
-        deploy_title: { en: '🚀 Deploy & Self-Host on Cloud', ar: '🚀 استضافة وتشغيل الأداة سحابياً' },
+        deploy_title: { en: 'Deploy & Self-Host on Cloud', ar: 'استضافة وتشغيل الأداة سحابياً' },
         deploy_sub: {
           en: 'Run this open-source stack on your own server with full data privacy and zero monthly seat fees.',
           ar: 'شغّل الأداة على سيرفرك الخاص بخصوصية كاملة وبدون اشتراكات شهرية.',
         },
-        finder_title: { en: '🧭 Smart AI Stack Finder', ar: '🧭 مكتشف الأدوات الذكي' },
+        finder_title: { en: 'Smart AI Stack Finder', ar: 'مكتشف الأدوات الذكي' },
         finder_sub: {
           en: 'Pick your goal and budget to instantly get the top 3 verified AI tools.',
           ar: 'اختر هدفك وميزانيتك للحصول فوراً على أفضل 3 أدوات موثوقة.',
         },
         finder_goal: { en: '1. Choose Goal:', ar: '١. اختر الهدف:' },
         finder_budget: { en: '2. Budget:', ar: '٢. الميزانية:' },
-        finder_btn: { en: 'Find Best 3 Tools ⚡', ar: 'اعرض أفضل 3 أدوات ⚡' },
+        finder_btn: { en: 'Find Best 3 Tools', ar: 'اعرض أفضل 3 أدوات' },
         badge_title: { en: 'Embed Live Health Badge (GitHub README)', ar: 'تضمين شارة التقييم الحية في GitHub' },
         faq_title: { en: 'Frequently Asked Questions', ar: 'الأسئلة الشائعة' },
-        alt_showcase_title: { en: '💸 Popular Paid vs Free Open-Source Alternatives', ar: '💸 مقارنة سريعة لأشهر البدائل المجانية المفتوحة' },
+        alt_showcase_title: { en: 'Popular Paid vs Free Open-Source Alternatives', ar: 'مقارنة سريعة لأشهر البدائل المجانية المفتوحة' },
         news_page_title: { en: 'AI News & Research Briefs', ar: 'أخبار وأبحاث الذكاء الاصطناعي' },
-        news_page_sub: { en: 'Zero hype. Real research papers and major AI releases distilled into why it matters and key takeaways.', ar: 'أحدث الأبحاث العلمية والأخبار التقنية ملخصة بوضوح بدون ضجيج.' },
+        news_page_sub: {
+          en: 'Zero hype. Real research papers and major AI releases distilled into why it matters and key takeaways.',
+          ar: 'أحدث الأبحاث العلمية والأخبار التقنية ملخصة بوضوح بدون ضجيج.',
+        },
         guides_page_title: { en: 'Deep AI Comparison Guides', ar: 'أدلة المقارنة العميقة' },
-        guides_page_sub: { en: 'Side-by-side architecture breakdowns, real hardware requirements, and cost-saving verdicts.', ar: 'مقارنات تقنية شاملة لمتطلبات التشغيل وتوفير التكلفة.' },
+        guides_page_sub: {
+          en: 'Side-by-side architecture breakdowns, real hardware requirements, and cost-saving verdicts.',
+          ar: 'مقارنات تقنية شاملة لمتطلبات التشغيل وتوفير التكلفة.',
+        },
         calc_title: { en: 'AI API & Token Cost Calculator', ar: 'حاسبة تكلفة الذكاء الاصطناعي والـ Tokens' },
-        calc_sub: { en: 'Compare monthly bills across Gemini, OpenAI, Anthropic, and 100% free self-hosted Ollama models.', ar: 'قارن التكلفة الشهرية بين Gemini وOpenAI وClaude والتشغيل المحلي المجاني عبر Ollama.' },
-        home_news_title: { en: '📰 Latest AI News & ArXiv Research', ar: '📰 أحدث أخبار وأبحاث الذكاء الاصطناعي' },
-        home_guides_title: { en: '📖 Deep Comparison Guides', ar: '📖 أدلة المقارنة الاحترافية' },
-        daily_prompt_title: { en: '⚡ Daily Power Prompt — Ready to Copy', ar: '⚡ برومبت اليوم الاحترافي — جاهز للنسخ' },
+        calc_sub: {
+          en: 'Compare monthly bills across Gemini, OpenAI, Anthropic, and 100% free self-hosted Ollama models.',
+          ar: 'قارن التكلفة الشهرية بين Gemini وOpenAI وClaude والتشغيل المحلي المجاني عبر Ollama.',
+        },
+        home_news_title: { en: 'Latest AI News & ArXiv Research', ar: 'أحدث أخبار وأبحاث الذكاء الاصطناعي' },
+        home_guides_title: { en: 'Deep Comparison Guides', ar: 'أدلة المقارنة الاحترافية' },
+        daily_prompt_title: { en: 'Daily Power Prompt — Ready to Copy', ar: 'برومبت اليوم الاحترافي — جاهز للنسخ' },
         footer_tag: { en: 'Automated AI & Open-Source Intelligence.', ar: 'ذكاء اصطناعي ومصادر مفتوحة بتحديث تلقائي.' },
         footer_about: { en: 'About', ar: 'من نحن' },
         footer_editorial: { en: 'Editorial Policy', ar: 'سياسة التحرير' },
@@ -301,8 +363,10 @@ const currentYear = new Date().getFullYear();
       function applyTheme(theme: 'dark' | 'light') {
         document.documentElement.setAttribute('data-theme', theme);
         localStorage.setItem('radar_theme_v2', theme);
-        const icon = document.getElementById('theme-icon');
-        if (icon) icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+        const sun = document.getElementById('theme-icon-sun');
+        const moon = document.getElementById('theme-icon-moon');
+        if (sun) sun.style.display = theme === 'dark' ? 'block' : 'none';
+        if (moon) moon.style.display = theme === 'dark' ? 'none' : 'block';
       }
 
       const initTheme = (localStorage.getItem('radar_theme_v2') as 'dark' | 'light') || 'light';
@@ -311,7 +375,7 @@ const currentYear = new Date().getFullYear();
       applyLang(initLang);
 
       document.getElementById('theme-toggle')?.addEventListener('click', () => {
-        const cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+        const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
         applyTheme(cur === 'dark' ? 'light' : 'dark');
       });
 
@@ -320,7 +384,6 @@ const currentYear = new Date().getFullYear();
         applyLang(cur === 'en' ? 'ar' : 'en');
       });
 
-      // Mega-Menu & Mobile Drawer
       const megaWrap = document.getElementById('mega-wrap');
       const megaBtn = document.getElementById('mega-btn');
       megaBtn?.addEventListener('click', (e) => {
@@ -337,7 +400,6 @@ const currentYear = new Date().getFullYear();
         menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       });
 
-      // Global Search Modal (Ctrl+K or Header Button)
       const searchModal = document.getElementById('global-search-modal') as HTMLDialogElement | null;
       const openSearchBtn = document.getElementById('open-global-search');
       const closeSearchBtn = document.getElementById('close-global-search');
@@ -385,7 +447,7 @@ const currentYear = new Date().getFullYear();
               .map(
                 (m) => `
             <a href="/tool/${m.slug}" class="global-result-item">
-              <img src="${m.avatarUrl}" alt="" width="32" height="32" style="border-radius:8px; object-fit:cover;" onerror="this.src='/icon.svg'" />
+              <img src="${m.avatarUrl}" alt="" width="32" height="32" style="border-radius:8px; object-fit:cover;" data-fallback="/images/logo.jpg" />
               <div style="flex:1; min-width:0;">
                 <div style="font-weight:700; font-size:0.92rem;">${m.name}</div>
                 <div style="font-size:0.78rem; color:var(--text-muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${m.tagline}</div>
@@ -413,7 +475,6 @@ const currentYear = new Date().getFullYear();
         });
       }
 
-      // Global clean image fallback handler (zero inline onerror attributes)
       document.addEventListener(
         'error',
         (event) => {

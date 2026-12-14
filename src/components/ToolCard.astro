@@ -48,10 +48,10 @@ const toolFullUrl = `${SITE_CONFIG.url}/tool/${tool.slug}`;
         class="card-avatar"
         src={avatarUrl}
         alt=""
-        width="34"
-        height="34"
+        width="36"
+        height="36"
         loading="lazy"
-        data-fallback="/icon.svg"
+        data-fallback="/images/logo.jpg"
       />
       <div style="min-width:0; flex:1;">
         <h3 class="card-title">
@@ -60,10 +60,10 @@ const toolFullUrl = `${SITE_CONFIG.url}/tool/${tool.slug}`;
         {categoryObj && (
           <span
             style="font-size:0.75rem; color:var(--text-muted); font-weight:600;"
-            data-en={`${categoryObj.icon} ${categoryObj.name}`}
-            data-ar={`${categoryObj.icon} ${categoryObj.nameAr}`}
+            data-en={categoryObj.name}
+            data-ar={categoryObj.nameAr}
           >
-            {categoryObj.icon} {categoryObj.name}
+            {categoryObj.name}
           </span>
         )}
       </div>
@@ -82,7 +82,7 @@ const toolFullUrl = `${SITE_CONFIG.url}/tool/${tool.slug}`;
 
     <div class="card-footer">
       <div class="card-actions">
-        <button type="button" class="mini-btn" data-save-btn={tool.slug}>☆ Save</button>
+        <button type="button" class="mini-btn" data-save-btn={tool.slug}>Save</button>
         <button
           type="button"
           class="mini-btn"
@@ -90,7 +90,7 @@ const toolFullUrl = `${SITE_CONFIG.url}/tool/${tool.slug}`;
           data-compare-name={tool.name}
           data-i18n="compare_btn"
         >
-          ⚖️ Compare
+          Compare
         </button>
         <button
           type="button"
@@ -99,7 +99,7 @@ const toolFullUrl = `${SITE_CONFIG.url}/tool/${tool.slug}`;
           data-quick-title={`${tool.name} — ${tool.tagline}`}
           title="Share Tool"
         >
-          ↗ Share
+          Share
         </button>
       </div>
       <a href={`/tool/${tool.slug}`} data-i18n="details_btn">Explore →</a>
