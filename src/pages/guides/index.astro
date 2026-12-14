@@ -1,0 +1,46 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ShareBar from '@/components/ShareBar.astro';
+import { getAllGuides } from '@/lib/content';
+import { SITE_CONFIG } from '@/config/site';
+
+const guides = getAllGuides();
+---
+
+<BaseLayout
+  title="Deep AI Comparison Guides & Playbooks"
+  description="In-depth engineering comparisons of top open-source AI tools, local LLM stacks, and workflow builders."
+  canonicalPath="/guides"
+>
+  <section class="hero-stage" style="padding: 2.3rem 1.25rem;">
+    <span class="hero-badge">📖 Engineering Playbooks</span>
+    <h1 data-i18n="guides_page_title">Deep AI Comparison Guides</h1>
+    <p data-i18n="guides_page_sub">
+      Side-by-side architecture breakdowns, real hardware requirements, and cost-saving verdicts.
+    </p>
+    <div style="max-width:720px; margin:0 auto;">
+      <ShareBar title={`AI Comparison Guides — ${SITE_CONFIG.name}`} url={`${SITE_CONFIG.url}/guides`} />
+    </div>
+  </section>
+
+  <section class="tools-grid">
+    {guides.map((g) => (
+      <article class="tool-card-pro">
+        <div class="card-body">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <span class="tag">Guide · {g.readMinutes} min read</span>
+            <span class="tag">{g.comparedTools.length} Tools Compared</span>
+          </div>
+          <h2 class="card-title" style="font-size:1.15rem;">
+            <a href={`/guides/${g.slug}`}>{g.title}</a>
+          </h2>
+          <p class="card-tagline">{g.tagline}</p>
+          <div class="card-footer">
+            <span>Updated {new Date(g.updatedAt).toLocaleDateString('en-US')}</span>
+            <a href={`/guides/${g.slug}`}>Read Guide →</a>
+          </div>
+        </div>
+      </article>
+    ))}
+  </section>
+</BaseLayout>

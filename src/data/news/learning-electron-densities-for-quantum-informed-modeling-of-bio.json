@@ -1,0 +1,22 @@
+{
+  "slug": "learning-electron-densities-for-quantum-informed-modeling-of-bio",
+  "title": "RhoVER Framework Predicts Electron Densities for Billions of Atoms",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.17340v1",
+  "whyItMatters": "This breakthrough overcomes the severe computational bottlenecks that have long limited quantum-mechanical simulations to small molecular systems. By scaling accurate electron density predictions to systems with billions of atoms, it unlocks unprecedented capabilities in drug discovery and large-scale biomolecular modeling.",
+  "summary": "Researchers introduced RhoVER (Rho Via Equivariant Representations), a machine learning framework designed to predict electron densities directly from atomic coordinates. The approach achieves ab initio-level accuracy, enabling rapid experimental structure refinement and millisecond-scale energy evaluations for complex biological systems. By leveraging an orbital-free approach based on the virial theorem, the model delivers linear-scaling performance without sacrificing chemical accuracy for the vast majority of equilibrium structures.",
+  "takeaways": [
+    "RhoVER enables ab initio-level electron density predictions directly from atomic coordinates.",
+    "The framework successfully scales to biological systems containing billions of atoms.",
+    "It achieves chemical accuracy for over 99 percent of equilibrium structures with millisecond-scale energy evaluations."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "machine-learning",
+    "quantum-chemistry",
+    "molecular-modeling",
+    "structural-biology"
+  ],
+  "publishedAt": "2026-12-14T01:49:03.997Z"
+}

@@ -1,0 +1,107 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ShareBar from '@/components/ShareBar.astro';
+import AdSlot from '@/components/AdSlot.astro';
+import { SITE_CONFIG } from '@/config/site';
+---
+
+<BaseLayout
+  title="AI API & Token Cost Calculator (2026)"
+  description="Estimate monthly AI costs across Gemini, GPT-4o, Claude, and self-hosted local Ollama models before building."
+  canonicalPath="/calculator"
+>
+  <section class="hero-stage" style="padding: 2.3rem 1.25rem;">
+    <span class="hero-badge">🧮 Free Interactive Developer Tool</span>
+    <h1 data-i18n="calc_title">AI API &amp; Token Cost Calculator</h1>
+    <p data-i18n="calc_sub">
+      Compare monthly bills across Gemini, OpenAI, Anthropic, and 100% free self-hosted Ollama models.
+    </p>
+    <div style="max-width:720px; margin:0 auto;">
+      <ShareBar title={`AI API Cost Calculator — ${SITE_CONFIG.name}`} url={`${SITE_CONFIG.url}/calculator`} />
+    </div>
+  </section>
+
+  <AdSlot slot="inArticleNative" />
+
+  <section class="panel" style="max-width:900px; margin:0 auto;">
+    <h2>Configure Daily Usage</h2>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:1rem; margin-bottom:1.5rem;">
+      <label style="display:grid; gap:0.35rem; font-size:0.88rem; font-weight:700;">
+        <span>Requests / Prompts per Day</span>
+        <input id="calc-reqs" type="number" class="search-input" value="1000" min="1" />
+      </label>
+      <label style="display:grid; gap:0.35rem; font-size:0.88rem; font-weight:700;">
+        <span>Avg Input Tokens / Request</span>
+        <input id="calc-in" type="number" class="search-input" value="1500" min="10" />
+      </label>
+      <label style="display:grid; gap:0.35rem; font-size:0.88rem; font-weight:700;">
+        <span>Avg Output Tokens / Request</span>
+        <input id="calc-out" type="number" class="search-input" value="500" min="10" />
+      </label>
+    </div>
+
+    <div style="font-size:0.9rem; color:var(--text-muted); margin-bottom:1rem;" id="calc-summary"></div>
+
+    <div style="overflow-x:auto;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Model / Stack</th>
+            <th>Input ($ / 1M)</th>
+            <th>Output ($ / 1M)</th>
+            <th>Est. Monthly Cost</th>
+          </tr>
+        </thead>
+        <tbody id="calc-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <script>
+    const MODELS = [
+      { name: 'Self-Hosted Ollama + Open WebUI', inPrice: 0, outPrice: 0, note: 'Free (Your Hardware / VPS)' },
+      { name: 'Gemini Flash-Lite Tier', inPrice: 0.075, outPrice: 0.30, note: 'Lowest Cloud API' },
+      { name: 'GPT-4o mini', inPrice: 0.15, outPrice: 0.60, note: 'OpenAI Budget' },
+      { name: 'Gemini Pro Tier', inPrice: 1.25, outPrice: 5.00, note: 'Heavy Reasoning' },
+      { name: 'GPT-4o', inPrice: 2.50, outPrice: 10.00, note: 'OpenAI Flagship' },
+      { name: 'Claude Sonnet', inPrice: 3.00, outPrice: 15.00, note: 'Anthropic Flagship' },
+    ];
+
+    const reqEl = document.getElementById('calc-reqs') as HTMLInputElement | null;
+    const inEl = document.getElementById('calc-in') as HTMLInputElement | null;
+    const outEl = document.getElementById('calc-out') as HTMLInputElement | null;
+    const rowsEl = document.getElementById('calc-rows');
+    const sumEl = document.getElementById('calc-summary');
+
+    function recalc() {
+      const reqs = Math.max(1, Number(reqEl?.value || 1000));
+      const inTok = Math.max(1, Number(inEl?.value || 1500));
+      const outTok = Math.max(1, Number(outEl?.value || 500));
+
+      const monthlyInM = (reqs * inTok * 30) / 1_000_000;
+      const monthlyOutM = (reqs * outTok * 30) / 1_000_000;
+
+      if (sumEl) {
+        sumEl.innerHTML = `Monthly Volume: <strong>${monthlyInM.toFixed(1)}M</strong> input tokens + <strong>${monthlyOutM.toFixed(1)}M</strong> output tokens.`;
+      }
+
+      if (rowsEl) {
+        rowsEl.innerHTML = MODELS.map((m) => {
+          const cost = monthlyInM * m.inPrice + monthlyOutM * m.outPrice;
+          const badge = cost === 0 ? '<span class="health-badge health-high">$0.00 / mo</span>' : `<strong>$${cost.toFixed(2)} / mo</strong>`;
+          return `<tr>
+            <td><strong>${m.name}</strong><br/><span style="font-size:0.76rem; color:var(--text-muted);">${m.note}</span></td>
+            <td>$${m.inPrice.toFixed(3)}</td>
+            <td>$${m.outPrice.toFixed(2)}</td>
+            <td>${badge}</td>
+          </tr>`;
+        }).join('');
+      }
+    }
+
+    reqEl?.addEventListener('input', recalc);
+    inEl?.addEventListener('input', recalc);
+    outEl?.addEventListener('input', recalc);
+    recalc();
+  </script>
+</BaseLayout>

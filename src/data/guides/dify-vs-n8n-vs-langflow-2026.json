@@ -1,0 +1,61 @@
+{
+  "slug": "dify-vs-n8n-vs-langflow-2026",
+  "title": "Dify vs n8n vs Langflow (2026): Best Open-Source AI Workflow Builder",
+  "tagline": "An engineering breakdown comparing Dify, n8n, and Langflow on RAG, agent orchestration, pricing, and self-hosting.",
+  "readMinutes": 6,
+  "category": "agents-automation",
+  "comparedTools": ["dify", "n8n", "langflow"],
+  "comparisonRows": [
+    {
+      "feature": "Primary Strength",
+      "values": ["Full LLM App + RAG Studio", "400+ App Integrations + AI Agents", "Visual LangChain Prototyping"]
+    },
+    {
+      "feature": "Built-in RAG Knowledge Base",
+      "values": ["Yes (Native Chunking & Indexing)", "Via Vector DB Nodes", "Via LangChain Loaders"]
+    },
+    {
+      "feature": "Self-Hosting Ease",
+      "values": ["Docker Compose (Medium)", "Single Docker Container (Easy)", "Pip / Docker (Easy)"]
+    },
+    {
+      "feature": "License",
+      "values": ["Dify Open Source (Apache-2.0 based)", "Sustainable Use License", "MIT"]
+    },
+    {
+      "feature": "Monthly SaaS Savings",
+      "values": ["Saves $59–$159+/mo", "Saves $50–$300+/mo vs Zapier", "100% Free MIT"]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Why Open-Source AI Orchestrators Replaced No-Code Wrappers",
+      "body": "Teams building AI workflows in 2026 face two major bottlenecks with closed SaaS builders: strict per-execution pricing and sensitive customer data leaving private infrastructure. Dify, n8n, and Langflow solve both by letting you deploy the entire orchestration runtime inside your own Docker host or VPC while plugging into Gemini, Claude, GPT, or local Ollama models."
+    },
+    {
+      "heading": "2. When to Choose Dify",
+      "body": "Dify shines when your goal is shipping a complete customer-facing AI application—such as a support chatbot, internal knowledge assistant, or structured prompt pipeline—without writing boilerplate frontend or vector-database glue code. Its built-in dataset ingestion, chunk preview, and API publishing make it the fastest route from prompt idea to production REST API."
+    },
+    {
+      "heading": "3. When to Choose n8n",
+      "body": "If your workflow depends heavily on connecting external business systems (Gmail, Slack, Notion, Webhooks, Postgres, Telegram, CRM) with AI reasoning steps in the middle, n8n is unmatched. You can schedule cron triggers, branch on deterministic conditions, write custom JavaScript or Python nodes, and attach LangChain AI Agent nodes cleanly."
+    },
+    {
+      "heading": "4. When to Choose Langflow",
+      "body": "Langflow is built specifically for Python developers and AI engineers who want to visually wire LangChain components, experiment with multi-agent chains, and export clean flows under a permissive MIT license."
+    }
+  ],
+  "verdict": "Pick n8n for cross-app business automation and scheduled scraping/publishing; pick Dify when building RAG knowledge products and chat apps; pick Langflow for pure MIT-licensed Python/LangChain experimentation.",
+  "faqs": [
+    {
+      "question": "Can I run Dify, n8n, or Langflow on a cheap $5/month VPS?",
+      "answer": "n8n runs comfortably on a 1–2 GB RAM VPS. Langflow fits easily on 2–4 GB RAM. Dify uses multiple containers (Postgres, Redis, Weaviate/Qdrant, Worker) and runs best with at least 4–8 GB RAM."
+    },
+    {
+      "question": "Which one supports local Ollama models without API fees?",
+      "answer": "All three natively support pointing to a local or LAN Ollama endpoint so you can run open-weight models privately at zero per-token API cost."
+    }
+  ],
+  "publishedAt": "2026-12-14T00:00:00Z",
+  "updatedAt": "2026-12-14T00:00:00Z"
+}

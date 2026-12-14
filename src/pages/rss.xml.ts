@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getAllTools } from '@/lib/tools';
+import { getAllNews } from '@/lib/content';
 import { SITE_CONFIG } from '@/config/site';
 
 function escapeXml(str: string): string {
@@ -12,19 +13,37 @@ function escapeXml(str: string): string {
 }
 
 export const GET: APIRoute = () => {
-  const tools = getAllTools().slice(0, 50);
-  const items = tools
-    .map((tool) => {
-      const link = `${SITE_CONFIG.url}/tool/${tool.slug}`;
-      return `
+  const toolItems = getAllTools()
+    .slice(0, 35)
+    .map((tool) => ({
+      title: `${tool.name} — Health ${tool.health.score}/100`,
+      link: `${SITE_CONFIG.url}/tool/${tool.slug}`,
+      date: new Date(tool.publishedAt),
+      desc: tool.tagline,
+    }));
+
+  const newsItems = getAllNews()
+    .slice(0, 20)
+    .map((n) => ({
+      title: `[${n.category}] ${n.title}`,
+      link: `${SITE_CONFIG.url}/news/${n.slug}`,
+      date: new Date(n.publishedAt),
+      desc: n.whyItMatters,
+    }));
+
+  const combined = [...newsItems, ...toolItems]
+    .sort((a, b) => b.date.getTime() - a.date.getTime())
+    .slice(0, 50)
+    .map(
+      (item) => `
     <item>
-      <title>${escapeXml(`${tool.name} — Health ${tool.health.score}/100`)}</title>
-      <link>${link}</link>
-      <guid isPermaLink="true">${link}</guid>
-      <pubDate>${new Date(tool.publishedAt).toUTCString()}</pubDate>
-      <description>${escapeXml(tool.tagline)}</description>
-    </item>`;
-    })
+      <title>${escapeXml(item.title)}</title>
+      <link>${item.link}</link>
+      <guid isPermaLink="true">${item.link}</guid>
+      <pubDate>${item.date.toUTCString()}</pubDate>
+      <description>${escapeXml(item.desc)}</description>
+    </item>`
+    )
     .join('');
 
   const xml = `<?xml version="1.0" encoding="UTF-8" ?>
@@ -35,7 +54,7 @@ export const GET: APIRoute = () => {
     <description>${escapeXml(SITE_CONFIG.description)}</description>
     <language>en-us</language>
     <atom:link href="${SITE_CONFIG.url}/rss.xml" rel="self" type="application/rss+xml" />
-    ${items}
+    ${combined}
   </channel>
 </rss>`;
 

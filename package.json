@@ -7,7 +7,9 @@
     "dev": "astro dev",
     "build": "astro check && astro build",
     "preview": "astro preview",
-    "update-content": "node scripts/fetch-and-generate.mjs"
+    "update-content": "node scripts/fetch-and-generate.mjs",
+    "update-news": "node scripts/fetch-news-and-guides.mjs",
+    "verify-health": "node scripts/verify-health.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.4",

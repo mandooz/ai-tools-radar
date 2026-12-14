@@ -87,6 +87,9 @@ const currentYear = new Date().getFullYear();
           </div>
 
           <a href="/trending" class="nav-item" data-i18n="nav_trending">🔥 Trending</a>
+          <a href="/news" class="nav-item" data-i18n="nav_news">📰 AI News</a>
+          <a href="/guides" class="nav-item" data-i18n="nav_guides">📖 Guides</a>
+          <a href="/calculator" class="nav-item" data-i18n="nav_calc">🧮 Cost Calc</a>
           <a href="/top-open-source-ai-tools" class="nav-item" data-i18n="nav_top">🏆 Top Free</a>
         </nav>
 
@@ -137,6 +140,9 @@ const currentYear = new Date().getFullYear();
         </div>
         <nav class="footer-links" aria-label="Footer Navigation">
           <a href="/trending" data-i18n="nav_trending">🔥 Trending</a>
+          <a href="/news" data-i18n="nav_news">📰 AI News</a>
+          <a href="/guides" data-i18n="nav_guides">📖 Guides</a>
+          <a href="/calculator" data-i18n="nav_calc">🧮 Cost Calc</a>
           <a href="/top-open-source-ai-tools" data-i18n="nav_top">🏆 Top Free</a>
           <a href="/about" data-i18n="footer_about">About</a>
           <a href="/editorial-policy" data-i18n="footer_editorial">Editorial Policy</a>
@@ -181,6 +187,9 @@ const currentYear = new Date().getFullYear();
         nav_all: { en: 'Directory', ar: 'الدليل' },
         nav_explore: { en: 'Explore', ar: 'الأقسام' },
         nav_trending: { en: '🔥 Trending', ar: '🔥 الرائج' },
+        nav_news: { en: '📰 AI News', ar: '📰 أخبار والأبحاث' },
+        nav_guides: { en: '📖 Guides', ar: '📖 الأدلة والمقارنات' },
+        nav_calc: { en: '🧮 Cost Calc', ar: '🧮 حاسبة التكلفة' },
         nav_top: { en: '🏆 Top Free', ar: '🏆 الأفضل مجاناً' },
         header_search: { en: 'Search AI tools...', ar: 'ابحث عن أداة...' },
         hero_badge: { en: 'Live AI Radar · Updated Daily via Official APIs', ar: 'رادار ذكاء اصطناعي حي · يتحدث يومياً' },
@@ -237,6 +246,15 @@ const currentYear = new Date().getFullYear();
         badge_title: { en: 'Embed Live Health Badge (GitHub README)', ar: 'تضمين شارة التقييم الحية في GitHub' },
         faq_title: { en: 'Frequently Asked Questions', ar: 'الأسئلة الشائعة' },
         alt_showcase_title: { en: '💸 Popular Paid vs Free Open-Source Alternatives', ar: '💸 مقارنة سريعة لأشهر البدائل المجانية المفتوحة' },
+        news_page_title: { en: 'AI News & Research Briefs', ar: 'أخبار وأبحاث الذكاء الاصطناعي' },
+        news_page_sub: { en: 'Zero hype. Real research papers and major AI releases distilled into why it matters and key takeaways.', ar: 'أحدث الأبحاث العلمية والأخبار التقنية ملخصة بوضوح بدون ضجيج.' },
+        guides_page_title: { en: 'Deep AI Comparison Guides', ar: 'أدلة المقارنة العميقة' },
+        guides_page_sub: { en: 'Side-by-side architecture breakdowns, real hardware requirements, and cost-saving verdicts.', ar: 'مقارنات تقنية شاملة لمتطلبات التشغيل وتوفير التكلفة.' },
+        calc_title: { en: 'AI API & Token Cost Calculator', ar: 'حاسبة تكلفة الذكاء الاصطناعي والـ Tokens' },
+        calc_sub: { en: 'Compare monthly bills across Gemini, OpenAI, Anthropic, and 100% free self-hosted Ollama models.', ar: 'قارن التكلفة الشهرية بين Gemini وOpenAI وClaude والتشغيل المحلي المجاني عبر Ollama.' },
+        home_news_title: { en: '📰 Latest AI News & ArXiv Research', ar: '📰 أحدث أخبار وأبحاث الذكاء الاصطناعي' },
+        home_guides_title: { en: '📖 Deep Comparison Guides', ar: '📖 أدلة المقارنة الاحترافية' },
+        daily_prompt_title: { en: '⚡ Daily Power Prompt — Ready to Copy', ar: '⚡ برومبت اليوم الاحترافي — جاهز للنسخ' },
         footer_tag: { en: 'Automated AI & Open-Source Intelligence.', ar: 'ذكاء اصطناعي ومصادر مفتوحة بتحديث تلقائي.' },
         footer_about: { en: 'About', ar: 'من نحن' },
         footer_editorial: { en: 'Editorial Policy', ar: 'سياسة التحرير' },
@@ -394,6 +412,19 @@ const currentYear = new Date().getFullYear();
           navigator.serviceWorker.register('/sw.js').catch(() => {});
         });
       }
+
+      // Global clean image fallback handler (zero inline onerror attributes)
+      document.addEventListener(
+        'error',
+        (event) => {
+          const target = event.target;
+          if (target instanceof HTMLImageElement && target.dataset.fallback && !target.dataset.fallbackApplied) {
+            target.dataset.fallbackApplied = '1';
+            target.src = target.dataset.fallback;
+          }
+        },
+        true
+      );
     </script>
   </body>
 </html>

@@ -33,17 +33,27 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run update-content
 
+      - name: Fetch daily AI news & ArXiv papers
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: 'gemini-3.5-flash-lite'
+          MAX_NEWS_PER_RUN: '6'
+        run: npm run update-news
+
+      - name: Verify data health & links
+        run: npm run verify-health
+
       - name: Verify Astro typecheck and build
         run: npm run build
 
-      - name: Commit and push new tools
+      - name: Commit and push new tools and news
         run: |
           git config user.name "AI Tools Radar Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add src/data/tools/
+          git add src/data/
           if git diff --staged --quiet; then
-            echo "No new tools to commit."
+            echo "No new content to commit."
           else
-            git commit -m "chore: add daily AI tools update"
+            git commit -m "chore: add daily AI tools & news update"
             git push
           fi

@@ -4,10 +4,14 @@ import ToolCard from '@/components/ToolCard.astro';
 import ShareBar from '@/components/ShareBar.astro';
 import AdSlot from '@/components/AdSlot.astro';
 import { getAllTools } from '@/lib/tools';
+import { getAllNews, getAllGuides } from '@/lib/content';
 import { getToolImages } from '@/lib/media';
 import { SITE_CONFIG, CATEGORIES } from '@/config/site';
 
 const tools = getAllTools();
+const latestNews = getAllNews().slice(0, 3);
+const latestGuides = getAllGuides().slice(0, 2);
+const featuredPromptTool = tools[0];
 const topTrending = [...tools].sort((a, b) => (b.health.stars || 0) - (a.health.stars || 0)).slice(0, 3);
 const topOpenSource = tools
   .filter((t) => t.pricingModel.includes('Open Source'))
@@ -88,7 +92,7 @@ const ecosystems = [
                 src={coverUrl}
                 alt={t.name}
                 loading="eager"
-                onerror="this.onerror=null;this.src='/images/card-fallback.jpg';"
+                data-fallback="/images/card-fallback.jpg"
               />
               <div class="dock-mini-overlay">
                 <span>{t.name}</span>
@@ -108,7 +112,7 @@ const ecosystems = [
                 src={coverUrl}
                 alt={t.name}
                 loading="lazy"
-                onerror="this.onerror=null;this.src='/images/card-fallback.jpg';"
+                data-fallback="/images/card-fallback.jpg"
               />
               <div class="dock-mini-overlay">
                 <span>{t.name}</span>
@@ -256,6 +260,86 @@ const ecosystems = [
     </div>
     <ShareBar title={`${SITE_CONFIG.name} — Discover & Self-Host the Best AI Stack`} url={SITE_CONFIG.url} />
   </section>
+
+  <!-- Daily Power Prompt + Latest AI News & Research + Deep Guides -->
+  {featuredPromptTool && (
+    <section class="panel" style="margin-top:2rem;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
+        <h2 style="margin:0;" data-i18n="daily_prompt_title">⚡ Daily Power Prompt — Ready to Copy</h2>
+        <a href={`/tool/${featuredPromptTool.slug}`} style="font-size:0.86rem; font-weight:700;">
+          {featuredPromptTool.name}: {featuredPromptTool.quickStartPrompt.title} →
+        </a>
+      </div>
+      <div class="code-box">
+        <button class="copy-btn" type="button" data-home-copy={featuredPromptTool.quickStartPrompt.code}>
+          Copy
+        </button>
+        <pre style="margin:0;"><code>{featuredPromptTool.quickStartPrompt.code}</code></pre>
+      </div>
+    </section>
+  )}
+
+  {latestNews.length > 0 && (
+    <section style="margin-top:2.25rem;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
+        <h2 style="margin:0;" data-i18n="home_news_title">📰 Latest AI News &amp; ArXiv Research</h2>
+        <a href="/news" class="btn btn-outline">View All AI News →</a>
+      </div>
+      <div class="tools-grid">
+        {latestNews.map((n) => (
+          <article class="tool-card-pro">
+            <div class="card-body">
+              <div style="display:flex; justify-content:space-between; gap:0.4rem;">
+                <span class="tag">{n.category}</span>
+                <span class="tag">{n.sourcePlatform}</span>
+              </div>
+              <h3 class="card-title"><a href={`/news/${n.slug}`}>{n.title}</a></h3>
+              <p class="card-tagline">{n.whyItMatters}</p>
+              <div class="card-footer">
+                <span>{n.audience}</span>
+                <a href={`/news/${n.slug}`}>Read Brief →</a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {latestGuides.length > 0 && (
+    <section style="margin-top:2.25rem;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
+        <h2 style="margin:0;" data-i18n="home_guides_title">📖 Deep Comparison Guides</h2>
+        <a href="/guides" class="btn btn-outline">All Guides &amp; Cost Calc →</a>
+      </div>
+      <div class="tools-grid">
+        {latestGuides.map((g) => (
+          <article class="tool-card-pro">
+            <div class="card-body">
+              <span class="tag" style="align-self:flex-start;">📖 {g.readMinutes} min read</span>
+              <h3 class="card-title"><a href={`/guides/${g.slug}`}>{g.title}</a></h3>
+              <p class="card-tagline">{g.tagline}</p>
+              <div class="card-footer">
+                <span>{g.comparedTools.join(' vs ')}</span>
+                <a href={`/guides/${g.slug}`}>Read Guide →</a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <script>
+    document.querySelectorAll<HTMLButtonElement>('[data-home-copy]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        await navigator.clipboard.writeText(btn.dataset.homeCopy || '');
+        const orig = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = orig; }, 1500);
+      });
+    });
+  </script>
 
   <!-- Floating Comparison Bar -->
   <div id="compare-bar" class="compare-bar" role="region" aria-label="Tool Comparison">

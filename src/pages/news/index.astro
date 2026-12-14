@@ -1,0 +1,60 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ShareBar from '@/components/ShareBar.astro';
+import AdSlot from '@/components/AdSlot.astro';
+import { getAllNews } from '@/lib/content';
+import { SITE_CONFIG } from '@/config/site';
+
+const news = getAllNews();
+---
+
+<BaseLayout
+  title="AI News & Research Briefs"
+  description="Daily curated AI breakthroughs, ArXiv research papers, and model releases summarized into clear takeaways."
+  canonicalPath="/news"
+>
+  <section class="hero-stage" style="padding: 2.3rem 1.25rem;">
+    <span class="hero-badge">📰 Updated Daily via ArXiv &amp; HackerNews</span>
+    <h1 data-i18n="news_page_title">AI News &amp; Research Briefs</h1>
+    <p data-i18n="news_page_sub">
+      Zero hype. Real research papers and major AI releases distilled into why it matters and key takeaways.
+    </p>
+    <div style="max-width:720px; margin:0 auto;">
+      <ShareBar title={`AI News & Research — ${SITE_CONFIG.name}`} url={`${SITE_CONFIG.url}/news`} />
+    </div>
+  </section>
+
+  <AdSlot slot="inArticleNative" />
+
+  {news.length === 0 ? (
+    <div class="panel" style="text-align:center;">
+      <p>Daily AI news briefs are being indexed. Check back shortly!</p>
+    </div>
+  ) : (
+    <section class="tools-grid">
+      {news.map((item) => (
+        <article class="tool-card-pro">
+          <div class="card-body">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+              <span class="tag">{item.category}</span>
+              <span class="tag">{item.sourcePlatform} · {item.audience}</span>
+            </div>
+            <h2 class="card-title" style="font-size:1.12rem;">
+              <a href={`/news/${item.slug}`}>{item.title}</a>
+            </h2>
+            <p class="card-tagline">{item.whyItMatters}</p>
+            <div class="card-meta">
+              {item.tags.slice(0, 3).map((t) => (
+                <span class="tag">#{t}</span>
+              ))}
+            </div>
+            <div class="card-footer">
+              <span>{new Date(item.publishedAt).toLocaleDateString('en-US')}</span>
+              <a href={`/news/${item.slug}`}>Read Brief →</a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </section>
+  )}
+</BaseLayout>

@@ -1,0 +1,105 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ShareBar from '@/components/ShareBar.astro';
+import AdSlot from '@/components/AdSlot.astro';
+import { getAllGuides } from '@/lib/content';
+import { SITE_CONFIG } from '@/config/site';
+
+export function getStaticPaths() {
+  return getAllGuides().map((guide) => ({
+    params: { slug: guide.slug },
+    props: { guide },
+  }));
+}
+
+const { guide } = Astro.props;
+const pageUrl = `${SITE_CONFIG.url}/guides/${guide.slug}`;
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: guide.title,
+  description: guide.tagline,
+  datePublished: guide.publishedAt,
+  dateModified: guide.updatedAt,
+  url: pageUrl,
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: guide.faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: f.answer,
+    },
+  })),
+};
+---
+
+<BaseLayout
+  title={guide.title}
+  description={guide.tagline}
+  canonicalPath={`/guides/${guide.slug}`}
+  ogType="article"
+  jsonLd={[articleSchema, faqSchema]}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> / <a href="/guides">Guides</a> / <span>{guide.title}</span>
+  </nav>
+
+  <article class="panel" style="max-width:900px; margin:0 auto;">
+    <span class="hero-badge">📖 {guide.readMinutes} min read · Updated {new Date(guide.updatedAt).toLocaleDateString('en-US')}</span>
+    <h1 style="margin-top:0.5rem; font-size:clamp(1.6rem, 3.2vw, 2.35rem);">{guide.title}</h1>
+    <p style="color:var(--text-muted); font-size:1.06rem;">{guide.tagline}</p>
+
+    <div style="overflow-x:auto; margin:1.5rem 0;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            {guide.comparedTools.map((toolName) => (
+              <th style="text-transform:capitalize;">{toolName}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {guide.comparisonRows.map((row) => (
+            <tr>
+              <td><strong>{row.feature}</strong></td>
+              {row.values.map((v) => (
+                <td>{v}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <AdSlot slot="inArticleNative" />
+
+    {guide.sections.map((sec) => (
+      <section style="margin-bottom:1.5rem;">
+        <h2>{sec.heading}</h2>
+        <p>{sec.body}</p>
+      </section>
+    ))}
+
+    <div class="deploy-card">
+      <h2 style="margin-top:0;">🏆 Final Verdict</h2>
+      <p style="margin-bottom:0;">{guide.verdict}</p>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    {guide.faqs.map((f) => (
+      <div style="margin-bottom:1rem;">
+        <h3 style="margin-bottom:0.25rem;">{f.question}</h3>
+        <p style="margin-top:0; color:var(--text-muted);">{f.answer}</p>
+      </div>
+    ))}
+
+    <ShareBar title={guide.title} url={pageUrl} />
+  </article>
+</BaseLayout>

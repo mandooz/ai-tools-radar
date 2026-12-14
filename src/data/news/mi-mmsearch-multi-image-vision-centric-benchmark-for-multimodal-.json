@@ -1,0 +1,22 @@
+{
+  "slug": "mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-",
+  "title": "MI-MMSearch Benchmark Exposes Limitations in Multimodal AI Search",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.17347v1",
+  "whyItMatters": "Current multimodal AI agents struggle to reason effectively across multiple images, relying instead on shallow, text-centric retrieval. This benchmark provides the necessary framework to evaluate and improve cross-image grounding for complex visual tasks.",
+  "summary": "Researchers introduced MI-MMSearch, a novel benchmark featuring 339 questions across multi-image settings designed to test deep visual-textual reasoning. Traditional multimodal large language models fail to handle cross-image evidence aggregation and visual disambiguation effectively. Evaluations of state-of-the-art agents reveal sharp performance drops as image cardinality increases, highlighting major gaps in planning and grounding.",
+  "takeaways": [
+    "Most multimodal deep research systems rely heavily on text and single-image contexts, leading to shallow reasoning.",
+    "MI-MMSearch introduces 339 challenging multi-image tasks requiring joint reasoning across distributed visual evidence.",
+    "State-of-the-art multimodal search agents suffer severe performance degradation as the number of images increases."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "multimodal",
+    "benchmark",
+    "agents",
+    "computer-vision"
+  ],
+  "publishedAt": "2026-12-14T01:48:56.202Z"
+}

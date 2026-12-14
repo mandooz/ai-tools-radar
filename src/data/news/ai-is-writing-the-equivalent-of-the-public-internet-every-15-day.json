@@ -1,0 +1,22 @@
+{
+  "slug": "ai-is-writing-the-equivalent-of-the-public-internet-every-15-day",
+  "title": "AI Models Are Generating the Volume of the Entire Public Internet Every 15 Days",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "whyItMatters": "This unprecedented rate of synthetic text generation fundamentally transforms the composition of global data. It forces the AI industry to urgently rethink data curation, model training pipelines, and the future of web filtering.",
+  "summary": "Recent data analysis shared on HackerNews reveals that large language models are now producing a volume of text equivalent to the entire public internet roughly every fifteen days. This staggering output highlights both the immense scaling capabilities of modern neural networks and the growing dominance of synthetic content online. As generative AI outpaces human-written text production, researchers face critical challenges in maintaining training data quality and avoiding model collapse.",
+  "takeaways": [
+    "AI text generation rates have reached a scale equivalent to the entire public internet every 15 days.",
+    "The exponential growth of synthetic data threatens to overwhelm human-generated text on the web.",
+    "Researchers must develop new filtering techniques to prevent models from training predominantly on AI-generated outputs."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "synthetic-data",
+    "llm",
+    "data-scaling",
+    "internet-trends"
+  ],
+  "publishedAt": "2026-12-14T01:48:48.753Z"
+}

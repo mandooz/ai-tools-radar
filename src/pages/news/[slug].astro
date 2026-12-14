@@ -1,0 +1,80 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ShareBar from '@/components/ShareBar.astro';
+import AdSlot from '@/components/AdSlot.astro';
+import { getAllNews } from '@/lib/content';
+import { SITE_CONFIG } from '@/config/site';
+
+export function getStaticPaths() {
+  return getAllNews().map((item) => ({
+    params: { slug: item.slug },
+    props: { item },
+  }));
+}
+
+const { item } = Astro.props;
+const pageUrl = `${SITE_CONFIG.url}/news/${item.slug}`;
+
+const newsSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'NewsArticle',
+  headline: item.title,
+  description: item.whyItMatters,
+  datePublished: item.publishedAt,
+  url: pageUrl,
+  publisher: {
+    '@type': 'Organization',
+    name: SITE_CONFIG.name,
+    url: SITE_CONFIG.url,
+  },
+};
+---
+
+<BaseLayout
+  title={item.title}
+  description={item.whyItMatters}
+  canonicalPath={`/news/${item.slug}`}
+  ogType="article"
+  jsonLd={newsSchema}
+>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> / <a href="/news">AI News</a> / <span>{item.category}</span>
+  </nav>
+
+  <article class="panel" style="max-width:860px; margin:0 auto;">
+    <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.85rem;">
+      <span class="tag">{item.category}</span>
+      <span class="tag">Source: {item.sourcePlatform}</span>
+      <span class="tag">Audience: {item.audience}</span>
+      <span class="tag">{new Date(item.publishedAt).toLocaleDateString('en-US')}</span>
+    </div>
+
+    <h1 style="margin-top:0; font-size:clamp(1.55rem, 3.2vw, 2.25rem); line-height:1.2;">{item.title}</h1>
+
+    <div class="deploy-card" style="margin:1.25rem 0;">
+      <strong style="display:block; margin-bottom:0.35rem;">⚡ Why It Matters (TL;DR)</strong>
+      <p style="margin:0;">{item.whyItMatters}</p>
+    </div>
+
+    <h2>Detailed Summary</h2>
+    <p>{item.summary}</p>
+
+    <h2>Key Takeaways</h2>
+    <ul>
+      {item.takeaways.map((t) => (
+        <li>{t}</li>
+      ))}
+    </ul>
+
+    <AdSlot slot="inArticleNative" />
+
+    <div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin-top:1.25rem;">
+      <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer nofollow" class="btn btn-primary">
+        Read Original Source ({item.sourcePlatform}) ↗
+      </a>
+      <a href="/news" class="btn btn-outline">← All AI News</a>
+    </div>
+
+    <ShareBar title={item.title} url={pageUrl} />
+  </article>
+</BaseLayout>
