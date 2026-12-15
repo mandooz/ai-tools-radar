@@ -74,7 +74,8 @@ async function fetchArxivPapers() {
 }
 
 async function fetchHackerNewsAI() {
-  const AI_REGEX = /\b(ai|llm|gpt|gemini|claude|anthropic|openai|agent|rag|hugging\s?face|diffusion|neural|transformer|ollama|robotics|open[- ]weights)\b/i;
+  const AI_REGEX = /\b(ai|llm|llms|gpt|gemini|claude|anthropic|openai|ai\s+agents?|coding\s+agents?|agentic|rag|hugging\s?face|diffusion|neural|transformer|ollama|robotics|open[- ]weights|machine\s+learning|deep\s+learning)\b/i;
+  const EXCLUDE_REGEX = /\b(agent\s+orange|real\s+estate\s+agent|travel\s+agent|secret\s+agent|fbi\s+agent|insurance\s+agent)\b/i;
   try {
     const res = await fetch('https://hacker-news.firebaseio.com/v0/topstories.json');
     if (!res.ok) return [];
@@ -86,7 +87,7 @@ async function fetchHackerNewsAI() {
       if (!itemRes.ok) continue;
       const item = await itemRes.json();
       if (!item?.title || !item?.url) continue;
-      if (!AI_REGEX.test(item.title)) continue;
+      if (EXCLUDE_REGEX.test(item.title) || !AI_REGEX.test(item.title)) continue;
       results.push({
         slug: slugify(item.title),
         rawTitle: item.title,
