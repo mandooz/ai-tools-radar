@@ -1,0 +1,57 @@
+{
+  "slug": "weknora",
+  "name": "WeKnora",
+  "tagline": "Transform raw documents into a queryable RAG, autonomous agent, and self-maintaining Wiki.",
+  "summary": "WeKnora is an open-source LLM knowledge platform developed by Tencent. It ingests unstructured documents to build context-aware RAG pipelines, autonomous reasoning agents, and dynamically updating knowledge bases.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://weknora.weixin.qq.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Tencent/WeKnora",
+  "imageUrl": "https://opengraph.githubassets.com/1/Tencent/WeKnora",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/18461506?v=4",
+  "tags": [
+    "agent",
+    "rag",
+    "knowledge-base",
+    "llm",
+    "embeddings"
+  ],
+  "pros": [
+    "Combines RAG retrieval with autonomous reasoning agents",
+    "Automates wiki maintenance and document parsing",
+    "Backed by Tencent with active open-source development"
+  ],
+  "cons": [
+    "Setup and orchestration of multiple microservices can be complex",
+    "Documentation may have a learning curve for English-speaking developers"
+  ],
+  "useCases": [
+    "Building internal enterprise question-answering bots from messy documentation",
+    "Creating self-updating knowledge bases for customer support",
+    "Deploying autonomous agents that query proprietary company wikis"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run via Docker",
+    "language": "bash",
+    "code": "git clone https://github.com/Tencent/WeKnora.git && cd WeKnora && docker compose up -d"
+  },
+  "openSourceAlternative": {
+    "name": "Dify",
+    "repoUrl": "https://github.com/langgenius/dify",
+    "license": "Apache-2.0",
+    "whyChoose": "Dify offers a more mature UI, extensive workflow orchestration, and broader international community support for production RAG pipelines.",
+    "costSavings": "Self-hosting WeKnora or Dify eliminates per-user SaaS subscription fees charged by commercial enterprise search platforms."
+  },
+  "health": {
+    "score": 90,
+    "stars": 39473,
+    "forks": 5640,
+    "openIssues": 1645,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-14T12:22:24Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:50:43.700Z",
+  "updatedAt": "2026-12-15T00:50:43.700Z"
+}

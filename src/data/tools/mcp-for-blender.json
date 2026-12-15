@@ -1,0 +1,57 @@
+{
+  "slug": "mcp-for-blender",
+  "name": "mcp-for-blender",
+  "tagline": "Control Blender 3D seamlessly with any LLM using the Model Context Protocol.",
+  "summary": "mcp-for-blender is a community plugin that bridges the gap between AI language models and Blender 3D. By implementing the Model Context Protocol, developers and designers can execute complex 3D modeling tasks, scene setups, and automations using natural language commands with their favorite LLM.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://www.mcp-for-blender.com/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/ahujasid/mcp-for-blender",
+  "imageUrl": "https://opengraph.githubassets.com/1/ahujasid/mcp-for-blender",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11807284?v=4",
+  "tags": [
+    "3d-modeling",
+    "ai",
+    "blender",
+    "blender-addon",
+    "blender-mcp"
+  ],
+  "pros": [
+    "Enables natural language control over complex 3D workflows",
+    "Compatible with a wide range of LLMs via the Model Context Protocol",
+    "Speeds up repetitive 3D modeling and scene setup tasks"
+  ],
+  "cons": [
+    "Not officially affiliated with or supported by the Blender Foundation",
+    "May struggle with highly nuanced topological modifications or edge-case geometry"
+  ],
+  "useCases": [
+    "Automating the generation of basic 3D scenes and object layouts",
+    "Prototyping architectural or product concepts using conversational prompts",
+    "Streamlining repetitive modifier and material assignment workflows"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and install the addon",
+    "language": "bash",
+    "code": "git clone https://github.com/ahujasid/mcp-for-blender.git"
+  },
+  "openSourceAlternative": {
+    "name": "BlenderGPT",
+    "repoUrl": "https://github.com/tin2shin/BlenderGPT",
+    "license": "MIT License",
+    "whyChoose": "Choose mcp-for-blender for a modern Model Context Protocol approach that decouples the AI interface from the plugin, allowing flexible LLM selection.",
+    "costSavings": "Free and open-source, eliminating costly proprietary 3D AI generation tool subscriptions."
+  },
+  "health": {
+    "score": 100,
+    "stars": 39036,
+    "forks": 3640,
+    "openIssues": 69,
+    "license": "GPL-3.0",
+    "lastUpdated": "2026-12-14T16:32:57Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:50:48.271Z",
+  "updatedAt": "2026-12-15T00:50:48.271Z"
+}

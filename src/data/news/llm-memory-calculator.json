@@ -1,0 +1,22 @@
+{
+  "slug": "llm-memory-calculator",
+  "title": "Demystify LLM Resource Planning with the New Memory Calculator",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+  "whyItMatters": "Accurate memory estimation is critical for deploying large language models efficiently without unexpected out-of-memory errors. This tool simplifies hardware capacity planning for engineering teams working with resource-heavy architectures.",
+  "summary": "Sebastian Raschka has released an interactive LLM Memory Calculator designed to help developers compute the exact RAM and VRAM requirements for various models. The tool accounts for parameters like precision, context length, and batch size during inference and training. It serves as a practical addition to the popular LLM Architecture Gallery, bridging the gap between theoretical model sizes and physical hardware constraints.",
+  "takeaways": [
+    "Calculates precise RAM and VRAM needs for LLM training and inference.",
+    "Accounts for variable parameters including precision and context length.",
+    "Complements existing resources in the LLM Architecture Gallery."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "llm",
+    "hardware",
+    "memory",
+    "inference"
+  ],
+  "publishedAt": "2026-12-15T00:51:51.231Z"
+}

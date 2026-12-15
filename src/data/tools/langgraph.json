@@ -1,0 +1,57 @@
+{
+  "slug": "langgraph",
+  "name": "langgraph",
+  "tagline": "Build robust, stateful, multi-actor applications with LLMs.",
+  "summary": "LangGraph is a library for building stateful, multi-agent applications with LLMs, built on top of LangChain. It allows developers to define agent workflows as graphs, providing fine-grained control over cycles, state management, and human-in-the-loop interactions.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://docs.langchain.com/oss/python/langgraph/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/langchain-ai/langgraph",
+  "imageUrl": "https://opengraph.githubassets.com/1/langchain-ai/langgraph",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/126733545?v=4",
+  "tags": [
+    "agents",
+    "ai",
+    "ai-agents",
+    "chatgpt",
+    "deepagents"
+  ],
+  "pros": [
+    "Native support for cyclic workflows and complex agent loops",
+    "Robust state management and persistence out of the box",
+    "Seamless integration with the existing LangChain ecosystem"
+  ],
+  "cons": [
+    "Steeper learning curve compared to simple sequential chain builders",
+    "Documentation can be dense and evolves rapidly"
+  ],
+  "useCases": [
+    "Building multi-agent coding assistants",
+    "Automating complex customer support workflows with human-in-the-loop oversight",
+    "Developing autonomous research agents that iterate on findings"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via Pip",
+    "language": "bash",
+    "code": "pip install langgraph"
+  },
+  "openSourceAlternative": {
+    "name": "crewAI",
+    "repoUrl": "https://github.com/joaomdmoura/crewAI",
+    "license": "MIT",
+    "whyChoose": "Choose CrewAI for faster role-based agent setup with less boilerplate, or LangGraph for ultimate control over complex state graphs and cyclic workflows.",
+    "costSavings": "Both frameworks are completely open-source with MIT or compatible licenses, eliminating licensing fees while allowing you to optimize token usage across different LLM backends."
+  },
+  "health": {
+    "score": 100,
+    "stars": 46325,
+    "forks": 8049,
+    "openIssues": 534,
+    "license": "MIT",
+    "lastUpdated": "2026-12-14T23:05:17Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:50:32.243Z",
+  "updatedAt": "2026-12-15T00:50:32.243Z"
+}

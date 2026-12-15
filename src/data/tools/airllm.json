@@ -1,0 +1,57 @@
+{
+  "slug": "airllm",
+  "name": "AirLLM",
+  "tagline": "Run massive 70B and 2.8T LLMs on a single 4GB consumer GPU with optimized memory efficiency.",
+  "summary": "AirLLM radically slashes the hardware requirements for running large language models by utilizing optimized memory management and layer-by-layer offloading. It enables developers and researchers to run state-of-the-art 70B parameter models on modest consumer-grade hardware without needing expensive cluster setups. This lowers the barrier to entry for local AI deployment and localized fine-tuning.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/lyogavin/airllm",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/lyogavin/airllm",
+  "imageUrl": "https://opengraph.githubassets.com/1/lyogavin/airllm",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1113905?v=4",
+  "tags": [
+    "llm",
+    "inference",
+    "optimization",
+    "gpu-acceleration",
+    "local-ai"
+  ],
+  "pros": [
+    "Run massive 70B+ models on low-end hardware like a single 4GB GPU",
+    "Easy integration with standard Hugging Face workflows and libraries",
+    "Significantly reduces infrastructure and cloud hosting costs for inference"
+  ],
+  "cons": [
+    "Inference speed is slower due to disk and memory offloading bottlenecks",
+    "Requires fast SSD storage to maintain acceptable token generation speeds"
+  ],
+  "useCases": [
+    "Running local enterprise LLMs on developer laptops",
+    "Cost-effective local prototyping and experimentation with large models",
+    "Offline AI deployments in resource-constrained environments"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and Run via Python",
+    "language": "python",
+    "code": "from airllm import AutoModel\nMAX_LENGTH = 128\nmodel = AutoModel.from_pretrained(\"meta-llama/Meta-Llama-3-70B-Instruct\")\ninput_text = [\"Explain quantum computing in simple terms:\"]\ninput_tokens = model.tokenizer(input_text, return_tensors=\"pt\", return_attention_mask=False, truncation=True, max_length=MAX_LENGTH, padding=True)\ngenerated_output = model.generate(input_tokens['input_ids'].cuda(), max_new_tokens=50, inference_display_progress=True)\noutput_text = model.tokenizer.decode(generated_output[0], skip_special_tokens=True)\nprint(output_text)"
+  },
+  "openSourceAlternative": {
+    "name": "llama.cpp",
+    "repoUrl": "https://github.com/ggerganov/llama.cpp",
+    "license": "MIT License",
+    "whyChoose": "llama.cpp offers broader cross-platform support and extremely fast CPU/GPU quantized inference, though AirLLM excels specifically at handling unquantized or massive parameter layers on constrained VRAM.",
+    "costSavings": "Saves hundreds of dollars per month on cloud GPU instances by running large models locally on existing hardware."
+  },
+  "health": {
+    "score": 100,
+    "stars": 44331,
+    "forks": 4595,
+    "openIssues": 169,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-14T06:21:41Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:50:37.120Z",
+  "updatedAt": "2026-12-15T00:50:37.120Z"
+}

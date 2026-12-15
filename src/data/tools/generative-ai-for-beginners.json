@@ -1,0 +1,57 @@
+{
+  "slug": "generative-ai-for-beginners",
+  "name": "Generative AI for Beginners",
+  "tagline": "Master the fundamentals of generative AI with a comprehensive 21-lesson curriculum.",
+  "summary": "This Microsoft open-source curriculum offers 21 structured lessons designed to help developers and beginners build practical applications using Generative AI. It covers core concepts, prompt engineering, text generation, and image creation with tools like ChatGPT and Azure OpenAI. It is an ideal starting point for anyone looking to transition into AI development.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/microsoft/generative-ai-for-beginners",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/microsoft/generative-ai-for-beginners",
+  "imageUrl": "https://opengraph.githubassets.com/1/microsoft/generative-ai-for-beginners",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "tags": [
+    "education",
+    "generative-ai",
+    "azure",
+    "chatgpt",
+    "beginners"
+  ],
+  "pros": [
+    "Well-structured curriculum with 21 easy-to-follow lessons",
+    "Includes practical code samples in Python and JavaScript",
+    "Backed by Microsoft with integration guides for Azure OpenAI"
+  ],
+  "cons": [
+    "Focuses heavily on Microsoft Azure ecosystem services",
+    "Content may require frequent updates due to fast-paced AI advancements"
+  ],
+  "useCases": [
+    "Learning the fundamentals of building LLM-powered applications",
+    "Developing custom chat assistants and image generation tools",
+    "Teaching foundational AI concepts in workshops or classrooms"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone the repository",
+    "language": "bash",
+    "code": "git clone https://github.com/microsoft/generative-ai-for-beginners.git"
+  },
+  "openSourceAlternative": {
+    "name": "Prompt Engineering Guide",
+    "repoUrl": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+    "license": "MIT",
+    "whyChoose": "Choose DAIR.AI's guide for a deeper, platform-agnostic focus on prompt engineering techniques and academic research papers.",
+    "costSavings": "Free and open-source, saving hundreds of dollars on commercial introductory AI courses."
+  },
+  "health": {
+    "score": 100,
+    "stars": 125417,
+    "forks": 67803,
+    "openIssues": 4,
+    "license": "MIT",
+    "lastUpdated": "2026-12-12T07:47:11Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:50:04.845Z",
+  "updatedAt": "2026-12-15T00:50:04.845Z"
+}

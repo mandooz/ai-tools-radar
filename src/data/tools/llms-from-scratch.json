@@ -1,0 +1,57 @@
+{
+  "slug": "llms-from-scratch",
+  "name": "LLMs-from-scratch",
+  "tagline": "Build a ChatGPT-style Large Language Model in PyTorch completely from scratch.",
+  "summary": "This educational repository guides developers through implementing an LLM step by step using PyTorch. It covers data preparation, the attention mechanism, model architecture, pretraining, and instruction finetuning without relying on high-level abstraction libraries.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://amzn.to/4fqvn0D",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/rasbt/LLMs-from-scratch",
+  "imageUrl": "https://opengraph.githubassets.com/1/rasbt/LLMs-from-scratch",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5618407?v=4",
+  "tags": [
+    "deep-learning",
+    "pytorch",
+    "llm",
+    "attention-mechanism",
+    "finetuning"
+  ],
+  "pros": [
+    "Comprehensive step-by-step implementation offering deep technical understanding",
+    "Clear PyTorch code with minimal external dependencies",
+    "Covers both pretraining and instruction finetuning workflows"
+  ],
+  "cons": [
+    "Not optimized for production deployment or heavy enterprise scale",
+    "Requires a solid foundational background in PyTorch and deep learning"
+  ],
+  "useCases": [
+    "Learning the internal mechanics of transformer architectures",
+    "Experimenting with custom attention mechanisms and custom tokenizers",
+    "Prototyping educational deep learning workshops and university courses"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Install Dependencies",
+    "language": "bash",
+    "code": "git clone https://github.com/rasbt/LLMs-from-scratch.git && cd LLMs-from-scratch && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "karpathy/nanoGPT",
+    "repoUrl": "https://github.com/karpathy/nanoGPT",
+    "license": "MIT License",
+    "whyChoose": "Choose nanoGPT for a faster, highly optimized implementation geared toward training medium-sized models efficiently, whereas LLMs-from-scratch focuses heavily on educational clarity and step-by-step pedagogical breakdown.",
+    "costSavings": "Save hundreds of dollars in specialized course fees by utilizing these free, open-source educational resources for mastering LLM engineering."
+  },
+  "health": {
+    "score": 90,
+    "stars": 109986,
+    "forks": 17007,
+    "openIssues": 14,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-10T20:07:49Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:50:09.327Z",
+  "updatedAt": "2026-12-15T00:50:09.327Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "launch-hn-agentjam-yc-w25-allow-your-agent-to-speak-to-any-agent",
+  "title": "AgentJam Launches YC W25 Protocol Enabling AI Agents to Communicate Across the Web",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://agentjam.com",
+  "whyItMatters": "This protocol bridges the communication gap between isolated AI systems across the internet. It enables automated multi-agent workflows that can negotiate, trade, and collaborate without human intervention.",
+  "summary": "AgentJam has emerged as a trending YC W25 launch addressing the critical lack of interoperability among AI agents. By providing a unified interface, the platform allows custom agents to discover and converse with any other agent deployed on the web. This development moves the industry closer to a decentralized agentic economy where autonomous software can execute complex cross-platform tasks seamlessly.",
+  "takeaways": [
+    "AgentJam creates a universal communication layer for web-based AI agents.",
+    "The tool facilitates autonomous cross-platform negotiation and collaboration.",
+    "It addresses the growing need for interoperability in the multi-agent ecosystem."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "agents",
+    "interoperability",
+    "ycombinator",
+    "networking"
+  ],
+  "publishedAt": "2026-12-15T00:52:00.774Z"
+}

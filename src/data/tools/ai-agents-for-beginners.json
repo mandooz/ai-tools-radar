@@ -1,0 +1,57 @@
+{
+  "slug": "ai-agents-for-beginners",
+  "name": "ai-agents-for-beginners",
+  "tagline": "Master autonomous AI agent development through 18 structured, hands-on lessons.",
+  "summary": "Created by Microsoft, this open-source curriculum guides developers through the core concepts of building AI agents. It covers fundamental architectures, tool usage, Agentic RAG, and multi-agent systems using popular frameworks like AutoGen.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://aka.ms/ai-agents-beginners",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/microsoft/ai-agents-for-beginners",
+  "imageUrl": "https://opengraph.githubassets.com/1/microsoft/ai-agents-for-beginners",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "autogen",
+    "agentic-rag",
+    "microsoft"
+  ],
+  "pros": [
+    "Structured 18-lesson curriculum covering theory and practice",
+    "Uses industry-standard frameworks like AutoGen",
+    "Backed by Microsoft with clear documentation and examples"
+  ],
+  "cons": [
+    "Focuses primarily on beginners, lacking advanced production scaling patterns",
+    "Relies heavily on specific ecosystem tools which may shift rapidly"
+  ],
+  "useCases": [
+    "Learning the foundational architecture of AI agents",
+    "Prototyping multi-agent collaboration workflows",
+    "Teaching internal engineering teams agentic design patterns"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Explore the Repository",
+    "language": "bash",
+    "code": "git clone https://github.com/microsoft/ai-agents-for-beginners.git && cd ai-agents-for-beginners"
+  },
+  "openSourceAlternative": {
+    "name": "crewAI",
+    "repoUrl": "https://github.com/crewAIInc/crewAI",
+    "license": "MIT License",
+    "whyChoose": "Choose crewAI for a more opinionated framework designed specifically to orchestrate role-playing autonomous AI agents for immediate production use.",
+    "costSavings": "Completely free and open-source, saving hundreds of dollars compared to commercial agent-building bootcamp courses."
+  },
+  "health": {
+    "score": 100,
+    "stars": 83218,
+    "forks": 27224,
+    "openIssues": 0,
+    "license": "MIT",
+    "lastUpdated": "2026-12-13T01:00:35Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:50:18.086Z",
+  "updatedAt": "2026-12-15T00:50:18.086Z"
+}

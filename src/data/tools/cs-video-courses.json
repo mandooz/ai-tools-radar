@@ -1,0 +1,57 @@
+{
+  "slug": "cs-video-courses",
+  "name": "cs-video-courses",
+  "tagline": "Curated list of world-class computer science courses with video lectures.",
+  "summary": "cs-video-courses is a comprehensive open-source repository gathering top-tier computer science courses from renowned universities complete with video lectures. It serves as an incredible centralized resource for self-taught developers, students, and enthusiasts looking to master complex technical topics without traditional enrollment costs. The collection spans specialized fields such as algorithms, computational biology, and computer architecture.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/Developer-Y/cs-video-courses",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Developer-Y/cs-video-courses",
+  "imageUrl": "https://opengraph.githubassets.com/1/Developer-Y/cs-video-courses",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/22699926?v=4",
+  "tags": [
+    "computer-science",
+    "video-courses",
+    "algorithms",
+    "education",
+    "self-study"
+  ],
+  "pros": [
+    "Completely free access to lectures from top universities",
+    "Covers niche topics like computational biology and physics",
+    "Regularly updated and well-organized repository structure"
+  ],
+  "cons": [
+    "Lacks interactive coding environments or built-in exercises",
+    "No official certification or academic credit upon completion"
+  ],
+  "useCases": [
+    "Building a personalized self-taught computer science curriculum",
+    "Finding supplementary video material for academic coursework",
+    "Deep-diving into advanced topics like computer architecture"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone the repository to browse courses locally",
+    "language": "bash",
+    "code": "git clone https://github.com/Developer-Y/cs-video-courses.git && cd cs-video-courses"
+  },
+  "openSourceAlternative": {
+    "name": "ossu/computer-science",
+    "repoUrl": "https://github.com/ossu/computer-science",
+    "license": "MIT License",
+    "whyChoose": "OSSU provides a structured, path-based curriculum mirroring a complete undergraduate degree, whereas cs-video-courses functions more as a broad directory of individual lecture series.",
+    "costSavings": "Free versus traditional university tuition costs exceeding tens of thousands of dollars."
+  },
+  "health": {
+    "score": 90,
+    "stars": 85180,
+    "forks": 11674,
+    "openIssues": 4,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-13T17:14:45Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:51:16.005Z",
+  "updatedAt": "2026-12-15T00:51:16.005Z"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "ai-engineering-from-scratch",
+  "name": "ai-engineering-from-scratch",
+  "tagline": "A comprehensive open-source course and guide to learning AI engineering by building.",
+  "summary": "This repository provides a hands-on learning path designed to take developers from understanding fundamental AI concepts to building and shipping functional AI applications. It covers essential topics like agents, computer vision, and practical AI engineering workflows using real-world implementations.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://aiengineeringfromscratch.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "imageUrl": "https://opengraph.githubassets.com/1/rohitg00/ai-engineering-from-scratch",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/48523873?v=4",
+  "tags": [
+    "ai-engineering",
+    "ai-agents",
+    "course",
+    "computer-vision",
+    "tutorial"
+  ],
+  "pros": [
+    "Practical, project-based learning approach",
+    "Covers modern topics like autonomous agents and computer vision",
+    "Completely open-source and free to use"
+  ],
+  "cons": [
+    "Requires foundational programming and machine learning knowledge",
+    "May require frequent updates to keep pace with fast-moving AI toolchains"
+  ],
+  "useCases": [
+    "Learning how to build custom AI agents from scratch",
+    "Developing computer vision applications using modern AI stacks",
+    "Transitioning software engineering skills into AI engineering roles"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone the repository and explore the codebase",
+    "language": "bash",
+    "code": "git clone https://github.com/rohitg00/ai-engineering-from-scratch.git && cd ai-engineering-from-scratch"
+  },
+  "openSourceAlternative": {
+    "name": "Full Stack Deep Learning",
+    "repoUrl": "https://github.com/full-stack-deep-learning/fsdl-text-recognizer-2022",
+    "license": "Apache-2.0",
+    "whyChoose": "It provides a more structured academic curriculum backed by industry practitioners for production AI systems.",
+    "costSavings": "Free alternative saving thousands on commercial AI engineering bootcamp tuition."
+  },
+  "health": {
+    "score": 100,
+    "stars": 83255,
+    "forks": 15004,
+    "openIssues": 81,
+    "license": "MIT",
+    "lastUpdated": "2026-12-14T10:49:28Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:50:13.796Z",
+  "updatedAt": "2026-12-15T00:50:13.796Z"
+}

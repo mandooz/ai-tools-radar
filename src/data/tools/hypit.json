@@ -1,0 +1,57 @@
+{
+  "slug": "hypit",
+  "name": "hypit",
+  "tagline": "Clone viral videos at scale with multi-agent AI workflows.",
+  "summary": "Hypit is an agentic AI video compiler and DSL that automates the entire video cloning and generation workflow. It handles face swapping, script rewriting, and B-roll replacement to mass-produce variants with a single command.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://hypit.ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/hypit-ai/hypit",
+  "imageUrl": "https://opengraph.githubassets.com/1/hypit-ai/hypit",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/274059971?v=4",
+  "tags": [
+    "agentic-ai",
+    "ai-video",
+    "compiler",
+    "dsl",
+    "video-generation"
+  ],
+  "pros": [
+    "Automates end-to-end video production workflows including face swapping and script rewriting",
+    "Enables mass generation of video variants using a single command",
+    "Utilizes a domain-specific language (DSL) for precise workflow control"
+  ],
+  "cons": [
+    "Heavy compute requirements for rendering multiple video variants locally",
+    "Potential copyright and compliance risks associated with cloning viral content"
+  ],
+  "useCases": [
+    "Scaling short-form video marketing campaigns across multiple platforms",
+    "A/B testing dozens of video script and visual variants rapidly",
+    "Automating localized content creation by swapping faces and voiceovers"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and run via CLI",
+    "language": "bash",
+    "code": "pip install hypit && hypit clone --url https://youtube.com/watch?v=example --variants 100"
+  },
+  "openSourceAlternative": {
+    "name": "Open-Sora",
+    "repoUrl": "https://github.com/hpcaitech/Open-Sora",
+    "license": "Apache-2.0",
+    "whyChoose": "Open-Sora provides a fully open-source framework for Sora-like video generation, making it ideal for deep customization without relying on proprietary video APIs.",
+    "costSavings": "Free to self-host and modify, saving thousands in commercial video generation API subscriptions."
+  },
+  "health": {
+    "score": 90,
+    "stars": 33307,
+    "forks": 3940,
+    "openIssues": 142,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-14T22:40:04Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:51:01.547Z",
+  "updatedAt": "2026-12-15T00:51:01.547Z"
+}

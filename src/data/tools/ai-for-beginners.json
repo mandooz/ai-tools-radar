@@ -1,0 +1,57 @@
+{
+  "slug": "ai-for-beginners",
+  "name": "AI-For-Beginners",
+  "tagline": "A comprehensive 12-week curriculum teaching artificial intelligence and machine learning basics.",
+  "summary": "AI-For-Beginners is an open-source project by Microsoft designed to take learners from absolute beginners to understanding core AI concepts. Spanning 12 weeks and 24 lessons, it covers foundational topics including neural networks, computer vision, and natural language processing using Python. It serves as a structured educational resource for anyone looking to build a solid base in artificial intelligence.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/microsoft/AI-For-Beginners",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/microsoft/AI-For-Beginners",
+  "imageUrl": "https://opengraph.githubassets.com/1/microsoft/AI-For-Beginners",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "tags": [
+    "ai",
+    "artificial-intelligence",
+    "cnn",
+    "computer-vision",
+    "deep-learning"
+  ],
+  "pros": [
+    "Structured 12-week curriculum covering diverse AI domains",
+    "Free and open-source with community contributions",
+    "Includes practical code samples and assignments in Python"
+  ],
+  "cons": [
+    "Can be overwhelming for self-taught absolute beginners without programming experience",
+    "Requires updating frequently to keep pace with rapidly evolving generative AI tech"
+  ],
+  "useCases": [
+    "Self-paced learning for software developers transitioning into AI",
+    "Curriculum foundation for university courses and bootcamps",
+    "Corporate upskilling and internal engineering workshops"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone the Repository",
+    "language": "bash",
+    "code": "git clone https://github.com/microsoft/AI-For-Beginners.git"
+  },
+  "openSourceAlternative": {
+    "name": "fastai/fastbook",
+    "repoUrl": "https://github.com/fastai/fastbook",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose fastbook for a more modern, top-down deep learning approach using fastai and PyTorch.",
+    "costSavings": "Free and open-source alternative saving thousands in bootcamp tuition fees."
+  },
+  "health": {
+    "score": 100,
+    "stars": 71840,
+    "forks": 14059,
+    "openIssues": 0,
+    "license": "MIT",
+    "lastUpdated": "2026-12-12T18:43:53Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:51:22.405Z",
+  "updatedAt": "2026-12-15T00:51:22.405Z"
+}

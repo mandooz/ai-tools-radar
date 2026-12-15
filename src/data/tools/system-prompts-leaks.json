@@ -1,0 +1,57 @@
+{
+  "slug": "system-prompts-leaks",
+  "name": "system_prompts_leaks",
+  "tagline": "Access the leaked system prompts of ChatGPT, Claude, Gemini, and 30+ other chatbots.",
+  "summary": "system_prompts_leaks is a comprehensive, daily-updated repository containing the hidden system prompts of every major AI chatbot, coding assistant, and language model. It serves as a valuable resource for prompt engineers, researchers, and developers looking to understand the guardrails and instructions governing commercial AI systems.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/asgeirtj/system_prompts_leaks",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/asgeirtj/system_prompts_leaks",
+  "imageUrl": "https://opengraph.githubassets.com/1/asgeirtj/system_prompts_leaks",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/27446620?v=4",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "ai-prompts",
+    "anthropic",
+    "chatbot"
+  ],
+  "pros": [
+    "Comprehensive coverage of over 30 popular AI models and chatbots",
+    "Updated daily to capture the latest versions and prompt iterations",
+    "Free and open-source resource for developers and security researchers"
+  ],
+  "cons": [
+    "Prompt contents are subject to frequent changes by providers",
+    "Does not include executable logic, only the text prompts"
+  ],
+  "useCases": [
+    "Analyzing safety guardrails and system instructions of major AI models",
+    "Improving custom prompt engineering techniques based on industry standards",
+    "Conducting security and vulnerability research on LLM applications"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone the repository to explore the prompts",
+    "language": "bash",
+    "code": "git clone https://github.com/asgeirtj/system_prompts_leaks.git"
+  },
+  "openSourceAlternative": {
+    "name": "Awesome ChatGPT Prompts",
+    "repoUrl": "https://github.com/f/awesome-chatgpt-prompts",
+    "license": "MIT",
+    "whyChoose": "While awesome-chatgpt-prompts focuses on user prompts for creative tasks, system_prompts_leaks specifically exposes the underlying developer instructions and backend system prompts of commercial AIs.",
+    "costSavings": "Free community-driven resource saving hours of manual reverse-engineering."
+  },
+  "health": {
+    "score": 100,
+    "stars": 74664,
+    "forks": 12220,
+    "openIssues": 22,
+    "license": "CC0-1.0",
+    "lastUpdated": "2026-12-13T15:33:02Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:50:22.419Z",
+  "updatedAt": "2026-12-15T00:50:22.419Z"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "opencv",
+  "name": "OpenCV",
+  "tagline": "The world's leading open-source library for computer vision, image processing, and real-time machine learning.",
+  "summary": "OpenCV (Open Source Computer Vision Library) is a massively popular cross-platform framework providing thousands of optimized algorithms for computer vision and machine learning. It empowers developers to build sophisticated applications capable of detecting objects, recognizing faces, tracking movements, and processing images in real time.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://opencv.org",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/opencv/opencv",
+  "imageUrl": "https://opengraph.githubassets.com/1/opencv/opencv",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5009934?v=4",
+  "tags": [
+    "c-plus-plus",
+    "computer-vision",
+    "deep-learning",
+    "image-processing",
+    "opencv"
+  ],
+  "pros": [
+    "Comprehensive library with thousands of optimized computer vision and machine learning algorithms",
+    "Cross-platform support spanning Windows, Linux, Android, iOS, and macOS",
+    "High performance with hardware acceleration support via CUDA and OpenCL"
+  ],
+  "cons": [
+    "Steep learning curve for beginners due to a vast and complex API surface",
+    "C++ core can be challenging to integrate and debug when working exclusively with Python wrappers"
+  ],
+  "useCases": [
+    "Building real-time video surveillance and anomaly detection systems",
+    "Developing autonomous vehicle perception and lane tracking pipelines",
+    "Processing medical imaging data for diagnostic assistance"
+  ],
+  "quickStartPrompt": {
+    "title": "Load and Display an Image in Python",
+    "language": "python",
+    "code": "import cv2\n\nimage = cv2.imread('image.jpg')\ncv2.imshow('Display Window', image)\ncv2.waitKey(0)\ncv2.destroyAllWindows()"
+  },
+  "openSourceAlternative": {
+    "name": "scikit-image",
+    "repoUrl": "https://github.com/scikit-image/scikit-image",
+    "license": "Modified BSD License",
+    "whyChoose": "Choose scikit-image if you need a Python-centric library tightly integrated with the SciPy stack for image processing tasks rather than real-time computer vision.",
+    "costSavings": "Free and open-source, offering substantial savings in development time for scientific image analysis workflows compared to commercial packages."
+  },
+  "health": {
+    "score": 100,
+    "stars": 92052,
+    "forks": 57168,
+    "openIssues": 3009,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-14T16:57:03Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:51:06.110Z",
+  "updatedAt": "2026-12-15T00:51:06.110Z"
+}

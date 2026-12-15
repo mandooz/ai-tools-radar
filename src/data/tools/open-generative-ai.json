@@ -1,0 +1,57 @@
+{
+  "slug": "open-generative-ai",
+  "name": "Open-Generative-AI",
+  "tagline": "Uncensored self-hosted generative AI studio with 800+ models for images and videos.",
+  "summary": "Open-Generative-AI is a comprehensive, self-hosted platform designed for generating unrestricted AI images and videos. It provides access to over 800 state-of-the-art models like Flux, Kling, and Sora under an MIT license. Developers and creators can deploy this studio locally to bypass external content filters and cloud subscription fees.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=about&utm_campaign=open-generative-ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Anil-matcha/Open-Generative-AI",
+  "imageUrl": "https://opengraph.githubassets.com/1/Anil-matcha/Open-Generative-AI",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4326215?v=4",
+  "tags": [
+    "ai-image-generation",
+    "ai-video-generation",
+    "generative-ai",
+    "self-hosted",
+    "uncensored"
+  ],
+  "pros": [
+    "Access to over 800 advanced generative models including Flux and Sora",
+    "Completely uncensored with zero built-in content filters",
+    "Self-hosted and MIT licensed for full data privacy and control"
+  ],
+  "cons": [
+    "Requires high-end local GPU hardware for optimal performance",
+    "Setup and management of numerous models can be complex for beginners"
+  ],
+  "useCases": [
+    "Generating unrestricted visual assets for creative storytelling",
+    "Producing high-definition AI videos from text prompts or images",
+    "Running a private, local media generation studio without cloud API costs"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run via Bash",
+    "language": "bash",
+    "code": "git clone https://github.com/Anil-matcha/Open-Generative-AI.git && cd Open-Generative-AI && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "AUTOMATIC1111/stable-diffusion-webui",
+    "repoUrl": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "license": "AGPL-3.0",
+    "whyChoose": "Stable Diffusion WebUI is the industry standard for local image generation with massive community extensions, whereas Open-Generative-AI offers a broader multi-modal range of video and image models out of the box.",
+    "costSavings": "Self-hosting eliminates per-generation cloud fees, saving hundreds of dollars monthly for heavy creators."
+  },
+  "health": {
+    "score": 100,
+    "stars": 38961,
+    "forks": 7488,
+    "openIssues": 32,
+    "license": "MIT",
+    "lastUpdated": "2026-12-14T03:30:07Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:50:56.355Z",
+  "updatedAt": "2026-12-15T00:50:56.355Z"
+}

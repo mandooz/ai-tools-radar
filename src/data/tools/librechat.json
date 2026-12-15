@@ -1,0 +1,57 @@
+{
+  "slug": "librechat",
+  "name": "LibreChat",
+  "tagline": "The open-source, self-hosted AI platform for unified access to multiple models.",
+  "summary": "LibreChat is a versatile, open-source, self-hosted AI platform providing unified access to leading models like OpenAI, Claude, Gemini, and local LLMs. It features advanced capabilities including AI agents, Model Context Protocol (MCP), a secure multi-user environment, and multimodal chat. It is designed to be a flexible, all-in-one AI workspace for individuals and teams alike.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://librechat.ai/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/LibreChat-AI/LibreChat",
+  "imageUrl": "https://opengraph.githubassets.com/1/LibreChat-AI/LibreChat",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/169401942?v=4",
+  "tags": [
+    "self-hosted",
+    "open-source",
+    "multi-model",
+    "ai-agents",
+    "chatui"
+  ],
+  "pros": [
+    "Unified interface for multiple major AI providers and local models",
+    "Robust multi-user support with secure authentication and role management",
+    "Advanced agentic features including MCP integration and web search"
+  ],
+  "cons": [
+    "Requires technical setup and server management for self-hosting",
+    "Resource intensive when running multiple local LLMs and agent features"
+  ],
+  "useCases": [
+    "Deploying a secure, private corporate AI chat portal for employees",
+    "Centralizing API access across different LLM providers for cost efficiency",
+    "Building and testing multi-agent workflows with local and cloud models"
+  ],
+  "quickStartPrompt": {
+    "title": "Deploy using Docker Compose",
+    "language": "bash",
+    "code": "git clone https://github.com/LibreChat-AI/LibreChat.git && cd LibreChat && cp .env.example .env && docker compose up -d"
+  },
+  "openSourceAlternative": {
+    "name": "Open WebUI",
+    "repoUrl": "https://github.com/open-webui/open-webui",
+    "license": "MIT License",
+    "whyChoose": "LibreChat offers deeper architectural flexibility for multi-user authentication, advanced agent sub-systems, and native support for the Model Context Protocol (MCP).",
+    "costSavings": "Self-hosting eliminates monthly per-user subscription fees for proprietary chat interfaces while giving complete control over underlying API token costs."
+  },
+  "health": {
+    "score": 100,
+    "stars": 48219,
+    "forks": 9953,
+    "openIssues": 1062,
+    "license": "MIT",
+    "lastUpdated": "2026-12-15T00:48:59Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-15T00:50:26.847Z",
+  "updatedAt": "2026-12-15T00:50:26.847Z"
+}
