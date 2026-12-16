@@ -1,0 +1,57 @@
+{
+  "slug": "yolov5",
+  "name": "yolov5",
+  "tagline": "Ultralytics YOLOv5 in PyTorch for fast object detection and segmentation.",
+  "summary": "Ultralytics YOLOv5 is a state-of-the-art computer vision model designed for high-performance object detection, instance segmentation, and image classification. Powered by PyTorch, it simplifies training, inference, and model deployment across various edge and cloud devices. It remains a popular choice for developers seeking speed and accuracy in visual AI applications.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://docs.ultralytics.com/yolov5/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/ultralytics/yolov5",
+  "imageUrl": "https://opengraph.githubassets.com/1/ultralytics/yolov5",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/26833451?v=4",
+  "tags": [
+    "computer-vision",
+    "coreml",
+    "deep-learning",
+    "image-classification",
+    "inference"
+  ],
+  "pros": [
+    "Extremely fast inference speeds suitable for real-time applications",
+    "Easy model export to ONNX, TensorRT, CoreML, and TFLite",
+    "Active community with extensive documentation and pre-trained weights"
+  ],
+  "cons": [
+    "Can struggle with extremely small or densely packed objects",
+    "Frequent repository updates can occasionally cause dependency conflicts"
+  ],
+  "useCases": [
+    "Real-time object detection in autonomous vehicles and robotics",
+    "Automated defect detection and quality control in manufacturing",
+    "Video surveillance and security monitoring analytics"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone repository and run inference",
+    "language": "bash",
+    "code": "git clone https://github.com/ultralytics/yolov5 && cd yolov5 && pip install -r requirements.txt && python detect.py --source 0"
+  },
+  "openSourceAlternative": {
+    "name": "Detectron2",
+    "repoUrl": "https://github.com/facebookresearch/detectron2",
+    "license": "Apache 2.0",
+    "whyChoose": "Choose Detectron2 for highly modular and flexible state-of-the-art detection and segmentation research backed by Meta.",
+    "costSavings": "Free and open-source under the Apache 2.0 license, saving thousands in proprietary machine vision software licensing."
+  },
+  "health": {
+    "score": 100,
+    "stars": 58377,
+    "forks": 17423,
+    "openIssues": 18,
+    "license": "AGPL-3.0",
+    "lastUpdated": "2026-12-13T22:21:15Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T01:59:24.891Z",
+  "updatedAt": "2026-12-16T01:59:24.891Z"
+}

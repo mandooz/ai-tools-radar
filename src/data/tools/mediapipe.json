@@ -1,0 +1,57 @@
+{
+  "slug": "mediapipe",
+  "name": "MediaPipe",
+  "tagline": "Cross-platform, customizable ML solutions for live and streaming media.",
+  "summary": "MediaPipe offers cross-platform, customizable machine learning solutions for live and streaming media. Developed by Google, it empowers developers to build and deploy complex perception pipelines on mobile, edge, and desktop devices with ease.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://ai.google.dev/edge/mediapipe",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/google-ai-edge/mediapipe",
+  "imageUrl": "https://opengraph.githubassets.com/1/google-ai-edge/mediapipe",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/150697620?v=4",
+  "tags": [
+    "android",
+    "audio-processing",
+    "c-plus-plus",
+    "computer-vision",
+    "deep-learning"
+  ],
+  "pros": [
+    "Cross-platform support across Android, iOS, web, and desktop",
+    "High-performance real-time processing on edge devices",
+    "Extensive library of pre-built ML solutions like face and pose detection"
+  ],
+  "cons": [
+    "Steep learning curve for customizing internal pipeline calculators",
+    "Complex build system and dependency management"
+  ],
+  "useCases": [
+    "Real-time hand tracking for gesture-controlled applications",
+    "Facial landmark detection for augmented reality filters",
+    "Object detection and tracking in live video feeds"
+  ],
+  "quickStartPrompt": {
+    "title": "Install MediaPipe via pip",
+    "language": "bash",
+    "code": "pip install mediapipe"
+  },
+  "openSourceAlternative": {
+    "name": "OpenCV",
+    "repoUrl": "https://github.com/opencv/opencv",
+    "license": "Apache 2.0",
+    "whyChoose": "OpenCV is the industry standard for traditional computer vision and image processing tasks, offering a massive ecosystem and deep integration with various hardware backends without the specific graph-framework overhead of MediaPipe.",
+    "costSavings": "Free and open-source, eliminating licensing fees for commercial computer vision applications."
+  },
+  "health": {
+    "score": 100,
+    "stars": 38179,
+    "forks": 6280,
+    "openIssues": 226,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-16T01:27:59Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T01:59:36.393Z",
+  "updatedAt": "2026-12-16T01:59:36.393Z"
+}

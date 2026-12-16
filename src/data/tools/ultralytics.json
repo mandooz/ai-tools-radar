@@ -1,0 +1,57 @@
+{
+  "slug": "ultralytics",
+  "name": "Ultralytics YOLO",
+  "tagline": "State-of-the-art computer vision models for object detection, segmentation, and tracking.",
+  "summary": "Ultralytics provides a cutting-edge framework built for real-time computer vision tasks including object detection, instance segmentation, and pose estimation. It simplifies training, validation, and deployment of deep learning models across edge devices and cloud infrastructure. Designed for high performance and ease of use, it has become a staple library for developers building vision-enabled AI applications.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://platform.ultralytics.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/ultralytics/ultralytics",
+  "imageUrl": "https://opengraph.githubassets.com/1/ultralytics/ultralytics",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/26833451?v=4",
+  "tags": [
+    "computer-vision",
+    "deep-learning",
+    "object-detection",
+    "yolo",
+    "machine-learning"
+  ],
+  "pros": [
+    "Extremely fast inference speeds suitable for real-time video processing.",
+    "Comprehensive support for multiple computer vision tasks in a single unified API.",
+    "Active ecosystem with extensive pre-trained weights and detailed documentation."
+  ],
+  "cons": [
+    "Heavy reliance on large datasets to fine-tune custom models effectively.",
+    "Resource-intensive training process requiring high-performance GPUs for custom architectures."
+  ],
+  "useCases": [
+    "Automated license plate recognition and traffic monitoring systems.",
+    "Real-time object counting and tracking in retail analytics.",
+    "Defect detection and quality assurance on automated manufacturing assembly lines."
+  ],
+  "quickStartPrompt": {
+    "title": "Install and run inference in Python",
+    "language": "python",
+    "code": "from ultralytics import YOLO\nmodel = YOLO('yolo11n.pt')\nresults = model('https://ultralytics.com/images/bus.jpg')"
+  },
+  "openSourceAlternative": {
+    "name": "Detectron2",
+    "repoUrl": "https://github.com/facebookresearch/detectron2",
+    "license": "Apache 2.0",
+    "whyChoose": "Choose Detectron2 if you need a flexible research platform deeply integrated with Facebook's PyTorch ecosystem for advanced instance segmentation and dense pose estimation tasks.",
+    "costSavings": "Both frameworks are open-source and free to use, meaning savings depend entirely on hardware optimization and inference speed rather than licensing fees."
+  },
+  "health": {
+    "score": 100,
+    "stars": 64279,
+    "forks": 12100,
+    "openIssues": 46,
+    "license": "AGPL-3.0",
+    "lastUpdated": "2026-12-16T01:01:47Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T01:59:15.336Z",
+  "updatedAt": "2026-12-16T01:59:15.336Z"
+}

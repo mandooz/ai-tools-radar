@@ -1,0 +1,57 @@
+{
+  "slug": "maaassistantarknights",
+  "name": "MaaAssistantArknights",
+  "tagline": "A one-click automation tool for Arknights daily tasks using computer vision.",
+  "summary": "MaaAssistantArknights is an open-source automation utility designed to handle repetitive daily chores in the game Arknights. Utilizing advanced computer vision and ADB, it efficiently supports multiple client versions without modifying game files.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://maa.plus",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/MaaAssistantArknights/MaaAssistantArknights",
+  "imageUrl": "https://opengraph.githubassets.com/1/MaaAssistantArknights/MaaAssistantArknights",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/97677443?v=4",
+  "tags": [
+    "arknights",
+    "computer-vision",
+    "automation",
+    "adb",
+    "game-assistant"
+  ],
+  "pros": [
+    "Supports all major game client versions",
+    "Reliable image recognition prevents erroneous clicks",
+    "Open-source with an active community contributing frequent updates"
+  ],
+  "cons": [
+    "Requires proper setup of ADB or emulator connection",
+    "May occasionally break after major game UI updates until patched"
+  ],
+  "useCases": [
+    "Automating daily resource collection stages",
+    "Managing base operations and operator fatigue effortlessly",
+    "Running recurring event stages on autopilot"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run via Command Line",
+    "language": "bash",
+    "code": "git clone https://github.com/MaaAssistantArknights/MaaAssistantArknights.git --recursive"
+  },
+  "openSourceAlternative": {
+    "name": "AutoArknights",
+    "repoUrl": "https://github.com/SweetSmellOfLemon/AutoArknights",
+    "license": "MIT License",
+    "whyChoose": "MaaAssistantArknights uses superior computer vision and supports a broader range of clients compared to script-based alternatives.",
+    "costSavings": "Free and open-source, saving dozens of hours of manual gameplay per month."
+  },
+  "health": {
+    "score": 100,
+    "stars": 25122,
+    "forks": 3018,
+    "openIssues": 743,
+    "license": "AGPL-3.0",
+    "lastUpdated": "2026-12-16T00:51:47Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T02:00:04.881Z",
+  "updatedAt": "2026-12-16T02:00:04.881Z"
+}

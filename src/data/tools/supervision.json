@@ -1,0 +1,57 @@
+{
+  "slug": "supervision",
+  "name": "Supervision",
+  "tagline": "Reusable computer vision tools for easy object detection, tracking, and annotation.",
+  "summary": "Supervision is a Python library designed to bridge the gap between raw computer vision model outputs and production-ready applications. It provides robust, reusable utilities for loading datasets, drawing annotations, evaluating metrics, and tracking objects across video frames. By standardizing these common tasks, it helps developers build vision pipelines faster with less boilerplate code.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://supervision.roboflow.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/roboflow/supervision",
+  "imageUrl": "https://opengraph.githubassets.com/1/roboflow/supervision",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/53104118?v=4",
+  "tags": [
+    "computer-vision",
+    "object-detection",
+    "image-processing",
+    "deep-learning",
+    "python"
+  ],
+  "pros": [
+    "Simplifies bounding box annotation and video frame processing significantly",
+    "Compatible with a wide variety of popular object detection and segmentation models",
+    "Active community and regular maintenance by the Roboflow team"
+  ],
+  "cons": [
+    "Focused primarily on post-processing and utilities rather than training models directly",
+    "May require familiarity with OpenCV and basic computer vision concepts to fully leverage advanced features"
+  ],
+  "useCases": [
+    "Building real-time video analytics and object tracking pipelines",
+    "Visualizing and debugging bounding boxes and segmentation masks from deep learning models",
+    "Evaluating and calculating performance metrics for computer vision datasets"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via pip",
+    "language": "bash",
+    "code": "pip install supervision"
+  },
+  "openSourceAlternative": {
+    "name": "OpenCV",
+    "repoUrl": "https://github.com/opencv/opencv",
+    "license": "Apache 2.0",
+    "whyChoose": "Supervision offers higher-level abstractions specifically tailored for modern deep learning workflows compared to low-level OpenCV operations.",
+    "costSavings": "Saves tens of hours of custom boilerplate coding when building inference and visualization loops for AI vision projects."
+  },
+  "health": {
+    "score": 100,
+    "stars": 52052,
+    "forks": 5017,
+    "openIssues": 51,
+    "license": "MIT",
+    "lastUpdated": "2026-12-15T21:57:03Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T01:59:32.052Z",
+  "updatedAt": "2026-12-16T01:59:32.052Z"
+}

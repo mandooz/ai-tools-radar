@@ -1,0 +1,57 @@
+{
+  "slug": "learnopencv",
+  "name": "learnopencv",
+  "tagline": "Master computer vision and deep learning with hands-on C++ and Python tutorials.",
+  "summary": "LearnOpenCV is a comprehensive repository of practical tutorials, code examples, and guides covering computer vision, deep learning, and image processing. It serves as a go-to educational resource for developers and researchers looking to implement AI visual tasks using OpenCV, PyTorch, and TensorFlow. The project bridges the gap between theoretical concepts and real-world implementation through clear, runnable code snippets.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://www.learnopencv.com/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/spmallick/learnopencv",
+  "imageUrl": "https://opengraph.githubassets.com/1/spmallick/learnopencv",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1720200?v=4",
+  "tags": [
+    "computer-vision",
+    "deep-learning",
+    "opencv",
+    "python",
+    "c"
+  ],
+  "pros": [
+    "Extensive collection of ready-to-run examples in both Python and C++",
+    "Covers cutting-edge topics from traditional CV to modern deep neural networks",
+    "Well-maintained tutorials accompanied by detailed blog posts"
+  ],
+  "cons": [
+    "Code snippets are often scattered across external blog posts for full context",
+    "Can be overwhelming for absolute beginners without prior programming experience"
+  ],
+  "useCases": [
+    "Implementing real-time object detection and tracking systems",
+    "Building automated facial recognition and analysis pipelines",
+    "Learning image processing fundamentals for robotics and automation"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Explore Examples",
+    "language": "bash",
+    "code": "git clone https://github.com/spmallick/learnopencv.git && cd learnopencv"
+  },
+  "openSourceAlternative": {
+    "name": "ultralytics/yolov5",
+    "repoUrl": "https://github.com/ultralytics/yolov5",
+    "license": "AGPL-3.0",
+    "whyChoose": "Ultralytics YOLOv5 provides a more streamlined, production-ready framework specifically optimized for state-of-the-art object detection and instance segmentation compared to general educational snippets.",
+    "costSavings": "Reduces custom pipeline development time by offering pre-trained state-of-the-art models and training scripts that save hundreds of hours of trial and error."
+  },
+  "health": {
+    "score": 90,
+    "stars": 23288,
+    "forks": 11615,
+    "openIssues": 220,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-14T09:42:15Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T02:00:11.836Z",
+  "updatedAt": "2026-12-16T02:00:11.836Z"
+}

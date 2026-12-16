@@ -1,0 +1,57 @@
+{
+  "slug": "copilotkit",
+  "name": "CopilotKit",
+  "tagline": "The frontend stack for building AI agents and Generative UI in React and Angular.",
+  "summary": "CopilotKit provides a comprehensive set of React and Angular components designed to integrate AI copilots, agents, and Generative UI directly into web applications. It simplifies state management and UI rendering for LLM-driven features, allowing developers to build interactive agentic workflows faster. By utilizing the AG-UI protocol, it bridges frontend applications with backend agent architectures seamlessly.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://docs.copilotkit.ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/CopilotKit/CopilotKit",
+  "imageUrl": "https://opengraph.githubassets.com/1/CopilotKit/CopilotKit",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/131273140?v=4",
+  "tags": [
+    "agents",
+    "react",
+    "generative-ui",
+    "developer-tools",
+    "typescript"
+  ],
+  "pros": [
+    "Pre-built UI components for chat, sidebars, and generative elements speed up development",
+    "Seamless integration with popular agent frameworks like LangGraph and AutoGen",
+    "Strong support for React, Angular, and customizable frontend styling"
+  ],
+  "cons": [
+    "Steep learning curve if you are not familiar with modern React state synchronization patterns",
+    "Relatively opinionated architecture that may require refactoring for existing custom chat frontends"
+  ],
+  "useCases": [
+    "Embedding contextual in-app chat assistants into SaaS dashboards",
+    "Building generative UI components that render dynamic tables or forms on the fly",
+    "Connecting backend multi-agent systems directly to user-facing frontend applications"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via NPM",
+    "language": "bash",
+    "code": "npm install @copilotkit/react-core @copilotkit/react-ui"
+  },
+  "openSourceAlternative": {
+    "name": "Vercel AI SDK",
+    "repoUrl": "https://github.com/vercel/ai",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose Vercel AI SDK for lightweight, framework-agnostic streaming and model interactions, but choose CopilotKit if you need high-level UI components and ready-made generative UI elements.",
+    "costSavings": "Using the open source Vercel AI SDK or CopilotKit saves hundreds of hours of custom frontend streaming and state management development compared to building from scratch."
+  },
+  "health": {
+    "score": 100,
+    "stars": 39291,
+    "forks": 4910,
+    "openIssues": 447,
+    "license": "MIT",
+    "lastUpdated": "2026-12-16T01:49:44Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T01:59:04.617Z",
+  "updatedAt": "2026-12-16T01:59:04.617Z"
+}

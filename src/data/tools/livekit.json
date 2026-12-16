@@ -1,0 +1,57 @@
+{
+  "slug": "livekit",
+  "name": "LiveKit",
+  "tagline": "End-to-end realtime stack for building voice and video AI agents.",
+  "summary": "LiveKit is an open-source WebRTC media server and realtime stack designed to connect humans and AI seamlessly. It provides robust SDKs and infrastructure for ultra-low latency voice, video, and data streaming. Developers can use it to build sophisticated conversational AI agents that interact in real time.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://docs.livekit.io",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/livekit/livekit",
+  "imageUrl": "https://opengraph.githubassets.com/1/livekit/livekit",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/69438833?v=4",
+  "tags": [
+    "golang",
+    "media-server",
+    "sfu",
+    "video",
+    "voice"
+  ],
+  "pros": [
+    "Ultra-low latency WebRTC architecture",
+    "Comprehensive SDKs for client and server implementation",
+    "Native support for building conversational AI agents"
+  ],
+  "cons": [
+    "Steep learning curve for WebRTC infrastructure",
+    "Requires significant server management for large scale"
+  ],
+  "useCases": [
+    "Building real-time voice AI companions",
+    "Creating multi-participant video conferencing apps",
+    "Streaming interactive audio/video data feeds"
+  ],
+  "quickStartPrompt": {
+    "title": "Install LiveKit CLI via Homebrew",
+    "language": "bash",
+    "code": "brew install livekit && livekit-server --dev"
+  },
+  "openSourceAlternative": {
+    "name": "Jitsi Meet",
+    "repoUrl": "https://github.com/jitsi/jitsi-meet",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose LiveKit over Jitsi Meet if your primary goal is integrating real-time AI voice and video agents with ultra-low latency, rather than traditional video conferencing.",
+    "costSavings": "Self-hosting LiveKit completely removes per-minute SaaS audio/video processing fees charged by proprietary cloud communication APIs."
+  },
+  "health": {
+    "score": 100,
+    "stars": 22706,
+    "forks": 2675,
+    "openIssues": 244,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-16T01:56:51Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T02:01:13.613Z",
+  "updatedAt": "2026-12-16T02:01:13.613Z"
+}

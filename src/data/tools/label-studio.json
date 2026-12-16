@@ -1,0 +1,56 @@
+{
+  "slug": "label-studio",
+  "name": "Label Studio",
+  "tagline": "Open-source data labeling tool for ML and AI training data.",
+  "summary": "Label Studio is a flexible, multi-type data labeling and annotation tool that supports various data modalities including text, audio, images, and video. It provides a standardized output format, making it easy to integrate annotated data into machine learning pipelines.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://labelstud.io",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/HumanSignal/label-studio",
+  "imageUrl": "https://opengraph.githubassets.com/1/HumanSignal/label-studio",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/48309720?v=4",
+  "tags": [
+    "annotation",
+    "data-labeling",
+    "computer-vision",
+    "machine-learning"
+  ],
+  "pros": [
+    "Supports multiple data types like text, audio, and images",
+    "Highly customizable user interface for specialized labeling tasks",
+    "Integrates seamlessly with existing machine learning pipelines"
+  ],
+  "cons": [
+    "Can have a steep learning curve for advanced configurations",
+    "Resource intensive when scaling up for large enterprise teams"
+  ],
+  "useCases": [
+    "Annotating bounding boxes for computer vision object detection",
+    "Labeling sentiment and intent for NLP text classification",
+    "Preparing audio datasets for speech recognition models"
+  ],
+  "quickStartPrompt": {
+    "title": "Run via Docker",
+    "language": "bash",
+    "code": "docker run -it -p 8080:8080 heartexlabs/label-studio"
+  },
+  "openSourceAlternative": {
+    "name": "CVAT",
+    "repoUrl": "https://github.com/cvat-ai/cvat",
+    "license": "MIT License",
+    "whyChoose": "Choose Label Studio for multi-modal support across text, audio, and video, whereas CVAT is primarily optimized for computer vision.",
+    "costSavings": "Both are open-source and free to self-host, resulting in zero licensing costs compared to enterprise labeling platforms."
+  },
+  "health": {
+    "score": 100,
+    "stars": 28884,
+    "forks": 3828,
+    "openIssues": 1008,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-16T00:14:50Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T01:59:51.453Z",
+  "updatedAt": "2026-12-16T01:59:51.453Z"
+}

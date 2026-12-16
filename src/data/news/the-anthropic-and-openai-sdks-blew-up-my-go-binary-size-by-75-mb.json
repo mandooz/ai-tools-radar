@@ -1,0 +1,22 @@
+{
+  "slug": "the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-75-mb",
+  "title": "How Official Anthropic and OpenAI Go SDKs Bloat Binaries by 75 MB",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://jo3-l.dev/posts/chonky-sdk/",
+  "whyItMatters": "Bloated binary sizes can drastically increase container deployment times and resource costs in cloud environments. This discovery highlights the urgent need for leaner, more efficient software development kits in the AI ecosystem.",
+  "summary": "A developer recently discovered that integrating the official Anthropic and OpenAI SDKs into a Go project increases the final binary size by a staggering 75 MB. This massive inflation creates significant friction for lightweight deployments, edge computing, and serverless architectures. The issue has sparked widespread discussions within the engineering community regarding dependency management and the overhead of cloud-AI wrappers.",
+  "takeaways": [
+    "Integrating official Anthropic and OpenAI SDKs expands Go binaries by 75 MB.",
+    "The unexpected size increase poses challenges for lightweight and serverless deployments.",
+    "Developers are encouraged to reevaluate their dependency choices or build custom wrappers for leaner builds."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "golang",
+    "openai",
+    "anthropic",
+    "softwareengineering"
+  ],
+  "publishedAt": "2026-12-16T02:01:53.303Z"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "voicebox",
+  "name": "Voicebox",
+  "tagline": "The open-source AI voice studio to clone, dictate, and create with voice AI.",
+  "summary": "Voicebox is an open-source AI voice studio designed for cloning, dictation, and speech generation. It integrates advanced machine learning backends like CUDA and MLX to provide seamless voice AI workflows locally or in the cloud.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://voicebox.sh",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/jamiepine/voicebox",
+  "imageUrl": "https://opengraph.githubassets.com/1/jamiepine/voicebox",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/32987599?v=4",
+  "tags": [
+    "ai",
+    "cuda",
+    "mlx",
+    "voice-ai",
+    "tts"
+  ],
+  "pros": [
+    "Open-source and fully customizable for local setups",
+    "Supports hardware acceleration with CUDA and Apple Silicon MLX",
+    "Comprehensive suite for voice cloning and real-time dictation"
+  ],
+  "cons": [
+    "Requires high-end GPU hardware for optimal local inference performance",
+    "Setup and dependency management can be complex for non-technical users"
+  ],
+  "useCases": [
+    "Creating custom cloned voices for content creation and media projects",
+    "Building real-time AI dictation tools for hands-free documentation",
+    "Generating natural-sounding text-to-speech for applications and podcasts"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run Locally",
+    "language": "bash",
+    "code": "git clone https://github.com/jamiepine/voicebox.git && cd voicebox && npm install && npm run dev"
+  },
+  "openSourceAlternative": {
+    "name": "Coqui TTS",
+    "repoUrl": "https://github.com/coqui-ai/TTS",
+    "license": "MPL-2.0",
+    "whyChoose": "Coqui TTS is a widely adopted, highly mature deep learning toolkit for Text-to-Speech with a massive community and pre-trained models.",
+    "costSavings": "Free and open-source, eliminating costly commercial text-to-speech API subscription fees."
+  },
+  "health": {
+    "score": 100,
+    "stars": 62958,
+    "forks": 8007,
+    "openIssues": 521,
+    "license": "MIT",
+    "lastUpdated": "2026-12-16T01:06:37Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T02:01:05.091Z",
+  "updatedAt": "2026-12-16T02:01:05.091Z"
+}

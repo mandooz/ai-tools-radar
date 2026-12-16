@@ -1,0 +1,57 @@
+{
+  "slug": "vit-pytorch",
+  "name": "vit-pytorch",
+  "tagline": "PyTorch implementations of Vision Transformer and related attention architectures.",
+  "summary": "vit-pytorch is a popular open-source library that implements the Vision Transformer (ViT) and numerous state-of-the-art variants in PyTorch. It allows developers and researchers to easily experiment with self-attention mechanisms for computer vision tasks like image classification without building architectures from scratch.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/lucidrains/vit-pytorch",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/lucidrains/vit-pytorch",
+  "imageUrl": "https://opengraph.githubassets.com/1/lucidrains/vit-pytorch",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/108653?v=4",
+  "tags": [
+    "pytorch",
+    "computer-vision",
+    "vision-transformer",
+    "deep-learning",
+    "image-classification"
+  ],
+  "pros": [
+    "Easy to use and modular implementation of cutting-edge vision transformer variants",
+    "Active maintenance and wide community adoption by researchers and developers",
+    "Clean PyTorch code structure that is simple to integrate into existing pipelines"
+  ],
+  "cons": [
+    "Training Vision Transformers from scratch requires massive datasets to match CNN performance",
+    "High memory consumption and computational overhead for high-resolution images"
+  ],
+  "useCases": [
+    "Benchmarking custom image classification datasets against transformer architectures",
+    "Experimenting with novel attention mechanisms and hybrid CNN-Transformer models",
+    "Fine-tuning pre-trained vision transformer models for domain-specific tasks"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via pip",
+    "language": "bash",
+    "code": "pip install vit-pytorch"
+  },
+  "openSourceAlternative": {
+    "name": "timm",
+    "repoUrl": "https://github.com/huggingface/pytorch-image-models",
+    "license": "Apache 2.0",
+    "whyChoose": "Choose timm if you need a massive, production-ready collection of diverse vision models including pre-trained weights, whereas vit-pytorch is ideal for isolated experimentation with specific transformer variants.",
+    "costSavings": "Using pre-implemented open-source architectures saves weeks of custom development time and reduces costly research trial-and-error."
+  },
+  "health": {
+    "score": 100,
+    "stars": 25606,
+    "forks": 3485,
+    "openIssues": 156,
+    "license": "MIT",
+    "lastUpdated": "2026-12-15T18:37:44Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T01:59:57.077Z",
+  "updatedAt": "2026-12-16T01:59:57.077Z"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "voicestudio",
+  "name": "VoiceStudio",
+  "tagline": "The open-source, fully-local ElevenLabs alternative for voice cloning and dubbing.",
+  "summary": "VoiceStudio is a comprehensive, open-source audio suite designed for local execution. It supports voice cloning, voice design, video dubbing, transcription, and audiobook creation across 646 languages, eliminating cloud dependencies.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://voicestudio.sh",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/debpalash/VoiceStudio",
+  "imageUrl": "https://opengraph.githubassets.com/1/debpalash/VoiceStudio",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4",
+  "tags": [
+    "ai",
+    "audiobook",
+    "cuda",
+    "dubbing",
+    "elevenlabs-alternative"
+  ],
+  "pros": [
+    "Runs entirely locally to ensure complete privacy and data security",
+    "Supports an impressive 646 languages for global reach",
+    "All-in-one suite covering voice cloning, dubbing, and transcription"
+  ],
+  "cons": [
+    "Requires a powerful dedicated GPU with CUDA support for optimal performance",
+    "Initial setup and model downloads can be resource-intensive"
+  ],
+  "useCases": [
+    "Creating multi-language audiobooks from text in hundreds of languages",
+    "Dubbing video content locally without recurring subscription fees",
+    "Generating custom cloned voices for privacy-sensitive applications"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone the repository and run locally",
+    "language": "bash",
+    "code": "git clone https://github.com/debpalash/VoiceStudio.git && cd VoiceStudio && pip install -r requirements.txt && python app.py"
+  },
+  "openSourceAlternative": {
+    "name": "Coqui TTS",
+    "repoUrl": "https://github.com/coqui-ai/TTS",
+    "license": "MPL-2.0",
+    "whyChoose": "Coqui TTS is a mature, widely adopted deep learning toolkit for Text-to-Speech with extensive research backing and active community support.",
+    "costSavings": "Completely free and open-source, saving hundreds of dollars per month compared to enterprise cloud TTS APIs."
+  },
+  "health": {
+    "score": 100,
+    "stars": 128504,
+    "forks": 14458,
+    "openIssues": 69,
+    "license": "AGPL-3.0",
+    "lastUpdated": "2026-12-14T17:46:50Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T02:00:56.638Z",
+  "updatedAt": "2026-12-16T02:00:56.638Z"
+}
