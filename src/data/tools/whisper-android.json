@@ -1,0 +1,57 @@
+{
+  "slug": "whisper-android",
+  "name": "whisper_android",
+  "tagline": "Run OpenAI Whisper speech recognition completely offline on Android devices using TensorFlow Lite.",
+  "summary": "whisper_android brings state-of-the-art automatic speech recognition directly to mobile devices without requiring an active internet connection. By leveraging TensorFlow Lite, developers can integrate high-accuracy audio transcription into their Android applications while maintaining complete user data privacy.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://www.wavebasics.com/products/whispernote.html",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/vilassn/whisper_android",
+  "imageUrl": "https://opengraph.githubassets.com/1/vilassn/whisper_android",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/27127616?v=4",
+  "tags": [
+    "android",
+    "asr",
+    "automatic-speech-recognition",
+    "embedded",
+    "mobile"
+  ],
+  "pros": [
+    "Operates entirely offline without needing server connectivity",
+    "Preserves user privacy by processing audio locally on the device",
+    "Built with TensorFlow Lite for optimized mobile execution"
+  ],
+  "cons": [
+    "Requires significant device storage and memory resources",
+    "Model size trade-offs may impact transcription accuracy compared to cloud versions"
+  ],
+  "useCases": [
+    "Building offline voice memo and note-taking apps",
+    "Enabling voice commands in remote or low-connectivity environments",
+    "Developing privacy-focused dictation tools for mobile users"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and build the repository",
+    "language": "bash",
+    "code": "git clone https://github.com/vilassn/whisper_android.git && cd whisper_android"
+  },
+  "openSourceAlternative": {
+    "name": "whisper.cpp",
+    "repoUrl": "https://github.com/ggerganov/whisper.cpp",
+    "license": "MIT",
+    "whyChoose": "whisper.cpp is extremely optimized for C/C++ environments, providing high performance across various platforms beyond just Android.",
+    "costSavings": "Eliminates server hosting and cloud API transcription fees by shifting the compute load entirely to client devices."
+  },
+  "health": {
+    "score": 85,
+    "stars": 699,
+    "forks": 113,
+    "openIssues": 29,
+    "license": "MIT",
+    "lastUpdated": "2026-12-10T06:23:42Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T16:50:30.810Z",
+  "updatedAt": "2026-12-16T16:50:30.810Z"
+}

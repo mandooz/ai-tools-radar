@@ -1,0 +1,57 @@
+{
+  "slug": "fast-dpdfnet",
+  "name": "fast-dpdfnet",
+  "tagline": "Accelerate Ceva-IP/DPDFNet speech enhancement by up to 6.4x faster with 67% smaller models.",
+  "summary": "fast-dpdfnet is a high-performance audio processing optimization tool designed for deep learning-based noise suppression. By leveraging ONNX Runtime, it significantly cuts CPU usage and model footprint, enabling real-time speech enhancement on resource-constrained devices.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/suyash-singh101/fast-dpdfnet",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/suyash-singh101/fast-dpdfnet",
+  "imageUrl": "https://opengraph.githubassets.com/1/suyash-singh101/fast-dpdfnet",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/89455838?v=4",
+  "tags": [
+    "audio-processing",
+    "noise-suppression",
+    "onnxruntime",
+    "speech-enhancement",
+    "edge-ai"
+  ],
+  "pros": [
+    "Reduces CPU usage by up to 84%",
+    "Shrinks model size by 67% for edge deployment",
+    "Delivers up to 6.4x faster processing speeds"
+  ],
+  "cons": [
+    "Requires specific hardware or ONNX Runtime environment setup",
+    "Niche focus limited to DPDFNet architecture derivatives"
+  ],
+  "useCases": [
+    "Real-time noise suppression in VoIP applications",
+    "Edge AI audio processing for IoT and mobile devices",
+    "Optimizing voice pipelines for low-latency communication"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and run via ONNX Runtime",
+    "language": "bash",
+    "code": "pip install onnxruntime numpy && python -c \"import onnxruntime; print(onnxruntime.get_device())\""
+  },
+  "openSourceAlternative": {
+    "name": "DeepFilterNet",
+    "repoUrl": "https://github.com/Rikorose/DeepFilterNet",
+    "license": "MIT / Apache-2.0",
+    "whyChoose": "DeepFilterNet is a widely adopted, highly mature open-source deep filtering noise suppression framework with extensive community backing.",
+    "costSavings": "Free and open-source alternative with zero licensing costs for commercial audio pipelines."
+  },
+  "health": {
+    "score": 80,
+    "stars": 746,
+    "forks": 61,
+    "openIssues": 7,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-10T11:10:38Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-16T16:50:08.023Z",
+  "updatedAt": "2026-12-16T16:50:08.023Z"
+}

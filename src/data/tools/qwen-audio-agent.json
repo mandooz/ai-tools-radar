@@ -1,0 +1,57 @@
+{
+  "slug": "qwen-audio-agent",
+  "name": "qwen-audio-agent",
+  "tagline": "A real-time voice runtime that keeps AI agents talking, working, and present.",
+  "summary": "qwen-audio-agent is a specialized real-time voice runtime designed for interactive AI agents. It bridges the gap between traditional text-based agentic workflows and natural conversational audio, enabling seamless, low-latency spoken interactions for developers building next-generation voice assistants.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://qwenaudio.github.io/qwen-audio-agent/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/QwenAudio/qwen-audio-agent",
+  "imageUrl": "https://opengraph.githubassets.com/1/QwenAudio/qwen-audio-agent",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/167062371?v=4",
+  "tags": [
+    "acp",
+    "agent",
+    "agentic-ai",
+    "ai-coding",
+    "claude-code"
+  ],
+  "pros": [
+    "Enables natural real-time voice conversations with AI agents",
+    "Optimized for low-latency agentic workflows",
+    "Integrates well with popular coding and developer agents"
+  ],
+  "cons": [
+    "Requires significant computational resources for real-time audio processing",
+    "Setup and configuration can be complex for beginners"
+  ],
+  "useCases": [
+    "Building real-time voice-controlled coding assistants",
+    "Creating interactive voice-activated customer support agents",
+    "Developing hands-free accessibility tools for developers"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run Locally",
+    "language": "bash",
+    "code": "git clone https://github.com/QwenAudio/qwen-audio-agent.git && cd qwen-audio-agent && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "Open-Interpreter",
+    "repoUrl": "https://github.com/OpenInterpreter/open-interpreter",
+    "license": "AGPL-3.0",
+    "whyChoose": "Choose qwen-audio-agent if your primary focus is native real-time voice interaction with agents, whereas Open-Interpreter is heavily optimized for general local command-line code execution.",
+    "costSavings": "Both are completely free and open source, eliminating paid cloud API runtime subscription fees."
+  },
+  "health": {
+    "score": 90,
+    "stars": 3395,
+    "forks": 375,
+    "openIssues": 11,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-16T11:22:05Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T16:48:57.564Z",
+  "updatedAt": "2026-12-16T16:48:57.564Z"
+}

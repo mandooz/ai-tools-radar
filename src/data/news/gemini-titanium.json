@@ -1,0 +1,22 @@
+{
+  "slug": "gemini-titanium",
+  "title": "Gemini Titanium: Google Unveils Frontier Cyber Defense Model",
+  "category": "Model Release",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "whyItMatters": "Gemini Titanium transforms how organizations detect and neutralize sophisticated cyber threats in real-time. By leveraging advanced frontier AI, it significantly reduces the window of vulnerability for enterprise infrastructure.",
+  "summary": "Google has announced Gemini Titanium, a specialized frontier AI model tailored specifically for advanced cyber defense applications. The release marks a major push into high-stakes security operations, combining vast contextual understanding with rapid threat analysis. Security teams can now harness proactive anomaly detection and automated response protocols at unprecedented scales. This model addresses the growing complexity of modern cyber attacks by offering resilient protection mechanisms.",
+  "takeaways": [
+    "Gemini Titanium is a new frontier model focused strictly on advanced cyber defense.",
+    "It enhances real-time threat detection and anomaly identification for enterprise systems.",
+    "The release signifies Google's deeper integration of AI into critical security infrastructure."
+  ],
+  "audience": "Businesses",
+  "tags": [
+    "cybersecurity",
+    "google",
+    "gemini",
+    "artificial-intelligence"
+  ],
+  "publishedAt": "2026-12-16T16:51:21.029Z"
+}

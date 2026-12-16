@@ -1,0 +1,22 @@
+{
+  "slug": "allstate-has-been-attacked-almost-continuously-by-ai-tools",
+  "title": "Allstate Faces Near-Constant Cyberattacks Driven by Advanced AI Tools",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://www.allstate.com/serviceupdate",
+  "whyItMatters": "This continuous assault highlights how malicious actors are successfully weaponizing autonomous AI for large-scale enterprise targeting. It signals an urgent need for financial and insurance institutions to upgrade their threat defense systems against automated attacks.",
+  "summary": "Insurance giant Allstate has reported experiencing a nearly continuous wave of cyberattacks orchestrated through automated artificial intelligence tools. These sophisticated attacks leverage AI capabilities to scale exploitation attempts far beyond traditional methods. The incident underscores the rising frequency and persistence of machine-driven security threats targeting critical financial infrastructure.",
+  "takeaways": [
+    "Allstate is facing persistent, automated cyberattacks powered by AI technology.",
+    "The use of AI allows threat actors to execute continuous, high-volume exploitation attempts.",
+    "Financial and insurance sectors must adopt AI-driven defense mechanisms to counter automated threats."
+  ],
+  "audience": "Businesses",
+  "tags": [
+    "cybersecurity",
+    "artificial-intelligence",
+    "infosec",
+    "insurance"
+  ],
+  "publishedAt": "2026-12-16T16:51:34.302Z"
+}

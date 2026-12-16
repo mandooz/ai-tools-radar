@@ -1,0 +1,57 @@
+{
+  "slug": "browser-use",
+  "name": "browser-use",
+  "tagline": "Stealth browser infrastructure built specifically for powering advanced AI agents.",
+  "summary": "Browser-use provides robust browser automation designed to bypass modern bot walls and captchas. Ranking #1 on Stealth Bench V2 with a 90.5% success rate, it gives AI agents reliable web navigation capabilities for complex tasks.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://browser-use.com",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/browser-use/browser-use",
+  "imageUrl": "https://opengraph.githubassets.com/1/browser-use/browser-use",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/192012301?v=4",
+  "tags": [
+    "ai-agents",
+    "browser-automation",
+    "stealth",
+    "bot-bypass",
+    "web-scraping"
+  ],
+  "pros": [
+    "Industry-leading bypass rates for bot walls and captchas",
+    "Designed specifically for LLM-powered autonomous agents",
+    "Active open-source development with frequent updates"
+  ],
+  "cons": [
+    "High resource consumption when running multiple browser instances",
+    "Requires careful rate-limiting to prevent IP blacklisting"
+  ],
+  "useCases": [
+    "Automated end-to-end web testing for modern SaaS applications",
+    "Autonomous market research and data gathering from protected portals",
+    "AI-driven personal assistants executing web transactions"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and Run via Python",
+    "language": "python",
+    "code": "from browser_use import Agent\nfrom langchain_openai import ChatOpenAI\n\nagent = Agent(\n    task=\"Find a flight from NYC to LAX under $300\",\n    llm=ChatOpenAI(model=\"gpt-4o\"),\n)\nawait agent.run()"
+  },
+  "openSourceAlternative": {
+    "name": "Playwright",
+    "repoUrl": "https://github.com/microsoft/playwright",
+    "license": "Apache-2.0",
+    "whyChoose": "Playwright is a mature, production-grade automation library backed by Microsoft, though it requires additional configuration for advanced bot evasion.",
+    "costSavings": "Free and open source, eliminating costly managed scraping APIs by hosting your own robust browser infrastructure."
+  },
+  "health": {
+    "score": 100,
+    "stars": 123677,
+    "forks": 13868,
+    "openIssues": 578,
+    "license": "MIT",
+    "lastUpdated": "2026-12-16T10:14:47Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T16:51:15.970Z",
+  "updatedAt": "2026-12-16T16:51:15.970Z"
+}

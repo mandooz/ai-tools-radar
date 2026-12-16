@@ -1,0 +1,57 @@
+{
+  "slug": "voice-ai",
+  "name": "voice-ai",
+  "tagline": "Open-source orchestration platform for building real-time conversational voice agents.",
+  "summary": "Rapida is an open-source, end-to-end voice AI orchestration platform designed to build real-time conversational agents. It integrates audio streaming, speech-to-text, text-to-speech, voice activity detection, and state management into a single observability-driven stack.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://rapida.ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/rapidaai/voice-ai",
+  "imageUrl": "https://opengraph.githubassets.com/1/rapidaai/voice-ai",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/136778580?v=4",
+  "tags": [
+    "voice-ai",
+    "audio-streaming",
+    "speech-to-text",
+    "golang",
+    "conversational-agents"
+  ],
+  "pros": [
+    "End-to-end pipeline covering STT, TTS, and VAD out of the box",
+    "Real-time audio streaming optimized for low latency",
+    "Built-in agent state management and observability"
+  ],
+  "cons": [
+    "Requires significant infrastructure setup for production scaling",
+    "Steeper learning curve for developers unfamiliar with Golang ecosystems"
+  ],
+  "useCases": [
+    "Building real-time customer support voice bots",
+    "Developing interactive voice-controlled IoT assistants",
+    "Creating multilingual conversational training simulators"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run via Git",
+    "language": "bash",
+    "code": "git clone https://github.com/rapidaai/voice-ai.git && cd voice-ai && go run main.go"
+  },
+  "openSourceAlternative": {
+    "name": "LiveKit",
+    "repoUrl": "https://github.com/livekit/livekit",
+    "license": "Apache-2.0",
+    "whyChoose": "LiveKit provides a robust WebRTC-based real-time multimodal transport layer that scales seamlessly for complex audio and video communication needs.",
+    "costSavings": "Reduces engineering hours spent on custom WebRTC and signaling infrastructure integration by utilizing a battle-tested real-time media server."
+  },
+  "health": {
+    "score": 75,
+    "stars": 770,
+    "forks": 131,
+    "openIssues": 40,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-13T15:35:15Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-16T16:49:59.473Z",
+  "updatedAt": "2026-12-16T16:49:59.473Z"
+}

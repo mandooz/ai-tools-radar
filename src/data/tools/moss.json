@@ -1,0 +1,57 @@
+{
+  "slug": "moss",
+  "name": "moss",
+  "tagline": "Low-latency LLM inference engine with built-in retrieval for real-time agents.",
+  "summary": "Moss is a high-performance LLM inference platform designed for low-latency voice, web, and long-running autonomous agents. Featuring built-in retrieval capabilities and an OpenAI-compatible API, it simplifies integration for developers building real-time AI applications across Python and TypeScript ecosystems.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://moss.dev",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/usemoss/moss",
+  "imageUrl": "https://opengraph.githubassets.com/1/usemoss/moss",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/197452566?v=4",
+  "tags": [
+    "ai-agents",
+    "ai-infra",
+    "inference",
+    "llm",
+    "openai-compatible"
+  ],
+  "pros": [
+    "Ultra-low latency inference optimized for real-time applications like voice bots",
+    "Native built-in retrieval reduces the complexity of RAG pipelines",
+    "OpenAI-compatible API allows seamless drop-in replacement for existing applications"
+  ],
+  "cons": [
+    "Primarily tailored for infrastructure developers rather than end-users",
+    "Smaller community and ecosystem compared to older enterprise inference engines"
+  ],
+  "useCases": [
+    "Building real-time voice assistants with minimal conversation lag",
+    "Powering autonomous, long-running multi-step agents that require fast tool use",
+    "Deploying local RAG applications with integrated retrieval pipelines"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and Run Moss",
+    "language": "bash",
+    "code": "pip install usemoss && moss run --model gpt-3.5-turbo"
+  },
+  "openSourceAlternative": {
+    "name": "vLLM",
+    "repoUrl": "https://github.com/vllm-project/vllm",
+    "license": "Apache 2.0",
+    "whyChoose": "vLLM is a mature, industry-standard high-throughput and memory-efficient LLM serving engine with massive community backing and hardware support.",
+    "costSavings": "Eliminates commercial licensing fees and optimizes GPU memory utilization through PagedAttention to reduce cloud infrastructure costs."
+  },
+  "health": {
+    "score": 95,
+    "stars": 6016,
+    "forks": 2547,
+    "openIssues": 139,
+    "license": "BSD-2-Clause",
+    "lastUpdated": "2026-12-15T01:19:31Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T16:48:39.472Z",
+  "updatedAt": "2026-12-16T16:48:39.472Z"
+}

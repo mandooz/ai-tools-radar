@@ -1,0 +1,57 @@
+{
+  "slug": "agents",
+  "name": "Agents",
+  "tagline": "Build fast text, voice, and video AI agents using a Go backend and multi-language SDKs.",
+  "summary": "Agents is a Go-based backend framework designed for building real-time text, voice, and video AI applications. It provides comprehensive SDKs for multiple programming languages and comes with out-of-the-box support for search, knowledge bases, skills, telephony, sandboxes, memory, and persistence. The project emphasizes sovereign AI, giving developers complete control over their agent infrastructure.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://getstream.io/agents/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/GetStream/Agents",
+  "imageUrl": "https://opengraph.githubassets.com/1/GetStream/Agents",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8597527?v=4",
+  "tags": [
+    "agentic-ai",
+    "agents",
+    "ai",
+    "ai-agents",
+    "realtime"
+  ],
+  "pros": [
+    "High-performance Go backend optimized for low-latency real-time voice and video interactions.",
+    "Comprehensive built-in integrations for search, memory, sandboxes, and telephony.",
+    "Multi-language SDK support allowing developers to build agents using their preferred language."
+  ],
+  "cons": [
+    "Steeper learning curve for developers unfamiliar with Go backend architecture.",
+    "Requires manual configuration and hosting of underlying infrastructure compared to managed SaaS agents."
+  ],
+  "useCases": [
+    "Building real-time voice and video customer support agents.",
+    "Deploying autonomous AI agents with persistent memory and web search capabilities.",
+    "Creating sovereign AI applications that require strict data privacy and self-hosting."
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run",
+    "language": "bash",
+    "code": "git clone https://github.com/GetStream/Agents.git && cd Agents && go run main.go"
+  },
+  "openSourceAlternative": {
+    "name": "LangChain",
+    "repoUrl": "https://github.com/langchain-ai/langchain",
+    "license": "MIT License",
+    "whyChoose": "Choose Agents over LangChain if you need a high-performance Go backend with native real-time voice and video capabilities, rather than a Python-centric orchestration framework.",
+    "costSavings": "Eliminates per-minute audio processing markup fees charged by proprietary managed agent platforms by allowing completely self-hosted sovereign deployment."
+  },
+  "health": {
+    "score": 90,
+    "stars": 8245,
+    "forks": 712,
+    "openIssues": 98,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-16T16:34:33Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T16:48:34.784Z",
+  "updatedAt": "2026-12-16T16:48:34.784Z"
+}

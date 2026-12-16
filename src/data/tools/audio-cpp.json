@@ -1,0 +1,57 @@
+{
+  "slug": "audio-cpp",
+  "name": "audio.cpp",
+  "tagline": "A high-performance, pure C++ inference engine for audio models powered by GGML.",
+  "summary": "audio.cpp is a standalone C++ framework designed for running various audio AI models without relying on Python or heavy runtimes. Powered by ggml, it delivers optimized performance across Apple Silicon, AMD, and CPU architectures for tasks like TTS, STT, and voice conversion.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/0xShug0/audio.cpp",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/0xShug0/audio.cpp",
+  "imageUrl": "https://opengraph.githubassets.com/1/0xShug0/audio.cpp",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/231717474?v=4",
+  "tags": [
+    "audio",
+    "cpp",
+    "ggml",
+    "asr",
+    "tts"
+  ],
+  "pros": [
+    "No Python dependency required for deployment",
+    "Highly optimized performance via ggml for various hardware",
+    "Supports multiple audio tasks including TTS, STT, and VAD"
+  ],
+  "cons": [
+    "Smaller community and ecosystem compared to Python-based libraries",
+    "Manual compilation and setup required for custom environments"
+  ],
+  "useCases": [
+    "Embedding speech-to-text into lightweight C++ desktop applications",
+    "Running real-time voice conversion on edge or embedded devices",
+    "Deploying text-to-speech services with minimal memory footprints"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and build from source",
+    "language": "bash",
+    "code": "git clone https://github.com/0xShug0/audio.cpp.git && cd audio.cpp && cmake -B build && cmake --build build --config Release"
+  },
+  "openSourceAlternative": {
+    "name": "Whisper.cpp",
+    "repoUrl": "https://github.com/ggerganov/whisper.cpp",
+    "license": "MIT License",
+    "whyChoose": "Whisper.cpp is the gold standard for C++ audio inference with massive community testing, extensive hardware support, and rock-solid stability for transcription tasks.",
+    "costSavings": "Eliminates heavy Python virtual environments, reducing container storage overhead and cutting cloud infrastructure execution costs by up to 50%."
+  },
+  "health": {
+    "score": 80,
+    "stars": 4848,
+    "forks": 638,
+    "openIssues": 19,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-16T16:31:43Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-16T16:48:44.036Z",
+  "updatedAt": "2026-12-16T16:48:44.036Z"
+}

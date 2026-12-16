@@ -1,0 +1,57 @@
+{
+  "slug": "harmochrono",
+  "name": "HarmoChrono",
+  "tagline": "Real-time AI audio separation and noise suppression running locally in your browser or CPU.",
+  "summary": "HarmoChrono is an advanced audio processing tool that separates vocals from music, suppresses background noise, and isolates specific speakers using voice samples in real time. It operates entirely on local hardware utilizing WebGPU, WebAssembly, or CPU resources, ensuring user privacy and low latency.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/spaces/VoVanPhuc/HarmoChrono-WebGPU",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/vovanphuc/HarmoChrono",
+  "imageUrl": "https://opengraph.githubassets.com/1/vovanphuc/HarmoChrono",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/64146852?v=4",
+  "tags": [
+    "audio",
+    "chrome-extension",
+    "livekit",
+    "music-source-separation",
+    "noise-suppression"
+  ],
+  "pros": [
+    "Runs completely locally via WebGPU/WASM preserving user privacy",
+    "Real-time processing for background noise suppression and source separation",
+    "No cloud infrastructure or expensive API subscriptions required"
+  ],
+  "cons": [
+    "High CPU or WebGPU resource utilization during heavy audio processing",
+    "Performance heavily depends on the user local hardware capabilities"
+  ],
+  "useCases": [
+    "Enhancing audio quality during live video calls and conferences",
+    "Extracting vocals and instrumental tracks for music production",
+    "Filtering out unwanted background noise in real-time streaming setups"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run Locally",
+    "language": "bash",
+    "code": "git clone https://github.com/vovanphuc/HarmoChrono.git && cd HarmoChrono && npm install && npm run dev"
+  },
+  "openSourceAlternative": {
+    "name": "Demucs",
+    "repoUrl": "https://github.com/facebookresearch/demucs",
+    "license": "MIT License",
+    "whyChoose": "Demucs is the industry standard for music source separation backed by Meta, offering exceptional separation quality and robust command-line workflows.",
+    "costSavings": "Free and open-source, eliminating cloud processing costs associated with paid SaaS audio isolation APIs."
+  },
+  "health": {
+    "score": 75,
+    "stars": 708,
+    "forks": 119,
+    "openIssues": 2,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-16T15:17:10Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-16T16:50:17.994Z",
+  "updatedAt": "2026-12-16T16:50:17.994Z"
+}

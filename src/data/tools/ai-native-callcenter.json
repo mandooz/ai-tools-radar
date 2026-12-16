@@ -1,0 +1,57 @@
+{
+  "slug": "ai-native-callcenter",
+  "name": "ai-native-callcenter",
+  "tagline": "Open-source, self-hosted API-first AI call center powered by FreeSWITCH and realtime LLMs.",
+  "summary": "ai-native-callcenter is an open-source, self-hosted solution that combines FreeSWITCH with real-time AI models to automate voice interactions. It allows AI agents to answer every incoming call while enabling seamless human takeover without dropping the connection. Designed for developers, it provides an API-first approach to build programmable voice applications.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/rasonyang/ai-native-callcenter",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/rasonyang/ai-native-callcenter",
+  "imageUrl": "https://opengraph.githubassets.com/1/rasonyang/ai-native-callcenter",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1861686?v=4",
+  "tags": [
+    "ai-call-center",
+    "freeswitch",
+    "golang",
+    "sip-trunk",
+    "realtime-audio"
+  ],
+  "pros": [
+    "Self-hosted with complete data privacy and no vendor lock-in",
+    "Supports multiple realtime AI models including OpenAI, Gemini Live, and Grok",
+    "Seamless zero-drop human takeover during active calls"
+  ],
+  "cons": [
+    "Requires technical expertise to configure FreeSWITCH and SIP trunks",
+    "Infrastructure management and scaling are handled entirely by the user"
+  ],
+  "useCases": [
+    "Automated customer support routing and triage",
+    "AI-powered appointment scheduling and reminders",
+    "Interactive voice response (IVR) replacement with natural conversation"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run via Docker Compose",
+    "language": "bash",
+    "code": "git clone https://github.com/rasonyang/ai-native-callcenter.git && cd ai-native-callcenter && docker-compose up -d"
+  },
+  "openSourceAlternative": {
+    "name": "rtpengine",
+    "repoUrl": "https://github.com/sipwise/rtpengine",
+    "license": "GPL-3.0",
+    "whyChoose": "Choose ai-native-callcenter for out-of-the-box realtime LLM integration and agent workflows rather than building SIP media bridging from scratch.",
+    "costSavings": "Eliminates per-minute proprietary contact center SaaS fees by leveraging self-hosted open-source infrastructure and direct API provider costs."
+  },
+  "health": {
+    "score": 85,
+    "stars": 987,
+    "forks": 216,
+    "openIssues": 63,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-16T12:44:28Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T16:49:18.459Z",
+  "updatedAt": "2026-12-16T16:49:18.459Z"
+}

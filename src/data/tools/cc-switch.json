@@ -1,0 +1,57 @@
+{
+  "slug": "cc-switch",
+  "name": "cc-switch",
+  "tagline": "Cross-platform desktop manager for Claude Code, Codex, and DeepSeek harnesses.",
+  "summary": "cc-switch is a comprehensive desktop application designed to streamline and manage multiple AI coding assistants and CLI tools from a single interface. It provides developers with seamless switching and control over models like Claude Code, Codex, and DeepSeek Harness, boosting daily coding productivity.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://ccswitch.io",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/farion1231/cc-switch",
+  "imageUrl": "https://opengraph.githubassets.com/1/farion1231/cc-switch",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/44939412?v=4",
+  "tags": [
+    "desktop-app",
+    "claude-code",
+    "codex",
+    "deepseek-harness",
+    "ai-tools"
+  ],
+  "pros": [
+    "Unified dashboard for multiple AI coding tools",
+    "Cross-platform desktop support",
+    "Simplifies workflow switching between CLI harnesses"
+  ],
+  "cons": [
+    "Limited documentation for advanced custom configurations",
+    "Relies heavily on external CLI tool stability"
+  ],
+  "useCases": [
+    "Switching between Claude Code and DeepSeek during development",
+    "Managing AI-assisted terminal workflows",
+    "Centralizing developer utility configurations"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run Locally",
+    "language": "bash",
+    "code": "git clone https://github.com/farion1231/cc-switch.git && cd cc-switch && npm install && npm run dev"
+  },
+  "openSourceAlternative": {
+    "name": "Aider",
+    "repoUrl": "https://github.com/Aider-AI/aider",
+    "license": "Apache-2.0",
+    "whyChoose": "Aider offers robust command-line AI pair programming directly integrated into git repositories with extensive model support.",
+    "costSavings": "Free and open source, saving on proprietary multi-tool subscription costs by utilizing your own API keys."
+  },
+  "health": {
+    "score": 100,
+    "stars": 161835,
+    "forks": 10514,
+    "openIssues": 782,
+    "license": "MIT",
+    "lastUpdated": "2026-12-15T15:16:29Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T16:50:44.337Z",
+  "updatedAt": "2026-12-16T16:50:44.337Z"
+}

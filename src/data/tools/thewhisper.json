@@ -1,0 +1,57 @@
+{
+  "slug": "thewhisper",
+  "name": "TheWhisper",
+  "tagline": "Optimized Whisper models for real-time streaming and local on-device deployment.",
+  "summary": "TheWhisper provides highly optimized OpenAI Whisper speech recognition models tailored for efficient on-device execution. It leverages hardware acceleration frameworks like Apple Silicon MLX and NVIDIA GPUs to deliver ultra-low latency real-time transcription.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://thestage.ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/TheStageAI/TheWhisper",
+  "imageUrl": "https://opengraph.githubassets.com/1/TheStageAI/TheWhisper",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/121886129?v=4",
+  "tags": [
+    "whisper",
+    "speech-to-text",
+    "apple-silicon",
+    "mlx",
+    "on-device-ai"
+  ],
+  "pros": [
+    "Optimized for low-latency real-time streaming transcription",
+    "Supports hardware acceleration on Apple Silicon via MLX and NVIDIA GPUs",
+    "Runs locally on-device for complete data privacy and offline capability"
+  ],
+  "cons": [
+    "Setup and compilation for specific hardware backends can be complex",
+    "Resource-intensive on lower-end local hardware during large model inference"
+  ],
+  "useCases": [
+    "Building real-time voice assistants and local dictation tools",
+    "Transcribing live meetings and lectures entirely offline",
+    "Integrating edge speech-to-text capabilities into mobile and desktop applications"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and Run via Python",
+    "language": "python",
+    "code": "import thewhisper\nmodel = thewhisper.load_model('base')\nresult = model.transcribe('audio.wav')\nprint(result['text'])"
+  },
+  "openSourceAlternative": {
+    "name": "openai/whisper",
+    "repoUrl": "https://github.com/openai/whisper",
+    "license": "MIT License",
+    "whyChoose": "Choose OpenAI Whisper for the most robust, official, and widely supported reference implementation across diverse model sizes.",
+    "costSavings": "Both projects are fully open-source and free to use locally, saving significantly on commercial API transcription fees."
+  },
+  "health": {
+    "score": 80,
+    "stars": 918,
+    "forks": 58,
+    "openIssues": 2,
+    "license": "MIT",
+    "lastUpdated": "2026-12-11T16:04:00Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-16T16:49:31.132Z",
+  "updatedAt": "2026-12-16T16:49:31.132Z"
+}

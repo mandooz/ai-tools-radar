@@ -1,0 +1,57 @@
+{
+  "slug": "companion-space",
+  "name": "Companion-Space",
+  "tagline": "Local-first AI tutor for your PDFs and slides with personalized 1v1 interactive worlds.",
+  "summary": "Companion-Space is an open-source edtech platform that transforms your study materials into interactive 1v1 lessons. Featuring 19 original AI tutors, 5 playable sandbox worlds, and FSRS spaced repetition, it offers a local-first learning experience with a zero-API-key web demo option.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://johnson-durui.github.io/Companion-Space/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/Johnson-Durui/Companion-Space",
+  "imageUrl": "https://opengraph.githubassets.com/1/Johnson-Durui/Companion-Space",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/270115233?v=4",
+  "tags": [
+    "ai-companion",
+    "ai-tutor",
+    "edtech",
+    "fastapi",
+    "fsrs"
+  ],
+  "pros": [
+    "Supports importing custom textbooks and slide decks for tailored lessons",
+    "Integrates FSRS spaced repetition for efficient long-term retention",
+    "Provides a local-first architecture with a zero-API-key online demo"
+  ],
+  "cons": [
+    "Limited to specific pre-configured mentor personalities and sandbox worlds",
+    "Requires local resources or API configuration for heavy usage"
+  ],
+  "useCases": [
+    "Studying complex academic PDFs and research papers with an interactive tutor",
+    "Reviewing course materials using integrated spaced repetition algorithms",
+    "Creating personalized 1v1 study sessions based on custom lecture slides"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run Locally",
+    "language": "bash",
+    "code": "git clone https://github.com/Johnson-Durui/Companion-Space.git && cd Companion-Space && pip install -r requirements.txt && python main.py"
+  },
+  "openSourceAlternative": {
+    "name": "AnythingLLM",
+    "repoUrl": "https://github.com/Mintplex-Labs/anything-llm",
+    "license": "MIT License",
+    "whyChoose": "Choose Companion-Space if you specifically want a gamified, edtech-focused 1v1 tutoring experience with built-in FSRS spaced repetition and anime avatars for your study materials.",
+    "costSavings": "Self-hosting Companion-Space eliminates monthly subscription fees associated with commercial AI tutoring platforms and proprietary study apps."
+  },
+  "health": {
+    "score": 85,
+    "stars": 979,
+    "forks": 112,
+    "openIssues": 0,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-13T12:29:27Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-16T16:49:25.407Z",
+  "updatedAt": "2026-12-16T16:49:25.407Z"
+}

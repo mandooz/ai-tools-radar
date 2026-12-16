@@ -1,0 +1,22 @@
+{
+  "slug": "opensky-the-best-open-source-alternative-to-openai-skydive",
+  "title": "Opensky Emerges as the Leading Open-Source Alternative to OpenAI Skydive",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://github.com/saadkamal/opensky",
+  "whyItMatters": "Opensky provides developers and organizations with a powerful open-source alternative to proprietary tooling. This shift reduces licensing costs and gives teams greater control over their AI infrastructure.",
+  "summary": "Trending strongly on HackerNews, Opensky has captured the attention of the developer community as a robust open-source replacement for OpenAI Skydive. The project addresses growing demands for transparent and customizable AI deployment options. By offering comparable functionality without proprietary lock-in, it empowers engineers to build and scale applications more flexibly.",
+  "takeaways": [
+    "Serves as an open-source alternative to OpenAI Skydive",
+    "Gained significant traction and validation on HackerNews",
+    "Eliminates vendor lock-in for infrastructure teams"
+  ],
+  "audience": "Developers",
+  "tags": [
+    "open-source",
+    "openai",
+    "infrastructure",
+    "developer-tools"
+  ],
+  "publishedAt": "2026-12-16T16:51:26.113Z"
+}
