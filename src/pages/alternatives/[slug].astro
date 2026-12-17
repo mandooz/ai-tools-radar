@@ -2,12 +2,12 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import AdSlot from '@/components/AdSlot.astro';
 import ShareBar from '@/components/ShareBar.astro';
-import { getAllTools, getRelatedTools } from '@/lib/tools';
+import { getAllTools, getRelatedTools, isEligibleForAlternatives } from '@/lib/tools';
 import { SITE_CONFIG } from '@/config/site';
 
 export function getStaticPaths() {
   return getAllTools()
-    .filter((t) => Boolean(t.openSourceAlternative))
+    .filter((t) => isEligibleForAlternatives(t))
     .map((tool) => ({
       params: { slug: tool.slug },
       props: { tool },

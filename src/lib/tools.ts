@@ -25,3 +25,16 @@ export function getRelatedTools(tool: ToolEntry, limit = 3): ToolEntry[] {
     .filter((t) => t.slug !== tool.slug && t.category === tool.category)
     .slice(0, limit);
 }
+
+const NON_SOFTWARE_ALT_PATTERN =
+  /(^|[-_])(for-beginners|from-scratch|courses|course|book|books|checklist|awesome|guide|guides|roadmap|handbook|tutorial|tutorials|learn|leaks|prompts-chat)($|[-_])|^javaguide$/i;
+
+export function isEligibleForAlternatives(tool: ToolEntry): boolean {
+  if (!tool.openSourceAlternative) return false;
+  if (NON_SOFTWARE_ALT_PATTERN.test(tool.slug)) return false;
+  const text = `${tool.name} ${tool.tagline}`.toLowerCase();
+  if (/\b(video courses|curated list|checklist|study guide|for beginners|textbook|prompt collection)\b/.test(text)) {
+    return false;
+  }
+  return true;
+}

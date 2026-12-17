@@ -4,7 +4,7 @@ import AdSlot from '@/components/AdSlot.astro';
 import ToolCard from '@/components/ToolCard.astro';
 import ShareBar from '@/components/ShareBar.astro';
 import AffiliateDeployCard from '@/components/AffiliateDeployCard.astro';
-import { getAllTools, getRelatedTools } from '@/lib/tools';
+import { getAllTools, getRelatedTools, isEligibleForAlternatives } from '@/lib/tools';
 import { CATEGORIES, SITE_CONFIG } from '@/config/site';
 import { resolveToolUrl } from '@/config/affiliates';
 import { getToolImages } from '@/lib/media';
@@ -193,9 +193,11 @@ const breadcrumbSchema = {
             >
               Explore {tool.openSourceAlternative.name} Repository ↗
             </a>
-            <a href={`/alternatives/${tool.slug}`} class="btn btn-primary">
-              Full {tool.name} vs {tool.openSourceAlternative.name} Guide →
-            </a>
+            {isEligibleForAlternatives(tool) && (
+              <a href={`/alternatives/${tool.slug}`} class="btn btn-primary">
+                Full {tool.name} vs {tool.openSourceAlternative.name} Guide →
+              </a>
+            )}
           </div>
         </section>
       )}
