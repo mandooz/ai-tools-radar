@@ -1,0 +1,53 @@
+{
+  "slug": "swift-qwen4-35b-a3b",
+  "name": "Swift-Qwen4-35B-A3B",
+  "tagline": "High-performance multimodal open-weight mixture-of-experts model.",
+  "summary": "Swift-Qwen4-35B-A3B is a trending open-weight image-text-to-text model built on a Mixture-of-Experts (MoE) architecture. It delivers efficient visual and textual reasoning capabilities, making it ideal for advanced multimodal AI applications using modern Hugging Face transformers.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "qwen4-moe",
+    "image-text-to-text",
+    "moe"
+  ],
+  "pros": [
+    "Efficient MoE architecture for fast inference",
+    "Advanced image-text-to-text processing capabilities",
+    "Open-weight distribution for self-hosting"
+  ],
+  "cons": [
+    "High VRAM requirements for local deployment",
+    "Limited mainstream documentation compared to standard Llama models"
+  ],
+  "useCases": [
+    "Visual question answering and image captioning",
+    "Multimodal document analysis and data extraction",
+    "Custom AI assistant development with vision support"
+  ],
+  "quickStartPrompt": {
+    "title": "Load with Transformers",
+    "language": "python",
+    "code": "from transformers import AutoModelForVision2Seq, AutoProcessor\n\nmodel_id = \"ukisai/Swift-Qwen4-35B-A3B\"\nprocessor = AutoProcessor.from_pretrained(model_id)\nmodel = AutoModelForVision2Seq.from_pretrained(model_id, device_map=\"auto\")"
+  },
+  "openSourceAlternative": {
+    "name": "Qwen-VL",
+    "repoUrl": "https://github.com/QwenLM/Qwen-VL",
+    "license": "Apache 2.0",
+    "whyChoose": "Qwen-VL offers robust official support, extensive community fine-tunes, and enterprise-ready vision-language benchmarks.",
+    "costSavings": "Eliminates proprietary API subscription fees while retaining full data privacy and control."
+  },
+  "health": {
+    "score": 75,
+    "stars": 639,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-17T12:32:28.610Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-17T12:34:49.308Z",
+  "updatedAt": "2026-12-17T12:34:49.308Z"
+}

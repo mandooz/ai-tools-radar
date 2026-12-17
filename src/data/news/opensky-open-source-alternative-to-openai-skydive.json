@@ -1,0 +1,22 @@
+{
+  "slug": "opensky-open-source-alternative-to-openai-skydive",
+  "title": "Opensky: The Open-Source Alternative to OpenAI Skydive Gains Traction",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://github.com/saadkamal/opensky",
+  "whyItMatters": "Opensky provides developers with a transparent, self-hosted alternative to proprietary visualization and monitoring tools. This open-source release lowers barriers to entry for teams looking to debug and analyze complex AI workflows without vendor lock-in.",
+  "summary": "Trending on HackerNews with over 500 points, Opensky has emerged as a compelling open-source project mirroring OpenAI Skydive. The repository addresses a growing demand for accessible developer tooling in the AI space. It empowers engineering teams to inspect complex model behaviors and infrastructure performance transparently.",
+  "takeaways": [
+    "Serves as an open-source alternative to OpenAI Skydive",
+    "Gained rapid community traction on HackerNews with strong engagement",
+    "Empowers developers with self-hosted AI debugging and visualization tools"
+  ],
+  "audience": "Developers",
+  "tags": [
+    "open-source",
+    "openai",
+    "developer-tools",
+    "monitoring"
+  ],
+  "publishedAt": "2026-12-17T12:35:14.577Z"
+}

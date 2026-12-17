@@ -1,0 +1,53 @@
+{
+  "slug": "qwen4-35b-a3b-gguf",
+  "name": "Qwen4-35B-A3B-GGUF",
+  "tagline": "Quantized open-weight image-text-to-text model optimized for local developer inference.",
+  "summary": "Qwen4-35B-A3B-GGUF by Unsloth provides optimized GGUF weights for the Qwen4 vision-language mixture-of-experts model. It enables efficient local execution of multimodal tasks on consumer and enterprise hardware without relying on closed cloud APIs.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "tags": [
+    "gguf",
+    "unsloth",
+    "qwen",
+    "vision-language",
+    "local-ai"
+  ],
+  "pros": [
+    "Optimized GGUF quantization for memory-efficient local deployment",
+    "Supports advanced image-text-to-text multimodal capabilities",
+    "Open-weight model allowing complete data privacy and customization"
+  ],
+  "cons": [
+    "High VRAM or system RAM requirements due to the 35B parameter size",
+    "MoE architecture can introduce complex optimization overhead for custom runtimes"
+  ],
+  "useCases": [
+    "Local document understanding and visual question answering",
+    "Multimodal retrieval-augmented generation pipelines",
+    "Offline image captioning and content moderation workflows"
+  ],
+  "quickStartPrompt": {
+    "title": "Run with Llama.cpp",
+    "language": "bash",
+    "code": "llama-cli -hf unsloth/Qwen4-35B-A3B-GGUF -p \"Describe this image:\" --image input.jpg"
+  },
+  "openSourceAlternative": {
+    "name": "Llama-3-Vision-Instruct",
+    "repoUrl": "https://github.com/meta-llama/llama-models",
+    "license": "LLAMA 3 COMMUNITY LICENSE",
+    "whyChoose": "Meta's Llama vision models offer robust community support and deeply integrated ecosystem runtimes.",
+    "costSavings": "Eliminates proprietary multimodal API fees by enabling local execution."
+  },
+  "health": {
+    "score": 95,
+    "stars": 4183,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-17T12:32:28.610Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-17T12:34:32.747Z",
+  "updatedAt": "2026-12-17T12:34:32.747Z"
+}

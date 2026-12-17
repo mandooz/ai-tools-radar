@@ -1,0 +1,57 @@
+{
+  "slug": "paperclip",
+  "name": "Paperclip",
+  "tagline": "The open-source app everyone uses to manage agents at work.",
+  "summary": "Paperclip is an open-source platform designed for orchestrating and managing autonomous AI agents in professional environments. It streamlines agent skills, coordinates multi-agent workflows, and helps engineering teams integrate agentic AI directly into their daily operations.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://paperclip.ing",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/paperclipai/paperclip",
+  "imageUrl": "https://opengraph.githubassets.com/1/paperclipai/paperclip",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/264498616?v=4",
+  "tags": [
+    "agent-orchestration",
+    "ai-agents",
+    "agentic-ai",
+    "agent-skills",
+    "ai-engineering"
+  ],
+  "pros": [
+    "Streamlines multi-agent orchestration and workflow coordination",
+    "Open-source codebase allows for deep customization and self-hosting",
+    "Active ecosystem focused on practical agent skills and engineering"
+  ],
+  "cons": [
+    "Requires technical setup and understanding of agent frameworks",
+    "Documentation and community resources are still evolving"
+  ],
+  "useCases": [
+    "Orchestrating multi-agent teams for automated software development",
+    "Managing background research and data gathering agents",
+    "Coordinating customer support automation workflows"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run",
+    "language": "bash",
+    "code": "git clone https://github.com/paperclipai/paperclip.git && cd paperclip && npm install"
+  },
+  "openSourceAlternative": {
+    "name": "CrewAI",
+    "repoUrl": "https://github.com/joaomdmoura/crewAI",
+    "license": "MIT License",
+    "whyChoose": "CrewAI is a mature and widely adopted alternative for orchestrating role-playing autonomous AI agents.",
+    "costSavings": "Completely free and open-source, eliminating proprietary SaaS platform fees for agent management."
+  },
+  "health": {
+    "score": 100,
+    "stars": 122573,
+    "forks": 20477,
+    "openIssues": 6803,
+    "license": "MIT",
+    "lastUpdated": "2026-12-17T12:30:01Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-17T12:33:08.663Z",
+  "updatedAt": "2026-12-17T12:33:08.663Z"
+}

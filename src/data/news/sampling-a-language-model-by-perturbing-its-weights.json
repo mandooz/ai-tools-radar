@@ -1,0 +1,22 @@
+{
+  "slug": "sampling-a-language-model-by-perturbing-its-weights",
+  "title": "Weight-Space Sampling: A Novel Way to Generate Text by Perturbing Model Parameters",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.27227v1",
+  "whyItMatters": "This research introduces an entirely new paradigm for text generation by manipulating model weights instead of output tokens. It gives developers and researchers a novel knob for controlling stochastic variation, opening up alternative pathways for model inference and diversity.",
+  "summary": "Traditional language model generation keeps weights fixed while sampling tokens, but this paper explores the reverse approach called weight-space sampling. By adding isotropic Gaussian perturbations to model weights and picking top-1 predictions, researchers created an ensemble distribution of models. They demonstrated that this weight perturbation closely matches standard token-space sampling at varying temperatures. Furthermore, the magnitude of the weight perturbation acts as a direct control mechanism for generation diversity.",
+  "takeaways": [
+    "Language models can be sampled effectively in weight space by applying Gaussian perturbations to parameters.",
+    "The frequency of top-1 predictions from perturbed models closely mirrors the original model's token distribution.",
+    "Perturbation magnitude serves as a direct dial for controlling stochastic variation and generation diversity."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "weight-space-sampling",
+    "language-models",
+    "model-perturbations",
+    "inference"
+  ],
+  "publishedAt": "2026-12-17T12:35:25.872Z"
+}

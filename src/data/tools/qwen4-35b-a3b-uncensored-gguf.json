@@ -1,0 +1,53 @@
+{
+  "slug": "qwen4-35b-a3b-uncensored-gguf",
+  "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+  "tagline": "Uncensored 35B open-weight model optimized for local GGUF deployment.",
+  "summary": "Qwen4-35B-A3B-Uncensored-GGUF is a specialized open-weight model variant tailored for unrestricted text generation tasks. Distributed in optimized GGUF format, it allows developers to run high-performance local inference using tools like llama.cpp while removing safety filters.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "tags": [
+    "gguf",
+    "safetensors",
+    "llama-cpp",
+    "qwen4",
+    "uncensored"
+  ],
+  "pros": [
+    "No safety guardrails or refusal filters for creative writing",
+    "Optimized GGUF format for efficient local hardware execution",
+    "Strong 35B parameter capability for complex reasoning"
+  ],
+  "cons": [
+    "Requires significant VRAM or RAM resources to run locally",
+    "Lack of built-in filters requires careful handling by the end-user"
+  ],
+  "useCases": [
+    "Unrestricted creative writing and fiction generation",
+    "Local roleplay and character simulation",
+    "Testing robust edge cases in software application pipelines"
+  ],
+  "quickStartPrompt": {
+    "title": "Run via llama.cpp CLI",
+    "language": "bash",
+    "code": "llama-cli -m Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf -p \"Write a sci-fi story about local AI.\" -n 512"
+  },
+  "openSourceAlternative": {
+    "name": "Llama-3-70B-Instruct",
+    "repoUrl": "https://github.com/meta-llama/llama3",
+    "license": "Meta Llama 3 Community License",
+    "whyChoose": "Choose Llama 3 for official backing, superior foundational benchmarking, and a well-established developer ecosystem.",
+    "costSavings": "Free and open source for local deployment, saving thousands in cloud API token fees."
+  },
+  "health": {
+    "score": 95,
+    "stars": 4118,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-17T12:32:28.610Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-17T12:34:19.122Z",
+  "updatedAt": "2026-12-17T12:34:19.122Z"
+}

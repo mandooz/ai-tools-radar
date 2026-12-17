@@ -1,0 +1,53 @@
+{
+  "slug": "ideogram-4-6-dev",
+  "name": "Ideogram-4.6-dev",
+  "tagline": "Advanced open-weight image generation and editing model.",
+  "summary": "Ideogram-4.6-dev is an open-weight image-to-image and text-to-image model hosted on Hugging Face. Designed for high fidelity and detailed visual editing, it supports modern workflows leveraging diffusers and safetensors for seamless local deployment and custom fine-tuning.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+  "tags": [
+    "diffusers",
+    "safetensors",
+    "image-to-image",
+    "image-editing",
+    "text-to-image"
+  ],
+  "pros": [
+    "High-quality text-to-image and image-to-image outputs",
+    "Compatible with standard Hugging Face diffusers pipeline",
+    "Open-weight model allowing for local execution and fine-tuning"
+  ],
+  "cons": [
+    "Requires significant GPU hardware resources for local inference",
+    "Documentation and community ecosystem are still developing"
+  ],
+  "useCases": [
+    "Generating detailed marketing visuals from text prompts",
+    "Editing and transforming existing imagery with precise style controls",
+    "Prototyping concept art and design assets for creative pipelines"
+  ],
+  "quickStartPrompt": {
+    "title": "Python Diffusers Pipeline",
+    "language": "python",
+    "code": "from diffusers import DiffusionPipeline\nimport torch\n\npipeline = DiffusionPipeline.from_pretrained(\"ideogram-ai/Ideogram-4.6-dev\", torch_dtype=torch.float16)\npipeline.to(\"cuda\")\nimage = pipeline(\"A futuristic city at sunset, highly detailed\").images[0]\nimage.save(\"output.png\")"
+  },
+  "openSourceAlternative": {
+    "name": "Stable Diffusion XL",
+    "repoUrl": "https://github.com/Stability-AI/stablediffusion",
+    "license": "CreativeML Open RAIL++-M",
+    "whyChoose": "Stable Diffusion XL provides a massive, highly mature ecosystem with thousands of community checkpoints, LoRAs, and extensive optimization tools available out of the box.",
+    "costSavings": "Free and open-source, eliminating proprietary per-image API generation fees while granting complete data privacy for enterprise usage."
+  },
+  "health": {
+    "score": 75,
+    "stars": 1325,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-17T12:32:28.610Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-17T12:34:42.073Z",
+  "updatedAt": "2026-12-17T12:34:42.073Z"
+}

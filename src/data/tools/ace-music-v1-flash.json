@@ -1,0 +1,53 @@
+{
+  "slug": "ace-music-v1-flash",
+  "name": "ACE-Music-V1-Flash",
+  "tagline": "A fast, open-weight text-to-music generation model designed for rapid song creation.",
+  "summary": "ACE-Music-V1-Flash is a trending open-weight model hosted on HuggingFace optimized for text-to-audio and song generation. Leveraging safetensors format, it enables developers and creators to generate complete musical tracks quickly from simple text prompts. It bridges the gap between text-to-audio research and practical audio production utilities.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "tags": [
+    "ace-music",
+    "safetensors",
+    "music",
+    "music-generation",
+    "song-generation"
+  ],
+  "pros": [
+    "Fast generation speed optimized for quick prototyping",
+    "Open-weight model allowing complete local execution",
+    "Utilizes secure and efficient safetensors format"
+  ],
+  "cons": [
+    "Requires high-end GPU hardware for optimal inference performance",
+    "May require fine-tuning for specific musical genres or high-fidelity professional production"
+  ],
+  "useCases": [
+    "Generating background music for indie game development",
+    "Prototyping song structures and melodies for music producers",
+    "Creating custom audio tracks for automated video content creation"
+  ],
+  "quickStartPrompt": {
+    "title": "Python Inference Example",
+    "language": "python",
+    "code": "from transformers import AutoModel, AutoTokenizer\n\nmodel_id = \"ACE-Music/ACE-Music-V1-Flash\"\ntokenizer = AutoTokenizer.from_pretrained(model_id)\nmodel = AutoModel.from_pretrained(model_id)\n\ninputs = tokenizer(\"Upbeat electronic dance track with heavy bass\", return_tensors=\"pt\")\naudio_output = model.generate(**inputs)"
+  },
+  "openSourceAlternative": {
+    "name": "AudioCraft",
+    "repoUrl": "https://github.com/facebookresearch/audiocraft",
+    "license": "MIT License",
+    "whyChoose": "AudioCraft by Meta provides a robust, heavily tested framework for generative audio and music with extensive community backing.",
+    "costSavings": "Free to self-host and run locally, eliminating per-generation API fees charged by commercial music generation services."
+  },
+  "health": {
+    "score": 75,
+    "stars": 1034,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-17T12:32:28.610Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-17T12:34:23.678Z",
+  "updatedAt": "2026-12-17T12:34:23.678Z"
+}

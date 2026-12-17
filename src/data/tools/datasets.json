@@ -1,0 +1,57 @@
+{
+  "slug": "datasets",
+  "name": "datasets",
+  "tagline": "The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools.",
+  "summary": "Datasets by Hugging Face provides effortless access to thousands of standard datasets for computer vision, audio, and NLP tasks. Built on Apache Arrow, it allows fast in-memory data processing without heavy RAM usage, streaming massive datasets smoothly.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/docs/datasets",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/huggingface/datasets",
+  "imageUrl": "https://opengraph.githubassets.com/1/huggingface/datasets",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25720743?v=4",
+  "tags": [
+    "ai",
+    "arrow",
+    "artificial-intelligence",
+    "audio",
+    "bioinformatics"
+  ],
+  "pros": [
+    "Massive repository of pre-processed public datasets",
+    "Extremely fast data loading backed by Apache Arrow",
+    "Seamless integration with PyTorch, TensorFlow, and JAX"
+  ],
+  "cons": [
+    "Memory management can be tricky with custom streaming formats",
+    "Heavy reliance on Hugging Face ecosystem standards"
+  ],
+  "useCases": [
+    "Fine-tuning large language models on custom text corpora",
+    "Training multi-modal computer vision and audio classifiers",
+    "Benchmarking model performance against standard evaluation suites"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and Load a Dataset in Python",
+    "language": "python",
+    "code": "from datasets import load_dataset\ndataset = load_dataset('rotten_tomatoes', split='train')\nprint(dataset[0])"
+  },
+  "openSourceAlternative": {
+    "name": "WebDataset",
+    "repoUrl": "https://github.com/webdataset/webdataset",
+    "license": "BSD-3-Clause",
+    "whyChoose": "Choose WebDataset for high-performance streaming of massive datasets directly from POSIX tar archives without unpacking.",
+    "costSavings": "Eliminates the need for expensive cloud storage unzipping operations by streaming petabyte-scale training archives on the fly."
+  },
+  "health": {
+    "score": 100,
+    "stars": 22261,
+    "forks": 3737,
+    "openIssues": 1857,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-17T11:02:07Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-17T12:32:45.094Z",
+  "updatedAt": "2026-12-17T12:32:45.094Z"
+}

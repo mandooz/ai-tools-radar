@@ -1,0 +1,57 @@
+{
+  "slug": "scrapling",
+  "name": "Scrapling",
+  "tagline": "The ultimate web scraping framework that handles everything from simple requests to full crawls.",
+  "summary": "Scrapling is a powerful Python-based web scraping and crawling framework designed to handle modern web structures seamlessly. It simplifies data extraction tasks from single HTTP requests to large-scale automated crawls while integrating AI capabilities.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://scrapling.readthedocs.io/en/latest/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/D4Vinci/Scrapling",
+  "imageUrl": "https://opengraph.githubassets.com/1/D4Vinci/Scrapling",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/20604835?v=4",
+  "tags": [
+    "ai",
+    "ai-scraping",
+    "automation",
+    "crawler",
+    "crawling-python"
+  ],
+  "pros": [
+    "Handles both single requests and full-scale crawling effortlessly",
+    "Built-in AI scraping features to adapt to changing website layouts",
+    "Lightweight and developer-friendly Python implementation"
+  ],
+  "cons": [
+    "Requires familiarity with Python and scraping fundamentals",
+    "Advanced anti-bot bypasses may still require external proxy configurations"
+  ],
+  "useCases": [
+    "Extracting structured data from modern dynamic web pages",
+    "Building large-scale automated web crawlers for market research",
+    "Feeding real-time web data directly into AI and LLM pipelines"
+  ],
+  "quickStartPrompt": {
+    "title": "Install and run via Python",
+    "language": "bash",
+    "code": "pip install scrapling"
+  },
+  "openSourceAlternative": {
+    "name": "Scrapy",
+    "repoUrl": "https://github.com/scrapy/scrapy",
+    "license": "BSD-3-Clause",
+    "whyChoose": "Choose Scrapling over Scrapy if you need modern AI-driven adaptability for unstructured web elements and an easier out-of-the-box configuration.",
+    "costSavings": "Free and open source alternative that reduces development hours spent maintaining broken CSS or XPath selectors when website layouts change."
+  },
+  "health": {
+    "score": 100,
+    "stars": 109726,
+    "forks": 11574,
+    "openIssues": 7,
+    "license": "BSD-3-Clause",
+    "lastUpdated": "2026-12-13T18:50:10Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-17T12:33:12.944Z",
+  "updatedAt": "2026-12-17T12:33:12.944Z"
+}

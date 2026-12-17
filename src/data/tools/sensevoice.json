@@ -1,0 +1,57 @@
+{
+  "slug": "sensevoice",
+  "name": "SenseVoice",
+  "tagline": "Multilingual speech recognition model for ASR, emotion detection, and audio events.",
+  "summary": "SenseVoice is an advanced open-source audio foundation model capable of high-accuracy speech recognition across Mandarin, Cantonese, English, Japanese, and Korean. Beyond standard ASR, it excels in rich transcription tasks including language identification, emotion recognition, and audio event detection. Designed for high efficiency, it provides developers with a versatile tool for processing diverse audio streams in real-time applications.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/spaces/FunAudioLLM/SenseVoice",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/QwenAudio/SenseVoice",
+  "imageUrl": "https://opengraph.githubassets.com/1/QwenAudio/SenseVoice",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/167062371?v=4",
+  "tags": [
+    "asr",
+    "audio-analysis",
+    "audio-event-detection",
+    "cantonese",
+    "cross-lingual"
+  ],
+  "pros": [
+    "Supports multiple languages including Mandarin, Cantonese, English, Japanese, and Korean",
+    "Provides joint capabilities for ASR, language identification, emotion detection, and event detection",
+    "Highly efficient model architecture suitable for fast processing and deployment"
+  ],
+  "cons": [
+    "Limited to specific supported languages and may struggle with rare dialects",
+    "Requires proper hardware setup and GPU resources for optimal real-time performance"
+  ],
+  "useCases": [
+    "Building multilingual customer service call center analytics",
+    "Enhancing video subtitle generation with emotion and sound event tags",
+    "Developing real-time speech translation and language identification applications"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and run inference using Python",
+    "language": "python",
+    "code": "from funasr import AutoModel\nmodel = AutoModel(model=\"iic/SenseVoiceSmall\")\nres = model.generate(input=\"asr_example.wav\", language=\"auto\", use_itn=True)\nprint(res)"
+  },
+  "openSourceAlternative": {
+    "name": "Whisper",
+    "repoUrl": "https://github.com/openai/whisper",
+    "license": "MIT License",
+    "whyChoose": "Whisper offers a massive ecosystem and robust zero-shot translation capabilities across a wider variety of global languages.",
+    "costSavings": "Both are completely free and open source, eliminating licensing costs while saving significant development time compared to commercial speech APIs."
+  },
+  "health": {
+    "score": 90,
+    "stars": 9938,
+    "forks": 865,
+    "openIssues": 16,
+    "license": "MIT",
+    "lastUpdated": "2026-12-16T13:26:06Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-17T12:33:00.596Z",
+  "updatedAt": "2026-12-17T12:33:00.596Z"
+}

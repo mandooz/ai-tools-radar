@@ -1,0 +1,57 @@
+{
+  "slug": "hyperframes",
+  "name": "hyperframes",
+  "tagline": "Open-source AI video editor to create, remake, and render MP4s using code.",
+  "summary": "Hyperframes is an open-source AI video editing tool developed by HeyGen that allows developers to edit footage or generate videos entirely through HTML and code. Leveraging AI agents like Claude Code or Codex, users can render dynamic MP4 outputs programmatically.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://hyperframes.studio",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/heygen-com/hyperframes",
+  "imageUrl": "https://opengraph.githubassets.com/1/heygen-com/hyperframes",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/65394575?v=4",
+  "tags": [
+    "ai-video",
+    "video-editor",
+    "ai-agents",
+    "html-to-video",
+    "animation"
+  ],
+  "pros": [
+    "Allows programmatic video creation using HTML",
+    "Integrates seamlessly with AI coding assistants like Claude Code",
+    "Open-source codebase backed by HeyGen"
+  ],
+  "cons": [
+    "Requires coding knowledge to create complex edits",
+    "Relies heavily on external AI agent tools for advanced workflows"
+  ],
+  "useCases": [
+    "Automated video generation for marketing campaigns",
+    "Programmatic creation of educational video content",
+    "Rapid prototyping of animated video clips using HTML"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run",
+    "language": "bash",
+    "code": "git clone https://github.com/heygen-com/hyperframes.git && cd hyperframes"
+  },
+  "openSourceAlternative": {
+    "name": "Manim",
+    "repoUrl": "https://github.com/3b1b/manim",
+    "license": "MIT License",
+    "whyChoose": "Choose Manim if you prefer a dedicated Python mathematical animation engine, whereas Hyperframes is better suited for HTML-based and AI-assisted video production.",
+    "costSavings": "Both are completely open-source and free to use, saving thousands in proprietary video editing software licensing fees."
+  },
+  "health": {
+    "score": 100,
+    "stars": 109391,
+    "forks": 10189,
+    "openIssues": 327,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-17T12:31:38Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-17T12:33:17.114Z",
+  "updatedAt": "2026-12-17T12:33:17.114Z"
+}

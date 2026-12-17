@@ -1,0 +1,53 @@
+{
+  "slug": "qwen4-35b-a3b-gsq-rco-gguf",
+  "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "tagline": "Quantized open-weight image-text-to-text model optimized for high-performance edge deployment.",
+  "summary": "Qwen4-35B-A3B-GSQ-RCO-GGUF is a heavily quantized GGUF variant of the advanced Qwen architecture developed by ISTA-DASLab. It incorporates GSQ and RCO mixed-precision quantization techniques to drastically reduce memory footprints while preserving multi-modal capability. Ideal for developers seeking high-throughput local inference on consumer hardware.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "tags": [
+    "gguf",
+    "gsq",
+    "rco",
+    "quantization",
+    "mixed-precision"
+  ],
+  "pros": [
+    "Significantly reduced memory overhead through advanced GSQ and RCO quantization.",
+    "Retains strong multi-modal image-text-to-text performance.",
+    "Compatible with standard GGUF inference engines like llama.cpp."
+  ],
+  "cons": [
+    "Heavy quantization can occasionally lead to minor degradation in complex reasoning tasks.",
+    "Requires specialized knowledge to configure optimal tensor split and GPU offloading."
+  ],
+  "useCases": [
+    "Running local multi-modal AI assistants on consumer-grade GPUs.",
+    "Building offline document analysis and image captioning pipelines.",
+    "Edge device deployment for resource-constrained environments."
+  ],
+  "quickStartPrompt": {
+    "title": "Run Inference via Llama.cpp CLI",
+    "language": "bash",
+    "code": "llama-cli -hf ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF -p \"Describe this image\" --image input.jpg"
+  },
+  "openSourceAlternative": {
+    "name": "llama.cpp",
+    "repoUrl": "https://github.com/ggerganv/llama.cpp",
+    "license": "MIT License",
+    "whyChoose": "Choose llama.cpp for a universally supported, highly optimized C/C++ inference engine without external dependencies.",
+    "costSavings": "Eliminates proprietary API hosting fees by running high-performance models locally for free."
+  },
+  "health": {
+    "score": 95,
+    "stars": 2405,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-17T12:32:28.610Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-17T12:34:28.165Z",
+  "updatedAt": "2026-12-17T12:34:28.165Z"
+}

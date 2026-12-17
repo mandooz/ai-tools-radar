@@ -1,0 +1,53 @@
+{
+  "slug": "qwen4-35b-a3b",
+  "name": "Qwen4-35B-A3B",
+  "tagline": "A powerful open-weight image-text-to-text multimodal model for advanced visual and textual reasoning.",
+  "summary": "Qwen4-35B-A3B is a high-performing open-weight vision-language model leveraging Mixture-of-Experts architecture. Available on HuggingFace, it processes both image and text inputs to deliver accurate multimodal reasoning, structured data extraction, and complex content generation.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "qwen4-moe",
+    "image-text-to-text",
+    "apache-2-0"
+  ],
+  "pros": [
+    "Advanced multimodal image-text understanding",
+    "Open-weight model with Apache 2.0 license",
+    "Efficient Mixture-of-Experts (MoE) architecture"
+  ],
+  "cons": [
+    "High VRAM requirements for local deployment",
+    "Limited optimization for edge devices without quantization"
+  ],
+  "useCases": [
+    "Extracting data from complex document images and charts",
+    "Building multimodal AI assistants and chatbots",
+    "Automating visual quality inspection and captioning"
+  ],
+  "quickStartPrompt": {
+    "title": "Python Transformers Quick Start",
+    "language": "python",
+    "code": "from transformers import AutoModelForVision2Seq, AutoTokenizer\nmodel = AutoModelForVision2Seq.from_pretrained('Qwen/Qwen4-35B-A3B', device_map='auto')\ntokenizer = AutoTokenizer.from_pretrained('Qwen/Qwen4-35B-A3B')"
+  },
+  "openSourceAlternative": {
+    "name": "Llama-3.2-11B-Vision",
+    "repoUrl": "https://github.com/meta-llama/llama-models",
+    "license": "LLAMA 3.2 COMMUNITY LICENSE AGREEMENT",
+    "whyChoose": "Choose Qwen4-35B-A3B for broader multilingual support and flexible Apache 2.0 commercial licensing options.",
+    "costSavings": "Eliminates per-request API costs associated with commercial closed-source multimodal models like GPT-4o."
+  },
+  "health": {
+    "score": 95,
+    "stars": 10285,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-17T12:32:28.610Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-17T12:34:11.934Z",
+  "updatedAt": "2026-12-17T12:34:11.934Z"
+}
