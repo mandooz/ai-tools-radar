@@ -1,0 +1,16 @@
+# World360 AI Tools Radar
+
+> Daily automated intelligence on verified open-source AI tools, GitHub health scores, AI news & ArXiv papers, open-source alternatives, and AI API token cost calculation.
+
+## Core Tools & Sections
+- [AI Tools Directory](https://world360hub.com/): Verified AI tools with live GitHub health scores and quick-start commands.
+- [AI API & Token Cost Calculator](https://world360hub.com/calculator): Estimate monthly bills across Gemini, OpenAI, Anthropic, and local Ollama.
+- [Top Open-Source AI Tools](https://world360hub.com/top-open-source-ai-tools): Best self-hosted free AI stacks.
+- [Trending AI News & Papers](https://world360hub.com/news): Daily curated AI news and ArXiv highlights.
+
+## World360 Network
+- [LocalAI Bench](https://bench.world360hub.com): Auto GPU detector & VRAM/tokens-per-sec simulator.
+- [SaaS Exit Radar](https://saas.world360hub.com): Subscription bleed calculator & Docker Compose generator.
+- [TrueSalaryMap](https://salary.world360hub.com): 33-city offer reality & net savings simulator.
+- [VisaPulse](https://visa.world360hub.com): Reverse trip matcher by passport, budget, climate & FX.
+- [SiteLeakScan](https://scan.world360hub.com): Live edge SEO, redirect & AI-readiness scanner.
