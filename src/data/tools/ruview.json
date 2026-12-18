@@ -1,0 +1,57 @@
+{
+  "slug": "ruview",
+  "name": "RuView",
+  "tagline": "Turn commodity WiFi signals into real-time spatial intelligence and vital sign monitoring.",
+  "summary": "RuView transforms standard WiFi signals into actionable spatial intelligence, presence detection, and vital sign monitoring. By leveraging inexpensive hardware like ESP32 microcontrollers, it provides advanced sensing capabilities entirely without video cameras, ensuring complete visual privacy.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://cognitum.one",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/ruvnet/RuView",
+  "imageUrl": "https://opengraph.githubassets.com/1/ruvnet/RuView",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2934394?v=4",
+  "tags": [
+    "wifi-sensing",
+    "esp32",
+    "home-assistant",
+    "spatial-intelligence",
+    "privacy"
+  ],
+  "pros": [
+    "Complete visual privacy with zero video cameras required",
+    "Uses affordable and accessible hardware like ESP32",
+    "Integrates seamlessly with Home Assistant for automation"
+  ],
+  "cons": [
+    "Setup and firmware flashing require technical knowledge",
+    "Accuracy can be affected by severe multipath interference"
+  ],
+  "useCases": [
+    "Contactless elderly fall detection and vital sign monitoring",
+    "Privacy-first room occupancy and presence detection",
+    "Smart home automation triggered by physical movement"
+  ],
+  "quickStartPrompt": {
+    "title": "Flash Firmware via ESPHome",
+    "language": "bash",
+    "code": "git clone https://github.com/ruvnet/RuView.git && cd RuView && esphome run firmware.yaml"
+  },
+  "openSourceAlternative": {
+    "name": "Home Assistant ESPHome",
+    "repoUrl": "https://github.com/esphome/esphome",
+    "license": "MIT License",
+    "whyChoose": "Choose RuView for specialized WiFi-based radio frequency sensing, whereas ESPHome is a general-purpose automation integration framework.",
+    "costSavings": "Utilizes existing commodity WiFi infrastructure and cheap ESP32 boards, eliminating the need for expensive dedicated sensor hardware."
+  },
+  "health": {
+    "score": 100,
+    "stars": 107690,
+    "forks": 14024,
+    "openIssues": 432,
+    "license": "MIT",
+    "lastUpdated": "2026-12-18T06:14:24Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-18T12:07:29.898Z",
+  "updatedAt": "2026-12-18T12:07:29.898Z"
+}

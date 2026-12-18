@@ -1,0 +1,53 @@
+{
+  "slug": "nemochonk-nano-95b-a7b-preview",
+  "name": "NemoChonk-Nano-95B-A7B-Preview",
+  "tagline": "A trending multilingual open-weight model optimized for high-performance vLLM deployments.",
+  "summary": "NemoChonk-Nano-95B-A7B-Preview is an advanced open-weight language model designed for robust multilingual processing across English, French, German, Spanish, and Portuguese. Released via HuggingFace, it integrates seamlessly with vLLM to deliver scalable, low-latency inference for modern AI workloads.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "tags": [
+    "vllm",
+    "multilingual",
+    "open-weight",
+    "huggingface",
+    "nlp"
+  ],
+  "pros": [
+    "Strong multilingual support for major European languages",
+    "Optimized for high-throughput inference using vLLM",
+    "Open-weight architecture allows for local hosting and fine-tuning"
+  ],
+  "cons": [
+    "High parameter size requires substantial GPU resources",
+    "Preview status indicates it may undergo breaking changes"
+  ],
+  "useCases": [
+    "Building multilingual customer support chatbots",
+    "Translating and summarizing technical documentation",
+    "Deploying scalable private LLM backends with vLLM"
+  ],
+  "quickStartPrompt": {
+    "title": "Serve with vLLM",
+    "language": "bash",
+    "code": "python3 -m vllm.entrypoints.openai.api_server --model mistralai/NemoChonk-Nano-95B-A7B-Preview --port 8000"
+  },
+  "openSourceAlternative": {
+    "name": "llama-3-70b-instruct",
+    "repoUrl": "https://github.com/meta-llama/llama3",
+    "license": "LLAMA 3 COMMUNITY LICENSE",
+    "whyChoose": "Choose Llama 3 for a mature, heavily tested open-weights ecosystem with massive community tooling.",
+    "costSavings": "Eliminates API licensing fees and allows full control over infrastructure scaling."
+  },
+  "health": {
+    "score": 75,
+    "stars": 1186,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-18T12:07:10.892Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-18T12:07:34.526Z",
+  "updatedAt": "2026-12-18T12:07:34.526Z"
+}

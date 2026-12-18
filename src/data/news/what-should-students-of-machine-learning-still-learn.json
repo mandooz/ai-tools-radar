@@ -1,0 +1,22 @@
+{
+  "slug": "what-should-students-of-machine-learning-still-learn",
+  "title": "What Should Students of Machine Learning Still Learn in the Age of GenAI?",
+  "category": "Research Paper",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://arxiv.org/abs/2612.28743",
+  "whyItMatters": "As generative AI automates routine coding and model building, educators must rethink foundational ML curricula. This paper helps realign academic training with the actual skills required by modern AI engineering teams.",
+  "summary": "The rapid ascent of automated machine learning and foundation models has transformed daily AI workflows. This paper investigates which classical concepts remain essential and which can be deprioritized in modern syllabi. It provides a strategic framework for educators striving to future-proof their students against constant technological churn.",
+  "takeaways": [
+    "Identifies core ML principles that survive rapid automation cycles",
+    "Suggests modernizing curricula to emphasize system integration over manual tuning",
+    "Bridges the gap between academic theory and current industry demands"
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "machine-learning",
+    "education",
+    "curriculum",
+    "artificial-intelligence"
+  ],
+  "publishedAt": "2026-12-18T12:08:19.426Z"
+}

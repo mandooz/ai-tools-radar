@@ -1,0 +1,22 @@
+{
+  "slug": "on-post-hoc-dimensionality-reduction-of-text-embeddings",
+  "title": "Shrinking Text Embeddings Without Losing Meaning: A New Approach",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.29450v1",
+  "whyItMatters": "High-dimensional text embeddings create massive storage and computational overhead for large-scale AI applications. This research offers a practical way to compress embeddings efficiently while preserving semantic accuracy.",
+  "summary": "Text embeddings are essential for modern natural language processing tasks like retrieval and semantic search, but their high dimensionality makes them costly to store and process. This paper presents a systematic study of post-hoc dimensionality reduction methods across various backbones and compression ratios. Additionally, the authors introduce GeoPres, a linear mapping technique designed to explicitly preserve spatial geometry and pairwise distances. Empirical results show that GeoPres statistically outperforms existing post-hoc and complex non-post-hoc compression methods.",
+  "takeaways": [
+    "Post-hoc dimensionality reduction effectively alleviates storage and efficiency bottlenecks in modern NLP.",
+    "The newly introduced GeoPres method directly preserves spatial geometry by mapping pairwise distances.",
+    "GeoPres statistically outperforms more costly and complex non-post-hoc compression techniques across standard tasks."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "embeddings",
+    "dimensionality-reduction",
+    "nlp",
+    "machine-learning"
+  ],
+  "publishedAt": "2026-12-18T12:08:28.450Z"
+}
