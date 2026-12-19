@@ -1,0 +1,53 @@
+{
+  "slug": "nemochonk-flash-422b-a24b-preview",
+  "name": "NemoChonk-Flash-422B-A24B-Preview",
+  "tagline": "An ultra-large open-weight multimodal model for image-text-to-text tasks.",
+  "summary": "NemoChonk-Flash-422B-A24B-Preview is a cutting-edge multimodal open-weight model designed for image-text-to-text tasks across English, French, and German. Optimized for modern serving frameworks like vLLM, it delivers robust conversational and visual understanding capabilities for enterprise developers.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "tags": [
+    "multimodal",
+    "image-text-to-text",
+    "vllm",
+    "conversational",
+    "open-weight"
+  ],
+  "pros": [
+    "State-of-the-art image-text understanding across multiple languages",
+    "Native integration support for high-throughput inference engines like vLLM",
+    "Open-weight architecture allowing complete deployment control and fine-tuning"
+  ],
+  "cons": [
+    "Extremely large parameter count requires significant GPU hardware resources",
+    "Preview release status means potential instability and frequent API or weight updates"
+  ],
+  "useCases": [
+    "Building multilingual multimodal conversational AI assistants",
+    "Automating complex document and image analysis pipelines",
+    "Extracting structured data from visual charts and infographics"
+  ],
+  "quickStartPrompt": {
+    "title": "Serve with vLLM",
+    "language": "bash",
+    "code": "vllm serve mistralai/NemoChonk-Flash-422B-A24B-Preview --tensor-parallel-size 8"
+  },
+  "openSourceAlternative": {
+    "name": "Llama-3.2-11B-Vision",
+    "repoUrl": "https://github.com/meta-llama/llama-models",
+    "license": "LLAMA 3.2 COMMUNITY LICENSE AGREEMENT",
+    "whyChoose": "Choose Llama 3.2 Vision for a more accessible multimodal open-weight model that runs efficiently on standard enterprise hardware configurations.",
+    "costSavings": "Reduces inference compute requirements by up to 80% compared to ultra-large 400B+ parameter architectures."
+  },
+  "health": {
+    "score": 75,
+    "stars": 590,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-19T11:36:28.282Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-19T11:36:43.568Z",
+  "updatedAt": "2026-12-19T11:36:43.568Z"
+}

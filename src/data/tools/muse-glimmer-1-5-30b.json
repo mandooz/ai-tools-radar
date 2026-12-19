@@ -1,0 +1,53 @@
+{
+  "slug": "muse-glimmer-1-5-30b",
+  "name": "Muse-Glimmer-1.5-30B",
+  "tagline": "An open-weight image-text-to-text multimodal model for advanced conversational vision tasks.",
+  "summary": "Muse-Glimmer-1.5-30B is a trending 30B parameter open-weight model available on HuggingFace, specializing in image-text-to-text multimodal capabilities. Built on the transformers framework and distributed in safetensors format, it excels at complex visual reasoning and conversational interactions. It is designed for developers seeking high-performance local multimodal AI inference.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "image-text-to-text",
+    "conversational",
+    "multimodal"
+  ],
+  "pros": [
+    "High-capacity 30B parameter architecture for deep visual and textual understanding",
+    "Open-weight distribution allowing complete local control and privacy",
+    "Native support for the HuggingFace transformers library and safetensors"
+  ],
+  "cons": [
+    "Demands significant GPU VRAM resources to run inference efficiently",
+    "Limited optimization for edge devices compared to smaller sub-7B models"
+  ],
+  "useCases": [
+    "Building local multimodal AI chatbots that analyze user uploaded images",
+    "Extracting and reasoning over complex charts, diagrams, and technical documents",
+    "Automating image captioning and detailed visual asset tagging pipelines"
+  ],
+  "quickStartPrompt": {
+    "title": "Load Model with Transformers",
+    "language": "python",
+    "code": "from transformers import AutoProcessor, AutoModelForVision2Seq\n\nprocessor = AutoProcessor.from_pretrained(\"meta-models/Muse-Glimmer-1.5-30B\")\nmodel = AutoModelForVision2Seq.from_pretrained(\"meta-models/Muse-Glimmer-1.5-30B\", device_map=\"auto\")"
+  },
+  "openSourceAlternative": {
+    "name": "Llama-3.2-11B-Vision",
+    "repoUrl": "https://github.com/meta-llama/llama-models",
+    "license": "LLAMA 3.2 COMMUNITY LICENSE",
+    "whyChoose": "Llama-3.2-11B-Vision offers official Meta support, a slightly smaller footprint for easier edge deployment, and massive community tooling integrations.",
+    "costSavings": "Reduces API dependency costs for high-volume multimodal inference by running entirely on self-hosted hardware."
+  },
+  "health": {
+    "score": 75,
+    "stars": 509,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-19T11:36:28.282Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-19T11:36:48.284Z",
+  "updatedAt": "2026-12-19T11:36:48.284Z"
+}

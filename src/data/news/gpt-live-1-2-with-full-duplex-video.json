@@ -1,0 +1,22 @@
+{
+  "slug": "gpt-live-1-2-with-full-duplex-video",
+  "title": "OpenAI Releases GPT-Live-1.2 Featuring Full-Duplex Video Capabilities",
+  "category": "Model Release",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "whyItMatters": "This release bridges the gap between static AI interactions and real-time visual collaboration, enabling seamless human-computer communication. It dramatically lowers the latency for multimodal processing, making live video AI assistants genuinely practical for everyday workflows.",
+  "summary": "OpenAI has officially launched GPT-Live-1.2, introducing native support for full-duplex video streaming and processing. The update allows the model to analyze and react to live video feeds simultaneously while conversing with users. This capability eliminates the traditional turn-taking lag, creating a fluid conversational experience similar to a video call with a human expert.",
+  "takeaways": [
+    "Introduces native full-duplex video streaming capabilities for real-time AI interaction",
+    "Significantly reduces latency in multimodal processing and response generation",
+    "Enables fluid, simultaneous visual and auditory communication without traditional turn-taking delays"
+  ],
+  "audience": "Developers",
+  "tags": [
+    "openai",
+    "multimodal",
+    "video",
+    "real-time"
+  ],
+  "publishedAt": "2026-12-19T11:37:09.807Z"
+}

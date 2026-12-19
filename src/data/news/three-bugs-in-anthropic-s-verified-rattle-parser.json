@@ -1,0 +1,22 @@
+{
+  "slug": "three-bugs-in-anthropic-s-verified-rattle-parser",
+  "title": "Three Critical Bugs Discovered in Anthropic's Verified Rattle Parser",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "whyItMatters": "Formal verification and rigorous testing do not guarantee absolute security or correctness in AI infrastructure code. These discoveries highlight the persistent challenges in ensuring parser reliability even within advanced tooling systems.",
+  "summary": "Security researchers recently identified three distinct bugs within Anthropic's verified Rattle parser. The discovery has sparked significant discussion within the developer community regarding the limitations of current verification methods. These flaws underscore the need for continuous auditing of critical software components used in AI pipelines.",
+  "takeaways": [
+    "Three bugs were uncovered in Anthropic's Rattle parser despite its verification status.",
+    "The findings emphasize that formal verification is not a silver bullet for software security.",
+    "The discovery has triggered widespread developer discussions on improving parsing reliability."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "anthropic",
+    "parser",
+    "security",
+    "verification"
+  ],
+  "publishedAt": "2026-12-19T11:37:05.978Z"
+}

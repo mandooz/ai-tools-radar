@@ -1,0 +1,57 @@
+{
+  "slug": "cv",
+  "name": "CV",
+  "tagline": "A comprehensive Chinese deep learning and AI agent study notes repository.",
+  "summary": "CV is a super comprehensive collection of deep learning and AI agent study notes written in Chinese. It aggregates foundational courses from renowned educators like Tantong (PyTorch), Mu Li (Dive into Deep Learning), Andrew Ng (Deep Learning), and Dafei (LLM Agents). It serves as an all-in-one knowledge base for students and developers entering the AI space.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/AccumulateMore/CV",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/AccumulateMore/CV",
+  "imageUrl": "https://opengraph.githubassets.com/1/AccumulateMore/CV",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/60348867?v=4",
+  "tags": [
+    "deep-learning",
+    "pytorch",
+    "ai-agents",
+    "study-notes",
+    "chinese"
+  ],
+  "pros": [
+    "Covers multiple legendary AI courses in one place",
+    "Includes practical content on modern LLM agents",
+    "Well-structured notes in Chinese for native speakers"
+  ],
+  "cons": [
+    "Content is primarily in Chinese, limiting global accessibility",
+    "Acts as static notes rather than an interactive framework"
+  ],
+  "useCases": [
+    "Studying foundational PyTorch and computer vision concepts",
+    "Learning how to build and orchestrate LLM agents",
+    "Reviewing key mathematical and algorithmic concepts from Andrew Ng's courses"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone the repository",
+    "language": "bash",
+    "code": "git clone https://github.com/AccumulateMore/CV.git"
+  },
+  "openSourceAlternative": {
+    "name": "Dive into Deep Learning",
+    "repoUrl": "https://github.com/d2l-ai/d2l-en",
+    "license": "MIT",
+    "whyChoose": "It is the official English repository for Dive into Deep Learning with interactive Jupyter notebooks across PyTorch, JAX, and TensorFlow.",
+    "costSavings": "Free and open source, saving hundreds of dollars on specialized machine learning bootcamps."
+  },
+  "health": {
+    "score": 90,
+    "stars": 24447,
+    "forks": 2677,
+    "openIssues": 30,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-19T08:34:36Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-19T11:36:39.136Z",
+  "updatedAt": "2026-12-19T11:36:39.136Z"
+}

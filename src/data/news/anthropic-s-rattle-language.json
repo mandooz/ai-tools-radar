@@ -1,0 +1,22 @@
+{
+  "slug": "anthropic-s-rattle-language",
+  "title": "Anthropic Open-Sources Rattle: A New Language for AI Workflows",
+  "category": "Model Release",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://github.com/anthropics/rattle",
+  "whyItMatters": "Rattle provides developers with a structured language specifically designed to orchestrate complex AI workflows. By streamlining prompt chaining and agent coordination, it reduces boilerplate code and improves system reliability.",
+  "summary": "Anthropic has quietly released Rattle, a specialized programming language aimed at simplifying how developers interact with large language models. The project has quickly gained traction on HackerNews, sparking intense discussions about the future of AI orchestration. It addresses common pain points in managing multi-step reasoning tasks and tool usage.",
+  "takeaways": [
+    "Rattle is a new language introduced by Anthropic for AI workflows.",
+    "It aims to simplify prompt chaining and multi-agent coordination.",
+    "The repository has gained significant attention and debate within the developer community."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "anthropic",
+    "rattle",
+    "ai-workflows",
+    "programming-language"
+  ],
+  "publishedAt": "2026-12-19T11:36:58.164Z"
+}
