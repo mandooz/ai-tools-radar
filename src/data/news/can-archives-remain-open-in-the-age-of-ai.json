@@ -1,0 +1,22 @@
+{
+  "slug": "can-archives-remain-open-in-the-age-of-ai",
+  "title": "Can Digital Archives Remain Open in the Age of Generative AI?",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+  "whyItMatters": "The rapid expansion of AI scraping threatens the sustainability and openness of public data repositories. Archives must navigate new models to protect historical records while balancing technological progress.",
+  "summary": "As generative AI models demand vast amounts of training data, traditional digital archives face unprecedented pressure regarding open access. The debate centers on how cultural and historical repositories can sustain operations without compromising their public missions. Archivists are actively exploring new frameworks to manage automated scraping and intellectual property concerns.",
+  "takeaways": [
+    "AI data scraping places unprecedented strain on open digital archives.",
+    "Repositories are forced to reconsider open-access models to protect resources.",
+    "New governance frameworks are urgently needed for cultural heritage data."
+  ],
+  "audience": "Businesses",
+  "tags": [
+    "archives",
+    "data-scraping",
+    "ai-governance",
+    "open-access"
+  ],
+  "publishedAt": "2026-12-20T11:44:41.576Z"
+}

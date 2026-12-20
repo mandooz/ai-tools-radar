@@ -1,0 +1,22 @@
+{
+  "slug": "mit-no-claude-license-mitnc-1-0",
+  "title": "Introducing the MITNC-1.0: The MIT License with a Clause Blocking Claude",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://github.com/the-shop/mitnc",
+  "whyItMatters": "This license introduces a novel legal mechanism for developers who want to share their code openly while restricting specific AI models from training on it. It highlights the growing tension between open-source principles and the rapid scraping practices of frontier AI labs.",
+  "summary": "The newly proposed MITNC-1.0 license builds upon the traditional MIT license by adding a specific restriction that prevents Anthropic's Claude and related models from utilizing the code. Gaining massive traction on HackerNews with nearly 2,000 points, it reflects developer anxieties over AI copyright and consent. While legally untested, the project sparks vital conversations about data autonomy in the age of large language models.",
+  "takeaways": [
+    "MITNC-1.0 modifies the standard MIT license to explicitly restrict Claude.",
+    "The repository has quickly gained viral attention and intense debate on HackerNews.",
+    "It underscores a rising demand for developer tools that control AI training data."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "licensing",
+    "open-source",
+    "claude",
+    "copyright"
+  ],
+  "publishedAt": "2026-12-20T11:44:45.375Z"
+}
