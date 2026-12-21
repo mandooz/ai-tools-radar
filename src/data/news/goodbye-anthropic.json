@@ -1,0 +1,22 @@
+{
+  "slug": "goodbye-anthropic",
+  "title": "Goodbye, Anthropic: A Developer's Exodus Highlights Platform Risks",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://verne.sh/goodbye-anthropic/",
+  "whyItMatters": "This developer migration highlights the growing friction between proprietary AI providers and the builders who rely on them. It serves as a warning about platform risk and the urgent need for model-agnostic architectures in modern software development.",
+  "summary": "A widely discussed post on HackerNews titled 'Goodbye, Anthropic' has captured the developer community's attention by detailing a complete migration away from Anthropic's ecosystem. The author outlines frustrations regarding API policies, reliability, and cost structures that prompted the abrupt departure. The heavy engagement underscores broader industry anxieties about vendor lock-in and the sustainability of depending on a single closed-source LLM provider.",
+  "takeaways": [
+    "Developers are increasingly wary of vendor lock-in with closed-source LLM providers.",
+    "API reliability, pricing changes, and policy shifts are major drivers of platform migration.",
+    "Building model-agnostic applications is becoming a critical best practice for software teams."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "anthropic",
+    "developer",
+    "llm",
+    "hackernews"
+  ],
+  "publishedAt": "2026-12-21T14:30:15.933Z"
+}

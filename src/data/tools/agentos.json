@@ -1,0 +1,57 @@
+{
+  "slug": "agentos",
+  "name": "agentos",
+  "tagline": "Open-source TypeScript framework for building advanced AI agents with memory and multi-agent orchestration.",
+  "summary": "AgentOS is a robust TypeScript framework designed to help developers build autonomous AI agents with capabilities like long-term cognitive memory, multi-agent orchestration, and runtime tool forging. It unifies 14 different LLM providers through a single API while integrating RAG, guardrails, and voice support.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://docs.agentos.sh",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/framerslab/agentos",
+  "imageUrl": "https://opengraph.githubassets.com/1/framerslab/agentos",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/184314983?v=4",
+  "tags": [
+    "agent-framework",
+    "agent-memory",
+    "agentic-ai",
+    "ai-agent-framework",
+    "typescript"
+  ],
+  "pros": [
+    "Supports 14 different LLM providers through a unified API",
+    "Includes advanced features like long-term cognitive memory and runtime tool forging",
+    "Built natively in TypeScript for seamless web and Node.js integration"
+  ],
+  "cons": [
+    "Primarily tailored for TypeScript developers, which may limit Python-centric teams",
+    "Steeper learning curve due to the comprehensive suite of features and orchestration layers"
+  ],
+  "useCases": [
+    "Building multi-agent autonomous customer support systems",
+    "Developing knowledge-retrieval applications using integrated RAG and long-term memory",
+    "Creating interactive voice-enabled AI assistants with safety guardrails"
+  ],
+  "quickStartPrompt": {
+    "title": "Install AgentOS CLI",
+    "language": "bash",
+    "code": "npx agentos init my-agent"
+  },
+  "openSourceAlternative": {
+    "name": "LangChain.js",
+    "repoUrl": "https://github.com/langchain-ai/langchainjs",
+    "license": "MIT License",
+    "whyChoose": "Choose AgentOS for a more opinionated, all-in-one TypeScript architecture focused specifically on cognitive memory and autonomous multi-agent orchestration out of the box.",
+    "costSavings": "Completely free and open-source under its repository license, saving hundreds in commercial framework licensing fees."
+  },
+  "health": {
+    "score": 85,
+    "stars": 699,
+    "forks": 107,
+    "openIssues": 14,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-20T10:41:17Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-21T14:28:58.002Z",
+  "updatedAt": "2026-12-21T14:28:58.002Z"
+}

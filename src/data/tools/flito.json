@@ -1,0 +1,53 @@
+{
+  "slug": "flito",
+  "name": "FLiTo",
+  "tagline": "Transform 2D images into high-quality 3D assets using advanced gaussian splatting.",
+  "summary": "FLiTo is an open-weight image-to-3d model developed by Apple, designed to convert single-view or multi-view images into detailed 3D representations. Leveraging modern techniques like gaussian splatting and optimized for MLX frameworks, it bridges the gap between 2D photography and interactive 3D environments.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/apple/FLiTo",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/apple/FLiTo",
+  "tags": [
+    "3d",
+    "gaussian-splatting",
+    "image-to-3d",
+    "mlx",
+    "apple"
+  ],
+  "pros": [
+    "High fidelity 3D asset generation from 2D inputs",
+    "Optimized for Apple hardware using MLX",
+    "Open-weight model allowing for local execution and customization"
+  ],
+  "cons": [
+    "High computational resource requirements",
+    "May struggle with highly complex or occluded textures"
+  ],
+  "useCases": [
+    "Generating 3D game assets from concept art",
+    "Creating AR/VR ready objects from standard photos",
+    "Rapid prototyping for industrial design and e-commerce"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run via Python",
+    "language": "python",
+    "code": "from transformers import AutoModel\nmodel = AutoModel.from_pretrained('apple/FLiTo')\nasset = model.generate_3d('path_to_image.jpg')"
+  },
+  "openSourceAlternative": {
+    "name": "OpenLRM",
+    "repoUrl": "https://github.com/facebookresearch/OpenLRM",
+    "license": "Apache 2.0",
+    "whyChoose": "OpenLRM offers robust open-source large reconstruction models that scale efficiently across multiple GPUs for general 3D generation.",
+    "costSavings": "Completely free and open-source, eliminating expensive proprietary cloud-based 3D generation API fees."
+  },
+  "health": {
+    "score": 75,
+    "stars": 685,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-21T14:28:34.879Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-21T14:29:04.149Z",
+  "updatedAt": "2026-12-21T14:29:04.149Z"
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "loyal-6gb",
+  "name": "loyal-6gb",
+  "tagline": "An open-weight conversational model optimized for tool-use and reasoning.",
+  "summary": "loyal-6gb is an open-weight text-generation model available on HuggingFace. It features ternary quantization support via GGUF format and focuses on conversational capabilities and complex tool-use workflows for developers.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "tags": [
+    "gguf",
+    "ternary",
+    "conversational",
+    "tool-use",
+    "reasoning"
+  ],
+  "pros": [
+    "Efficient GGUF and ternary format support for optimized inference",
+    "Strong baseline performance for reasoning and conversational tasks",
+    "Built-in capability for handling complex tool-use workflows"
+  ],
+  "cons": [
+    "Limited community ecosystem compared to larger mainstream models",
+    "Requires fine-tuning or prompt engineering for domain-specific accuracy"
+  ],
+  "useCases": [
+    "Building lightweight conversational AI assistants",
+    "Executing structured tool-use and function calling tasks",
+    "Local offline deployment for resource-constrained environments"
+  ],
+  "quickStartPrompt": {
+    "title": "Load with Transformers",
+    "language": "python",
+    "code": "from transformers import AutoModelForCausalLM, AutoTokenizer; model = AutoModelForCausalLM.from_pretrained(\"LoyalAI/loyal-6gb\"); tokenizer = AutoTokenizer.from_pretrained(\"LoyalAI/loyal-6gb\")"
+  },
+  "openSourceAlternative": {
+    "name": "Llama-3-8B-Instruct",
+    "repoUrl": "https://github.com/meta-llama/llama3",
+    "license": "Custom Open Source",
+    "whyChoose": "Llama-3 provides a vastly larger community, broader documentation, and superior general-purpose capabilities.",
+    "costSavings": "Free to self-host, saving significant API token costs over proprietary alternatives."
+  },
+  "health": {
+    "score": 85,
+    "stars": 680,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-21T14:28:34.879Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-21T14:29:20.155Z",
+  "updatedAt": "2026-12-21T14:29:20.155Z"
+}

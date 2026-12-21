@@ -1,0 +1,22 @@
+{
+  "slug": "mixture-of-loops-transformer",
+  "title": "Mixture-of-Loops Transformer Redefines Sequence Modeling",
+  "category": "Research Paper",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://arxiv.org/abs/2611.34923",
+  "whyItMatters": "This novel architecture bridges the gap between recurrent models and traditional transformers, offering significantly higher computational efficiency. It enables systems to process extraordinarily long contexts with vastly reduced memory footprints.",
+  "summary": "The Mixture-of-Loops Transformer introduces a dynamic routing mechanism that applies recurrent loops selectively across sequence tokens. By dynamically allocating compute only where needed, the model maintains high accuracy while drastically cutting down on redundant operations. This breakthrough allows researchers to scale context lengths far beyond previous limitations without hitting hardware memory walls.",
+  "takeaways": [
+    "Introduces dynamic recurrent loops for efficient sequence processing.",
+    "Significantly reduces memory overhead during long-context inference.",
+    "Maintains competitive accuracy against standard transformer baselines."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "transformers",
+    "architecture",
+    "deep-learning",
+    "efficiency"
+  ],
+  "publishedAt": "2026-12-21T14:30:07.903Z"
+}
