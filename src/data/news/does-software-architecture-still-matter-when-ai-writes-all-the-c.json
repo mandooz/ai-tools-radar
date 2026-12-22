@@ -1,0 +1,22 @@
+{
+  "slug": "does-software-architecture-still-matter-when-ai-writes-all-the-c",
+  "title": "Does Software Architecture Still Matter When AI Writes All the Code?",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+  "whyItMatters": "As generative AI takes over routine coding tasks, human developers must shift from writing syntax to designing scalable systems. Understanding this paradigm shift is crucial for preventing technical debt in an AI-driven development lifecycle.",
+  "summary": "The rapid advancement of AI coding assistants has sparked intense debate within the developer community regarding the future of software engineering. While AI can efficiently generate boilerplate and function-level code, it often lacks the holistic context required for complex system design. Consequently, the discussion highlights that architectural principles and domain modeling remain uniquely human responsibilities necessary for long-term maintainability.",
+  "takeaways": [
+    "AI excels at generating tactical code but struggles with strategic system design.",
+    "Software architecture provides the necessary constraints and boundaries for AI-generated code.",
+    "The developer's role is evolving from code author to system architect and reviewer."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "software-architecture",
+    "ai-coding",
+    "developer-productivity",
+    "system-design"
+  ],
+  "publishedAt": "2026-12-22T13:39:04.726Z"
+}

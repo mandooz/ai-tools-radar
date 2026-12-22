@@ -1,0 +1,53 @@
+{
+  "slug": "nemotron-labs-cascade-3-30b-a3b",
+  "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+  "tagline": "A high-performance 30B open-weight text generation model by NVIDIA optimized for advanced NLP tasks.",
+  "summary": "Nemotron-Labs-Cascade-3-30B-A3B is an open-weight language model leveraging the transformers library and safetensors format. Developed by NVIDIA, it delivers robust text-generation capabilities suitable for complex reasoning, development utility, and enterprise-grade AI applications.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "text-generation",
+    "nvidia",
+    "nemotron"
+  ],
+  "pros": [
+    "High performance text generation from NVIDIA's advanced architecture",
+    "Open-weight model allowing complete local deployment and fine-tuning",
+    "Compatible with standard Hugging Face transformers and safetensors"
+  ],
+  "cons": [
+    "Requires substantial GPU VRAM resources to run efficiently",
+    "Higher hardware barrier to entry compared to smaller sub-10B models"
+  ],
+  "useCases": [
+    "Automated code generation and developer tooling",
+    "Complex enterprise text summarization and analysis",
+    "Building specialized conversational AI agents"
+  ],
+  "quickStartPrompt": {
+    "title": "Load with Transformers",
+    "language": "python",
+    "code": "from transformers import AutoModelForCausalLM, AutoTokenizer\nmodel_id = \"nvidia/Nemotron-Labs-Cascade-3-30B-A3B\"\ntokenizer = AutoTokenizer.from_pretrained(model_id)\nmodel = AutoModelForCausalLM.from_pretrained(model_id, device_map=\"auto\")"
+  },
+  "openSourceAlternative": {
+    "name": "Llama 3 70B",
+    "repoUrl": "https://github.com/meta-llama/llama3",
+    "license": "Meta Llama 3 Community License",
+    "whyChoose": "Choose Llama 3 for a widely adopted open-weights ecosystem with extensive community tooling and multi-platform optimization support.",
+    "costSavings": "Zero software licensing costs with flexible deployment options on commodity or cloud GPU clusters."
+  },
+  "health": {
+    "score": 75,
+    "stars": 786,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-22T13:37:36.788Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-22T13:38:01.769Z",
+  "updatedAt": "2026-12-22T13:38:01.769Z"
+}

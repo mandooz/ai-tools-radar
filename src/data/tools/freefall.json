@@ -1,0 +1,57 @@
+{
+  "slug": "freefall",
+  "name": "freefall",
+  "tagline": "The #1 open-source voice and screen agent for macOS and Linux.",
+  "summary": "Freefall is an open-source desktop agent for macOS and Linux that integrates voice and screen interaction with any AI model. It allows users to control their desktop using natural language voice commands and visual context, providing a flexible alternative to proprietary tools.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/walidboulanouar/freefall",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/walidboulanouar/freefall",
+  "imageUrl": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/72222865?v=4",
+  "tags": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent",
+    "gemini"
+  ],
+  "pros": [
+    "Works with multiple AI models including Claude and Gemini",
+    "Open-source and privacy-focused desktop integration",
+    "Combines voice control with screen automation for hands-free workflows"
+  ],
+  "cons": [
+    "Primarily optimized for macOS and Linux with limited Windows support",
+    "Requires proper API keys and configuration for underlying LLMs"
+  ],
+  "useCases": [
+    "Automating repetitive desktop workflows using voice commands",
+    "Hands-free navigation and application control",
+    "Building custom AI-powered desktop assistants with preferred LLMs"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Install Dependencies",
+    "language": "bash",
+    "code": "git clone https://github.com/walidboulanouar/freefall.git && cd freefall && npm install"
+  },
+  "openSourceAlternative": {
+    "name": "Open Interpreter",
+    "repoUrl": "https://github.com/OpenInterpreter/open-interpreter",
+    "license": "MIT License",
+    "whyChoose": "Open Interpreter provides a robust terminal-based interface to run code locally and interact with your computer using various language models, boasting a massive and active community.",
+    "costSavings": "Completely free and open-source, eliminating expensive proprietary agent subscription fees while allowing integration with local models."
+  },
+  "health": {
+    "score": 100,
+    "stars": 39559,
+    "forks": 6633,
+    "openIssues": 2428,
+    "license": "MIT",
+    "lastUpdated": "2026-12-21T03:58:22Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-22T13:37:50.841Z",
+  "updatedAt": "2026-12-22T13:37:50.841Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "upload-your-agent-logs-to-accelerate-open-source-llm-research",
+  "title": "Uploading Agent Logs to Accelerate Open-Source LLM Research",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://commontraces.org/",
+  "whyItMatters": "By sharing anonymous agent execution logs, the developer community can collectively train better open-source large language models. This crowdsourced approach bypasses proprietary data bottlenecks and accelerates innovation across the entire ecosystem.",
+  "summary": "A new initiative on HackerNews is encouraging developers and researchers to upload their AI agent logs to a centralized platform. This data repository captures complex multi-step reasoning and tool-use patterns that are typically locked inside proprietary systems. Analyzing these real-world trajectories provides the foundational data needed to fine-tune open-source models for agentic workflows.",
+  "takeaways": [
+    "Crowdsourcing agent logs helps overcome the scarcity of open-source reasoning data.",
+    "Developers can contribute execution traces to improve future model architectures.",
+    "The initiative bridges the gap between closed-source capabilities and open-source accessibility."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "ai-agents",
+    "open-source",
+    "llm",
+    "machine-learning"
+  ],
+  "publishedAt": "2026-12-22T13:39:00.690Z"
+}

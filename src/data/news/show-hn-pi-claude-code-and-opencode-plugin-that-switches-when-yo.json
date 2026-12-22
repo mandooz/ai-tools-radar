@@ -1,0 +1,22 @@
+{
+  "slug": "show-hn-pi-claude-code-and-opencode-plugin-that-switches-when-yo",
+  "title": "Open-Source Plugin Automatically Switches LLMs When Hit With Refusals",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://github.com/day50-dev/unrefuse",
+  "whyItMatters": "This tool eliminates frustrating workflow interruptions by automatically rerouting restricted prompts to alternative models. It empowers developers to maintain high productivity without getting bogged down by overly conservative safety filters.",
+  "summary": "Developers have introduced an open-source plugin compatible with popular coding assistants like Pi, Claude Code, and OpenCode. When a primary model refuses to answer a prompt due to safety or policy guardrails, the plugin seamlessly switches to a fallback model. This ensures a continuous user experience and bypasses arbitrary constraints encountered during complex coding tasks. The project has quickly gained traction on HackerNews as a practical utility for daily development.",
+  "takeaways": [
+    "Supports popular development interfaces including Claude Code and OpenCode.",
+    "Automatically redirects blocked prompts to alternative LLMs to prevent workflow halts.",
+    "Highlights growing developer demand for more flexible and customizable AI guardrail management."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "llm",
+    "developer-tools",
+    "open-source",
+    "productivity"
+  ],
+  "publishedAt": "2026-12-22T13:39:12.421Z"
+}
