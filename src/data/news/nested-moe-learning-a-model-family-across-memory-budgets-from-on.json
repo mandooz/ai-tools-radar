@@ -1,0 +1,22 @@
+{
+  "slug": "nested-moe-learning-a-model-family-across-memory-budgets-from-on",
+  "title": "Nested-MoE: Adapting Pretrained Mixture-of-Experts for Diverse Memory Budgets",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.37744v1",
+  "whyItMatters": "Nested-MoE eliminates the need to train and store separate checkpoints for different memory constraints by deriving a nested family of sub-models from a single pretrained model. This breakthrough significantly reduces deployment overhead and infrastructure costs for edge devices and varying server loads.",
+  "summary": "Deploying Mixture-of-Experts models across diverse memory budgets has traditionally required maintaining separate checkpoints or using destructive pruning methods that degrade reasoning. The newly introduced Nested-MoE framework solves this via a two-stage approach utilizing recalibrated backward expert ordering and verifier-protected joint distillation. Across seven multimodal MoE backbones and nine benchmarks, this method successfully preserves reasoning closure and achieves higher average accuracy across all tiers.",
+  "takeaways": [
+    "Generates a strictly nested family of intact-expert sub-models from a single pretrained MoE.",
+    "Uses recalibrated backward expert ordering to safely remove experts without breaking reasoning closure.",
+    "Employs verifier-protected joint distillation to optimize smaller sub-models alongside larger ones."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "mixture-of-experts",
+    "model-compression",
+    "machine-learning",
+    "optimization"
+  ],
+  "publishedAt": "2026-12-23T13:16:21.419Z"
+}

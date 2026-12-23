@@ -1,0 +1,53 @@
+{
+  "slug": "muse-glimmer-1-5-30b-gguf",
+  "name": "Muse-Glimmer-1.5-30B-GGUF",
+  "tagline": "Optimized GGUF quantization of the Muse-Glimmer-1.5-30B multimodal vision model.",
+  "summary": "Muse-Glimmer-1.5-30B-GGUF provides quantized weights for the image-text-to-text model, enabling efficient local inference. Optimized with Unsloth, it reduces memory overhead while retaining robust multimodal reasoning capabilities.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+  "tags": [
+    "transformers",
+    "gguf",
+    "unsloth",
+    "meta",
+    "image-text-to-text"
+  ],
+  "pros": [
+    "Quantized GGUF format allows running a 30B model on consumer hardware with lower VRAM requirements.",
+    "Unsloth optimization ensures high inference speed and efficient memory handling.",
+    "Strong image-text-to-text capabilities for advanced multimodal tasks."
+  ],
+  "cons": [
+    "Requires substantial RAM or VRAM compared to smaller 7B or 8B parameter models.",
+    "GGUF format may require specific llama.cpp or Ollama backend support for optimal multimodal performance."
+  ],
+  "useCases": [
+    "Local visual question answering and image understanding workflows.",
+    "Building offline multimodal assistant applications for privacy-sensitive environments.",
+    "Extracting structured data from complex documents and diagrams locally."
+  ],
+  "quickStartPrompt": {
+    "title": "Run with llama.cpp",
+    "language": "bash",
+    "code": "llama-cli -m muse-glimmer-1.5-30b-Q4_K_M.gguf --image input.jpg -p \"Describe this image in detail.\""
+  },
+  "openSourceAlternative": {
+    "name": "Llama-3-Vision-Instruct",
+    "repoUrl": "https://github.com/meta-llama/llama-models",
+    "license": "Meta Llama 3 Community License",
+    "whyChoose": "Choose Llama Vision models for official Meta ecosystem backing and native architectural support across major serving frameworks.",
+    "costSavings": "Self-hosting an open-weight GGUF model eliminates per-token API costs from proprietary multimodal cloud providers like OpenAI or Anthropic."
+  },
+  "health": {
+    "score": 90,
+    "stars": 775,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-23T13:15:02.115Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-23T13:15:34.918Z",
+  "updatedAt": "2026-12-23T13:15:34.918Z"
+}

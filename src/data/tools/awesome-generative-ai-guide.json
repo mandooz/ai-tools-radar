@@ -1,0 +1,57 @@
+{
+  "slug": "awesome-generative-ai-guide",
+  "name": "awesome-generative-ai-guide",
+  "tagline": "The ultimate curated repository for generative AI research, learning, and interviews.",
+  "summary": "This repository serves as a comprehensive, centralized hub for staying updated on generative AI research, tutorials, and practical notebooks. It is specifically designed to help developers and data scientists navigate the fast-paced LLM landscape and prepare for AI engineering interviews.",
+  "category": "productivity-research",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://www.linkedin.com/in/areganti/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/aishwaryanr/awesome-generative-ai-guide",
+  "imageUrl": "https://opengraph.githubassets.com/1/aishwaryanr/awesome-generative-ai-guide",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/12550285?v=4",
+  "tags": [
+    "generative-ai",
+    "large-language-models",
+    "interview-prep",
+    "research-papers",
+    "awesome-list"
+  ],
+  "pros": [
+    "Extensively curated collection of top-tier generative AI resources and research.",
+    "Includes valuable interview questions and preparation materials for AI roles.",
+    "Provides hands-on Jupyter notebooks for practical skill development."
+  ],
+  "cons": [
+    "Content curation relies entirely on manual updates from contributors.",
+    "Can be overwhelming for absolute beginners due to the vast amount of information."
+  ],
+  "useCases": [
+    "Preparing for generative AI and LLM engineering job interviews.",
+    "Discovering foundational and cutting-edge research papers in machine learning.",
+    "Finding hands-on code examples and notebooks for quick experimentation."
+  ],
+  "quickStartPrompt": {
+    "title": "Clone the Repository",
+    "language": "bash",
+    "code": "git clone https://github.com/aishwaryanr/awesome-generative-ai-guide.git"
+  },
+  "openSourceAlternative": {
+    "name": "awesome-ai-agents",
+    "repoUrl": "https://github.com/eugeneevp/awesome-ai-agents",
+    "license": "MIT",
+    "whyChoose": "Choose awesome-ai-agents if you want to specifically focus on autonomous AI agent architectures and frameworks rather than general generative AI research.",
+    "costSavings": "Free and open-source alternative saving hundreds of dollars on specialized AI curriculum courses."
+  },
+  "health": {
+    "score": 100,
+    "stars": 30717,
+    "forks": 6146,
+    "openIssues": 15,
+    "license": "MIT",
+    "lastUpdated": "2026-12-20T19:26:42Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-23T13:15:25.686Z",
+  "updatedAt": "2026-12-23T13:15:25.686Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "we-found-two-security-vulnerabilities-in-pewdiepie-s-odysseus-ai",
+  "title": "Security Vulnerabilities Discovered in PewDiePie's Odysseus AI Workspace",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+  "whyItMatters": "This discovery highlights critical security blind spots in customized AI workspaces used by high-profile creators. It serves as a warning for developers to thoroughly audit custom AI deployments to prevent data leaks.",
+  "summary": "Security researchers recently uncovered two significant vulnerabilities within the Odysseus AI workspace associated with PewDiePie. The flaws could have potentially exposed sensitive internal workflows and proprietary data to unauthorized users. This incident emphasizes the urgent need for robust security frameworks around specialized generative AI tools.",
+  "takeaways": [
+    "Two distinct security flaws were identified in the Odysseus AI workspace.",
+    "Custom AI deployments by creators are increasingly becoming targets for security audits.",
+    "Developers must prioritize rigorous vulnerability testing before launching AI workspaces."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "cybersecurity",
+    "ai-workspace",
+    "vulnerabilities",
+    "pewdiepie"
+  ],
+  "publishedAt": "2026-12-23T13:15:46.257Z"
+}
