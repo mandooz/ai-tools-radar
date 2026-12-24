@@ -1,0 +1,22 @@
+{
+  "slug": "openai-has-banned-composing-music-in-codex",
+  "title": "OpenAI Restricts Codex: Music Composition Officially Banned",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+  "whyItMatters": "This policy update clarifies the intended scope of developer tools by restricting non-coding creative applications. Developers relying on general-purpose utility must now look elsewhere for AI-assisted musical composition.",
+  "summary": "Recent updates to OpenAI's usage policies and behavior controls for Codex have explicitly prohibited the generation and composition of music. Originally designed as a programming assistant, Codex has occasionally been repurposed by users for creative audio tasks. This enforcement signals a tighter boundary around how developer-centric models are allowed to be utilized.",
+  "takeaways": [
+    "OpenAI has officially banned using Codex for music composition.",
+    "The restriction emphasizes the tool's strict focus on software development.",
+    "Users attempting to create music via the platform will encounter policy blocks."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "openai",
+    "codex",
+    "ai-policy",
+    "music-generation"
+  ],
+  "publishedAt": "2026-12-24T13:25:24.369Z"
+}

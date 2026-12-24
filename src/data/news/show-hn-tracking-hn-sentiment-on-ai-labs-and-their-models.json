@@ -1,0 +1,22 @@
+{
+  "slug": "show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models",
+  "title": "Tracking Hacker News Sentiment Reveals Evolving Public Perception of Major AI Labs",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "whyItMatters": "Understanding public sentiment toward major AI labs helps developers and businesses gauge trust in specific ecosystems. It provides transparent market feedback that can influence tool adoption and strategic alignment.",
+  "summary": "A new Hacker News project tracks community sentiment regarding leading AI labs and their respective model releases. The tool aggregates discussion data to visualize whether developer and enthusiast reception is trending positive or negative. This initiative highlights the growing need for community-driven metrics in assessing the rapid proliferation of artificial intelligence technologies.",
+  "takeaways": [
+    "New tracking tool aggregates Hacker News sentiment on AI labs and models.",
+    "Provides transparent, community-driven insights into developer perception.",
+    "Highlights shifting trends in how major AI releases are received publicly."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "sentiment-analysis",
+    "ai-labs",
+    "hackernews",
+    "community-trends"
+  ],
+  "publishedAt": "2026-12-24T13:25:15.879Z"
+}
