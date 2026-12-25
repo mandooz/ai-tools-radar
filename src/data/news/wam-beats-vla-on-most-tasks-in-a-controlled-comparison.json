@@ -1,0 +1,22 @@
+{
+  "slug": "wam-beats-vla-on-most-tasks-in-a-controlled-comparison",
+  "title": "World Action Models Outperform Vision-Language-Action Models in Controlled Robotic Benchmarks",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.41454v1",
+  "whyItMatters": "This study provides the first fair, controlled comparison between two dominant robotic AI paradigms, proving that world action models offer superior performance and robustness. These findings will direct how robotics engineers allocate compute and choose architectures for real-world deployment.",
+  "summary": "Researchers conducted a strictly controlled comparison between vision-language-action models and world action models by utilizing backbones of comparable scale and identical training schedules. The resulting world action model, W-WAM, consistently outperformed Q-VLA across multiple simulated benchmarks including LIBERO, RoboTwin, and RoboCasa. Furthermore, W-WAM demonstrated significantly better resilience against perturbations and achieved higher success rates in real-world robotic tasks.",
+  "takeaways": [
+    "World action models outperform vision-language-action models when compared under controlled, equalized conditions.",
+    "W-WAM secured higher success rates across LIBERO, RoboTwin, RoboCasa, and challenging perturbation benchmarks.",
+    "Real-world trials showed W-WAM successfully completing 78 percent of standard trials compared to 72 percent for Q-VLA."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "robotics",
+    "world-models",
+    "vla",
+    "machine-learning"
+  ],
+  "publishedAt": "2026-12-25T13:13:25.612Z"
+}

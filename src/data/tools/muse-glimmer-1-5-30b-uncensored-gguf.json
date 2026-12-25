@@ -1,0 +1,53 @@
+{
+  "slug": "muse-glimmer-1-5-30b-uncensored-gguf",
+  "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+  "tagline": "Uncensored 30B open-weight multimodal GGUF model optimized for local llama.cpp inference.",
+  "summary": "Muse-Glimmer-1.5-30B-Uncensored-GGUF is a high-capacity image-text-to-text model quantized for efficient deployment using llama.cpp and similar runtimes. It offers uncensored multimodal capabilities, making it ideal for developers seeking unrestricted local experimentation. The GGUF format with imatrix quants ensures optimal balance between VRAM footprint and output quality.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+  "tags": [
+    "gguf",
+    "imatrix",
+    "uncensored",
+    "multimodal",
+    "llama-cpp"
+  ],
+  "pros": [
+    "High parameter count (30B) for nuanced reasoning and comprehension",
+    "Uncensored weights allow for unrestricted creative and technical exploration",
+    "Optimized GGUF quants enable running on consumer-grade hardware with llama.cpp"
+  ],
+  "cons": [
+    "Lack of guardrails may produce biased or unsafe outputs",
+    "Requires significant RAM/VRAM compared to smaller 7B or 8B models"
+  ],
+  "useCases": [
+    "Local offline multimodal assistant for text and image analysis",
+    "Unrestricted creative writing and narrative generation",
+    "Researching model behavior under uncensored constraints"
+  ],
+  "quickStartPrompt": {
+    "title": "Run with llama.cpp CLI",
+    "language": "bash",
+    "code": "llama-cli -m muse-glimmer-1.5-30b-uncensored-q4_k_m.gguf -p \"Analyze this image and describe the architectural style.\" --image input.jpg"
+  },
+  "openSourceAlternative": {
+    "name": "Llama 3",
+    "repoUrl": "https://github.com/meta-llama/llama3",
+    "license": "Custom Open Source",
+    "whyChoose": "Meta's Llama 3 provides industry-leading performance, robust community backing, and standard enterprise-grade safety alignment.",
+    "costSavings": "Running open-source weights locally entirely eliminates recurring API subscription costs, saving thousands on enterprise workloads."
+  },
+  "health": {
+    "score": 90,
+    "stars": 1071,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-25T13:12:41.044Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-25T13:13:06.056Z",
+  "updatedAt": "2026-12-25T13:13:06.056Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "rsibench-can-ai-agents-improve-their-own-harnesses",
+  "title": "RSIBench: Testing Whether AI Agents Can Recursively Improve Their Own Harnesses",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.41450v1",
+  "whyItMatters": "Recursive self-improvement could soon allow AI systems to autonomously upgrade their own operational scaffolding without requiring human intervention. Testing this capability on held-out tasks reveals whether agents can achieve true generalization rather than just overfitting to training environments.",
+  "summary": "Researchers introduced RSIBench, a new benchmark designed to test whether AI agents can recursively improve their own harnesses while model weights remain fixed. The evaluation spans 100 tasks across domains like software engineering and science using seven different models. Results show that advanced models like Claude Opus 5 can successfully achieve a positive RSI lift on held-out tasks, proving that harness evolution is a viable near-term path for self-improvement.",
+  "takeaways": [
+    "RSIBench evaluates whether AI agents can autonomously improve their open-source Pi harnesses over multiple rounds.",
+    "The benchmark tests generalization by evaluating final harnesses on entirely held-out tasks rather than training sets.",
+    "Claude Opus 5 achieved a notable RSI lift of +8.33 percentage points, demonstrating the feasibility of recursive self-improvement."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "ai-agents",
+    "recursive-self-improvement",
+    "benchmarking",
+    "llm-capabilities"
+  ],
+  "publishedAt": "2026-12-25T13:13:29.536Z"
+}

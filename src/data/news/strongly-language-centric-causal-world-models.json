@@ -1,0 +1,22 @@
+{
+  "slug": "strongly-language-centric-causal-world-models",
+  "title": "Strongly Language-Centric Causal World Models Solve Video Drift",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.41447v1",
+  "whyItMatters": "Current video world models struggle with long-term consistency and memory because they rely too heavily on pixels. By shifting the core reasoning to dense, frequent text descriptions, this approach achieves unprecedented rollout stability.",
+  "summary": "Researchers introduce strongly language-centric causal world models, which use language as the primary medium for reasoning about cause and effect. Instead of treating text as a mere prompt, a language model frequently generates dense state descriptions every few frames. A joint video generator then acts simply as a renderer to fill in the remaining visual details. Evaluations show this tightly integrated, text-first approach dramatically improves both memory retention and rollout stability in dynamic environments.",
+  "takeaways": [
+    "Language-centric world models use text tokens instead of pixels to handle cause and effect more effectively.",
+    "A language model generates dense state descriptions frequently, while a flow-matching video generator acts purely as a renderer.",
+    "Joint training and shared attention between the language and video components eliminate major information gaps and drift."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "world-models",
+    "video-generation",
+    "causal-reasoning",
+    "multimodal-ai"
+  ],
+  "publishedAt": "2026-12-25T13:13:35.285Z"
+}

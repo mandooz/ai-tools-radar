@@ -1,0 +1,57 @@
+{
+  "slug": "runanywhere-sdks",
+  "name": "runanywhere-sdks",
+  "tagline": "Production-ready toolkit to run AI models locally across edge devices.",
+  "summary": "Runanywhere-sdks is a comprehensive toolkit designed to execute AI models locally on consumer hardware, including mobile devices and edge environments. It bridges the gap between cloud-dependent AI and on-device processing by supporting mobile frameworks, C++, and various diffusion models. Developers can integrate local AI capabilities seamlessly into their mobile and desktop applications.",
+  "category": "coding-devtools",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://www.runanywhere.ai",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/RunanywhereAI/runanywhere-sdks",
+  "imageUrl": "https://opengraph.githubassets.com/1/RunanywhereAI/runanywhere-sdks",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/220821781?v=4",
+  "tags": [
+    "android",
+    "apple-intelligence",
+    "cpp",
+    "diffusion-models",
+    "edge"
+  ],
+  "pros": [
+    "Enables completely offline AI execution on mobile and edge devices",
+    "Supports cross-platform frameworks like Flutter and native Android",
+    "Optimized C++ core ensures high performance and low latency"
+  ],
+  "cons": [
+    "Limited by the hardware capabilities and memory of target edge devices",
+    "Requires manual model management and optimization for specific architectures"
+  ],
+  "useCases": [
+    "Building privacy-first mobile apps with local LLM inference",
+    "Running stable diffusion models on-device for offline image generation",
+    "Deploying edge AI agents for IoT and embedded systems"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and install dependencies via bash",
+    "language": "bash",
+    "code": "git clone https://github.com/RunanywhereAI/runanywhere-sdks.git && cd runanywhere-sdks"
+  },
+  "openSourceAlternative": {
+    "name": "ollama",
+    "repoUrl": "https://github.com/ollama/ollama",
+    "license": "MIT License",
+    "whyChoose": "Ollama provides an extremely streamlined developer experience for running large language models locally with a simple CLI interface and robust API, making it ideal for desktop environments.",
+    "costSavings": "Completely free and open-source, eliminating cloud GPU API costs and data transfer expenses."
+  },
+  "health": {
+    "score": 85,
+    "stars": 10358,
+    "forks": 428,
+    "openIssues": 269,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-25T11:45:47Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-25T13:13:01.126Z",
+  "updatedAt": "2026-12-25T13:13:01.126Z"
+}

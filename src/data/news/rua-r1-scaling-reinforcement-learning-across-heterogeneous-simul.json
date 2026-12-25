@@ -1,0 +1,22 @@
+{
+  "slug": "rua-r1-scaling-reinforcement-learning-across-heterogeneous-simul",
+  "title": "RUA-R1: Scaling Robot-Use Agents Across Heterogeneous Simulators",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.41437v1",
+  "whyItMatters": "This breakthrough bridges the gap between simulated training and real-world robotics by proving that cross-simulator diversity drastically improves generalization. It enables the creation of versatile robotic agents capable of operating across vastly different physical embodiments and environments without costly human demonstrations.",
+  "summary": "Researchers introduced RUA-R1, a generalist robot-use agent trained from the Qwen3.8-27B model using online reinforcement learning alone across 13,890 scenarios. The training spans seven simulators, five physics engines, and ten robot embodiments to test scaling limits. To achieve this, the team developed RUA-Harness for 3D geometric perception, RUA-Infra for asynchronous rollouts, and DAGPO for decoupled asynchronous group policy optimization. The central discovery is that increased simulator diversity enhances sample efficiency and physical transfer at a fixed update budget.",
+  "takeaways": [
+    "Trained entirely via online RL without expensive teacher demonstrations.",
+    "Utilizes a massive setup spanning seven simulators, five physics engines, and ten robot embodiments.",
+    "Introduces DAGPO and RUA-Harness to overcome asynchronous training challenges and coordinate skew."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "robotics",
+    "reinforcement-learning",
+    "vision-language-models",
+    "simulation"
+  ],
+  "publishedAt": "2026-12-25T13:13:45.850Z"
+}

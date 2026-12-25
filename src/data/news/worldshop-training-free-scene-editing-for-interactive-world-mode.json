@@ -1,0 +1,22 @@
+{
+  "slug": "worldshop-training-free-scene-editing-for-interactive-world-mode",
+  "title": "WorldShop Brings Real-Time Editing to Interactive AI World Models",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.41455v1",
+  "whyItMatters": "WorldShop solves a major bottleneck in interactive AI by allowing real-time edits to persist as users navigate virtual environments. This breakthrough eliminates the need for expensive retraining, bringing us closer to truly editable, dynamic generative worlds.",
+  "summary": "Autoregressive world models generate explorable environments from reference images, but struggle to modify previously created content without disrupting navigation. Researchers introduced WorldShop, a training-free framework that treats the model's context memory as an editing interface. By projecting overlapping observations into a panorama, the system applies requested edits and synchronizes changes across the latent history. This ensures modifications like object replacement or restyling persist across camera motion and future revisits.",
+  "takeaways": [
+    "WorldShop enables training-free, in-rollout editing for interactive autoregressive world models.",
+    "The framework operates directly on the model's context memory by synchronizing updates across stored latent history.",
+    "It supports multiple edit types including object insertion, replacement, removal, and restyling driven by text or references."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "world-models",
+    "scene-editing",
+    "autoregressive",
+    "computer-vision"
+  ],
+  "publishedAt": "2026-12-25T13:13:18.872Z"
+}

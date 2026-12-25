@@ -1,0 +1,57 @@
+{
+  "slug": "last30days-skill",
+  "name": "last30days-skill",
+  "tagline": "The #1 agentic social search engine for multi-platform AI research.",
+  "summary": "Last30days-skill is an advanced AI agent capability that aggregates real-time discussions, trends, and data across over 15 sources including Reddit, X, YouTube, TikTok, and Hacker News. It acts as a comprehensive social search engine designed to give LLMs fresh context from actual human conversations. Ideal for developers and researchers looking to integrate dynamic social listening directly into their automated workflows.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://github.com/mvanhorn/last30days-skill",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/mvanhorn/last30days-skill",
+  "imageUrl": "https://opengraph.githubassets.com/1/mvanhorn/last30days-skill",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/455140?v=4",
+  "tags": [
+    "agent-skills",
+    "ai-agent",
+    "social-search",
+    "automation",
+    "claude-code-plugin"
+  ],
+  "pros": [
+    "Aggregates data from over 15 major social and prediction platforms",
+    "Seamlessly integrates as a plugin for modern AI agent environments like Claude Code",
+    "Provides real-time human sentiment and trends beyond static training data"
+  ],
+  "cons": [
+    "Relies on external API availability and rate limits of targeted social platforms",
+    "Output quality depends heavily on the underlying LLM's reasoning capabilities"
+  ],
+  "useCases": [
+    "Conducting rapid market research and sentiment analysis across Reddit and X",
+    "Gathering developer community feedback on newly released software packages",
+    "Tracking trending topics and news discussions for automated content creation"
+  ],
+  "quickStartPrompt": {
+    "title": "Install the skill via Claude Code",
+    "language": "bash",
+    "code": "npx @mvanhorn/last30days-skill install"
+  },
+  "openSourceAlternative": {
+    "name": "Open-Interpreter",
+    "repoUrl": "https://github.com/OpenInterpreter/open-interpreter",
+    "license": "AGPL-3.0",
+    "whyChoose": "Choose last30days-skill for specialized, lightning-fast social media search aggregation across 15+ platforms natively within your agent workflow, rather than setting up a general-purpose interpreter from scratch.",
+    "costSavings": "Eliminates the need for expensive enterprise social listening subscriptions by leveraging open-source agent tooling."
+  },
+  "health": {
+    "score": 100,
+    "stars": 87496,
+    "forks": 7782,
+    "openIssues": 49,
+    "license": "MIT",
+    "lastUpdated": "2026-12-25T06:28:21Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-25T13:12:55.496Z",
+  "updatedAt": "2026-12-25T13:12:55.496Z"
+}
