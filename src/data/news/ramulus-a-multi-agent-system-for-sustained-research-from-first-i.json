@@ -1,0 +1,22 @@
+{
+  "slug": "ramulus-a-multi-agent-system-for-sustained-research-from-first-i",
+  "title": "Ramulus Multi-Agent AI System Solves 40-Year-Old Geometry Problem",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.41435v1",
+  "whyItMatters": "This breakthrough demonstrates that language model agents can move beyond short tasks to execute long-term, sustained scientific research. By maintaining state across multi-session campaigns, AI can now tackle complex open problems that require persistent effort.",
+  "summary": "Researchers introduced Ramulus, a multi-agent system designed to handle sustained research from conception to closure. Unlike previous models that degrade over long sessions, Ramulus uses a structured tree of claims managed by external programs to pass context between agents. Applying this system to computational geometry, Ramulus successfully determined the exact worst-case stretch factor of planar Delaunay triangulations, closing a problem that had remained open for nearly four decades.",
+  "takeaways": [
+    "Ramulus overcomes session limits by storing research state in a structured claim tree maintained by an ordinary program.",
+    "The system successfully solved a geometry problem open for nearly 40 years regarding planar Delaunay triangulations.",
+    "Ramulus derived the exact stretch factor value of 1.5934986... through two distinct, independent proof methods."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "multi-agent-systems",
+    "automated-reasoning",
+    "computational-geometry",
+    "ai-research"
+  ],
+  "publishedAt": "2026-12-26T12:35:14.492Z"
+}
