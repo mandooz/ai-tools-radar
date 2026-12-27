@@ -1,0 +1,53 @@
+{
+  "slug": "neutrino-2",
+  "name": "Neutrino-2",
+  "tagline": "Advanced open-weight reasoning model optimized with Fermion KV technology.",
+  "summary": "Neutrino-2 is a trending open-weight text-generation model by FermionResearch designed for advanced reasoning tasks. It incorporates innovative architecture elements like looped processing and Fermion KV optimizations to enhance long-context performance. Developers can easily integrate it via Hugging Face for specialized NLP and problem-solving pipelines.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/FermionResearch/Neutrino-2",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/FermionResearch/Neutrino-2",
+  "tags": [
+    "reasoning",
+    "open-weight",
+    "huggingface",
+    "text-generation",
+    "fermion-kv"
+  ],
+  "pros": [
+    "Open-weight model providing full transparency and hosting control",
+    "Enhanced reasoning capabilities for complex logic and problem-solving",
+    "Optimized with Fermion KV for efficient long-context management"
+  ],
+  "cons": [
+    "Requires substantial GPU hardware resources for local deployment",
+    "Limited ecosystem documentation compared to mainstream models"
+  ],
+  "useCases": [
+    "Complex multi-step reasoning and mathematical problem solving",
+    "Long-document summarization and context analysis",
+    "Domain-specific conversational agent development"
+  ],
+  "quickStartPrompt": {
+    "title": "Load with Transformers",
+    "language": "python",
+    "code": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\ntokenizer = AutoTokenizer.from_pretrained(\"FermionResearch/Neutrino-2\")\nmodel = AutoModelForCausalLM.from_pretrained(\"FermionResearch/Neutrino-2\", device_map=\"auto\")"
+  },
+  "openSourceAlternative": {
+    "name": "Mistral-7B-Instruct-v0.2",
+    "repoUrl": "https://github.com/mistralai/mistral-src",
+    "license": "Apache 2.0",
+    "whyChoose": "Mistral offers an extremely well-documented, widely adopted open-weights baseline with massive community support and native tool integration.",
+    "costSavings": "Completely free open-source alternative avoiding proprietary API subscription fees."
+  },
+  "health": {
+    "score": 75,
+    "stars": 575,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-27T12:46:46.296Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-27T12:47:05.587Z",
+  "updatedAt": "2026-12-27T12:47:05.587Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "looped-weight-space-programming-llm-written-transformers-for-lon",
+  "title": "Looped Weight-Space Programming: LLM-Written Transformers Master Long Algorithmic Reasoning",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.41432v1",
+  "whyItMatters": "This breakthrough bypasses the fundamental limitations of traditional gradient descent, enabling neural networks to achieve 100% accuracy on complex algorithmic tasks. By generating deterministic weights directly, it offers a cost-effective and hyper-scalable alternative to massive model training.",
+  "summary": "Researchers introduced looped weight-space programming, a technique where LLMs write a single algorithm step directly into transformer weights, which are then looped iteratively. On hard maze benchmarks, these LLM-written transformers achieved 100% success while standard gradient descent failed completely. Because the core step is deterministic, the resulting models scale to massive problem sizes far beyond their training scope at a tiny fraction of conventional training costs.",
+  "takeaways": [
+    "LLM-written transformers achieved 100% success on Maze-Hard where traditional gradient descent scored 0%.",
+    "Looped weight-space programming allows models to generalize up to 100,000x100,000 mazes from simple base logic.",
+    "The approach successfully scales across eight distinct benchmarks with token costs ranging between 1 and 37 US dollars."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "transformers",
+    "algorithmic-reasoning",
+    "weight-space-programming",
+    "llms"
+  ],
+  "publishedAt": "2026-12-27T12:47:45.222Z"
+}

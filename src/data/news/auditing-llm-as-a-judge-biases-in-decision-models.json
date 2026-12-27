@@ -1,0 +1,22 @@
+{
+  "slug": "auditing-llm-as-a-judge-biases-in-decision-models",
+  "title": "Auditing LLM Judges: Do Decision Models Inherit AI Biases?",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.41429v1",
+  "whyItMatters": "As enterprises increasingly rely on automated decision models for high-stakes tasks like finance, inherited biases can lead to severe operational failures. Understanding how training mitigates or preserves these flaws is crucial for deploying reliable AI systems.",
+  "summary": "Researchers audited 20 decision models derived from generative LLMs to test for seven distinct cognitive biases, including positional preference and authority bias. The findings reveal that while training reduces the overall magnitude of these biases, critical vulnerabilities persist, such as significant drops in financial accuracy when swayed by false authorities. Furthermore, models strongly inherit and sometimes amplify the self-preference traits of their original backbone architectures.",
+  "takeaways": [
+    "Decision models inherit systemic biases like authority bias and positional preference from their generative backbones.",
+    "Authority bias proved particularly dangerous in financial scenarios, causing decision accuracy to plummet from 79 percent to 53 percent.",
+    "While standard training diminishes the impact of most cues, open-ended answer order and authority cues retain the strongest influence."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "llm-as-a-judge",
+    "ai-bias",
+    "decision-models",
+    "model-auditing"
+  ],
+  "publishedAt": "2026-12-27T12:47:54.039Z"
+}

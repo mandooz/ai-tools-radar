@@ -1,0 +1,22 @@
+{
+  "slug": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11",
+  "title": "Frontier AI Capabilities Reach Laptop-Sized Open Models in Just Eleven Months",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "whyItMatters": "The persistent eleven-month lag between proprietary frontier models and open-source laptop alternatives is rapidly closing. This democratization enables developers and enterprises to deploy advanced AI capabilities locally without relying on expensive cloud infrastructure.",
+  "summary": "Recent data analysis tracking the evolution of artificial intelligence reveals a remarkably predictable timeline for open-source model development. Historically, the peak performance achieved by massive proprietary systems trickles down to compact, open-weight models suitable for consumer hardware in under a year. This trend indicates that edge AI performance will continue to scale aggressively, matching yesterday's supercomputing milestones on today's portable devices.",
+  "takeaways": [
+    "Open-source models achieve frontier-level performance approximately eleven months after proprietary releases.",
+    "Compact models suitable for laptop deployment are scaling in capability faster than ever before.",
+    "Local AI execution is becoming increasingly viable for complex enterprise and developer workflows."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "open-source",
+    "edge-ai",
+    "hardware",
+    "frontier-models"
+  ],
+  "publishedAt": "2026-12-27T12:47:23.375Z"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "xiaozhi-esp32",
+  "name": "xiaozhi-esp32",
+  "tagline": "Open-source real-time voice and multimodal AI interaction system for ESP32 hardware.",
+  "summary": "xiaozhi-esp32 is an open-source implementation for ESP32 microcontrollers enabling real-time voice and multimodal AI interactions. It features open protocols designed for AI companions, interactive smart toys, and general IoT devices with Model Context Protocol (MCP) support.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://xiaozhi.me",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/78/xiaozhi-esp32",
+  "imageUrl": "https://opengraph.githubassets.com/1/78/xiaozhi-esp32",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4488133?v=4",
+  "tags": [
+    "esp32",
+    "ai-companion",
+    "iot",
+    "voice-assistant",
+    "esp-idf"
+  ],
+  "pros": [
+    "Open-source ESP32 firmware implementation",
+    "Supports real-time voice and multimodal interactions",
+    "Compatible with smart toys and MCP control"
+  ],
+  "cons": [
+    "Requires specific ESP32 hardware configurations",
+    "Documentation may be primarily in Chinese, requiring translation for some developers"
+  ],
+  "useCases": [
+    "Building custom AI companion robots",
+    "Creating interactive voice-controlled AI toys",
+    "Integrating smart home IoT devices with multimodal AI"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Build Firmware",
+    "language": "bash",
+    "code": "git clone https://github.com/78/xiaozhi-esp32.git && cd xiaozhi-esp32 && idf.py build"
+  },
+  "openSourceAlternative": {
+    "name": "Home Assistant",
+    "repoUrl": "https://github.com/home-assistant/core",
+    "license": "Apache-2.0",
+    "whyChoose": "Choose xiaozhi-esp32 for lightweight, real-time voice-first ESP32 hardware integrations rather than a full home automation server.",
+    "costSavings": "Free and open-source, eliminating proprietary hardware and cloud subscription fees for smart toys."
+  },
+  "health": {
+    "score": 100,
+    "stars": 35171,
+    "forks": 8663,
+    "openIssues": 729,
+    "license": "MIT",
+    "lastUpdated": "2026-12-27T05:35:33Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-27T12:46:57.699Z",
+  "updatedAt": "2026-12-27T12:46:57.699Z"
+}
