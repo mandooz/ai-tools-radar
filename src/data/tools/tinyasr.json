@@ -1,0 +1,53 @@
+{
+  "slug": "tinyasr",
+  "name": "TinyASR",
+  "tagline": "Lightweight open-weight multilingual automatic speech recognition model for developers.",
+  "summary": "TinyASR is a compact, open-weight automatic speech recognition model designed for efficient speech-to-text processing. Hosted on HuggingFace, it utilizes safetensors for fast and secure model loading, making it ideal for resource-constrained environments.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/TelegramMessenger/TinyASR",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/TelegramMessenger/TinyASR",
+  "tags": [
+    "tinyasr",
+    "safetensors",
+    "asr",
+    "automatic-speech-recognition",
+    "speech-recognition"
+  ],
+  "pros": [
+    "Lightweight and resource-efficient",
+    "Open-weight with safe tensor formatting",
+    "Supports multilingual speech recognition"
+  ],
+  "cons": [
+    "May have lower accuracy on niche dialects compared to massive models",
+    "Requires manual implementation for full production pipelines"
+  ],
+  "useCases": [
+    "Embedding voice-to-text in mobile apps",
+    "Transcribing multilingual audio notes locally",
+    "Building lightweight offline dictation tools"
+  ],
+  "quickStartPrompt": {
+    "title": "Load with Transformers",
+    "language": "python",
+    "code": "from transformers import AutoModelForSpeechSeq2Seq, AutoProcessor\nprocessor = AutoProcessor.from_pretrained('TelegramMessenger/TinyASR')\nmodel = AutoModelForSpeechSeq2Seq.from_pretrained('TelegramMessenger/TinyASR')"
+  },
+  "openSourceAlternative": {
+    "name": "Whisper",
+    "repoUrl": "https://github.com/openai/whisper",
+    "license": "MIT License",
+    "whyChoose": "OpenAI Whisper is the industry standard for robust, multilingual speech recognition with a massive community and extensive documentation.",
+    "costSavings": "Free to self-host, eliminating per-minute API transcription fees charged by cloud providers."
+  },
+  "health": {
+    "score": 75,
+    "stars": 935,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-28T15:45:42.530Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-28T15:45:57.607Z",
+  "updatedAt": "2026-12-28T15:45:57.607Z"
+}

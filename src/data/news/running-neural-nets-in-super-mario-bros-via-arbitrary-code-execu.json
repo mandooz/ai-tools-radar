@@ -1,0 +1,22 @@
+{
+  "slug": "running-neural-nets-in-super-mario-bros-via-arbitrary-code-execu",
+  "title": "Executing Neural Networks Inside Super Mario Bros. via Arbitrary Code Execution",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://echo.ls/smb1-ace/",
+  "whyItMatters": "This breakthrough demonstrates the extreme limits of hardware hacking and retro game manipulation, showing that modern AI inference can be shoehorned into 8-bit systems. It pushes the boundaries of creative programming and code execution in constrained legacy environments.",
+  "summary": "Developers have successfully implemented neural network execution directly inside the original Super Mario Bros. game using arbitrary code execution exploits. By manipulating game memory and input sequences, the NES hardware is forced to calculate neural net operations. This achievement bridges the gap between modern machine learning models and 1980s gaming consoles.",
+  "takeaways": [
+    "Neural networks can now run natively on unmodified NES hardware via exploit.",
+    "Arbitrary code execution allows complex computational logic within retro games.",
+    "The project highlights creative engineering at the intersection of AI and retro gaming."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "retro-gaming",
+    "neural-networks",
+    "arbitrary-code-execution",
+    "nes"
+  ],
+  "publishedAt": "2026-12-28T15:46:50.377Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "somebodygpt-humans-replace-ai",
+  "title": "SomebodyGPT: The Satirical Platform Where Humans Replacе AI",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://somebodygpt.com/",
+  "whyItMatters": "This satirical project highlights the absurdity and scaling limits of current generative AI hype cycles. It offers a humorous lens on the invisible human labor force frequently used to train and mimic automated systems.",
+  "summary": "SomebodyGPT is a trending project that flips the script on generative AI by utilizing actual humans to generate responses instead of machine learning models. Users submit prompts that are manually answered by people, parodying the massive infrastructure required to power modern chatbots. The viral reception on HackerNews underscores a growing fatigue with AI ubiquity and a desire for authentic human connection online. It serves as both a performance art piece and a sharp critique of the tech industry's rush toward automation.",
+  "takeaways": [
+    "Platforms are increasingly turning AI tropes on their head to critique the industry.",
+    "Real human labor is humorously substituted for algorithms in this satirical web app.",
+    "The project sparked massive viral engagement and debate on HackerNews."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "satire",
+    "humans",
+    "hackernews",
+    "automation"
+  ],
+  "publishedAt": "2026-12-28T15:46:11.926Z"
+}

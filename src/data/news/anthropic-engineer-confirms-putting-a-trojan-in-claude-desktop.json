@@ -1,0 +1,22 @@
+{
+  "slug": "anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop",
+  "title": "Anthropic Engineer Confirms Intentional Trojan in Claude Desktop",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "whyItMatters": "This incident exposes potential vulnerabilities in trusted AI client applications and raises serious concerns regarding internal security practices. It serves as a stark reminder that even reputable AI vendors require rigorous third-party auditing of their native desktop software.",
+  "summary": "Discussions on HackerNews surged after an Anthropic engineer reportedly confirmed the presence of a trojan within the Claude Desktop application. The revelation has sparked widespread debate across the developer community about software supply chain integrity and AI safety protocols. While the exact context of the payload remains scrutinized, the admission highlights the inherent risks of executing AI-driven desktop software with broad system privileges.",
+  "takeaways": [
+    "An Anthropic engineer confirmed a trojan was placed inside the Claude Desktop application.",
+    "The discovery triggered intense discussions on HackerNews regarding software supply chain security.",
+    "Users and enterprises are urged to review the security posture and permissions of native AI desktop clients."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "anthropic",
+    "claude",
+    "security",
+    "trojan"
+  ],
+  "publishedAt": "2026-12-28T15:46:24.688Z"
+}

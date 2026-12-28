@@ -1,0 +1,22 @@
+{
+  "slug": "nvidia-s-ai-chips-use-6-9-of-world-euv-capacity-up-from-1-in-202",
+  "title": "Nvidia's AI Chip Production Now Consumes Up to 9% of Global EUV Capacity",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "whyItMatters": "This massive jump in extreme ultraviolet lithography usage highlights Nvidia's tightening grip on critical semiconductor manufacturing resources. It also signals potential supply chain bottlenecks for competing hardware makers relying on the same advanced fabrication capacity.",
+  "summary": "Recent data analysis reveals that Nvidia's share of global extreme ultraviolet lithography capacity has surged dramatically from just 1% in 2023 to between 6% and 9%. This exponential increase underscores the unprecedented manufacturing scale required to meet surging global demand for advanced AI accelerators. The findings illustrate how the artificial intelligence boom is actively reshaping semiconductor supply chains and absorbing cutting-edge fab resources at an unprecedented rate.",
+  "takeaways": [
+    "Nvidia's EUV capacity share jumped from 1% in 2023 to 6-9% recently.",
+    "The surge highlights the immense manufacturing scale behind the AI boom.",
+    "Concentrated resource usage could create supply bottlenecks for competitors."
+  ],
+  "audience": "Businesses",
+  "tags": [
+    "nvidia",
+    "semiconductors",
+    "hardware",
+    "supplychain"
+  ],
+  "publishedAt": "2026-12-28T15:46:40.103Z"
+}
