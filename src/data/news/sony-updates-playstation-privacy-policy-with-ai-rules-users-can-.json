@@ -1,0 +1,22 @@
+{
+  "slug": "sony-updates-playstation-privacy-policy-with-ai-rules-users-can-",
+  "title": "Sony Updates PlayStation Privacy Policy to Train AI on User Data Without Opt-Out",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "whyItMatters": "This update sets a contentious precedent for user data rights in the gaming industry, as millions of players are automatically enrolled in AI training without a choice. It highlights the growing tension between aggressive corporate AI data harvesting and consumer privacy expectations.",
+  "summary": "Sony has quietly updated its PlayStation privacy policy to allow the collection and utilization of user gameplay data, communications, and generated content for artificial intelligence training. Unlike many platform updates that offer explicit privacy controls, this policy revision provides no mechanism for users to opt out of the data collection. The move has sparked widespread debate across developer and consumer communities regarding consent and data ownership in modern gaming ecosystems.",
+  "takeaways": [
+    "PlayStation's new privacy policy permits Sony to use player data for AI training.",
+    "Users are automatically enrolled in the program with no built-in opt-out mechanism.",
+    "The update has raised significant privacy and consent concerns within the gaming community."
+  ],
+  "audience": "Businesses",
+  "tags": [
+    "playstation",
+    "privacy",
+    "artificial-intelligence",
+    "sony"
+  ],
+  "publishedAt": "2026-12-29T14:40:38.881Z"
+}

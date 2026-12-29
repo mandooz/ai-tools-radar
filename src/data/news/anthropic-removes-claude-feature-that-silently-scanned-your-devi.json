@@ -1,0 +1,22 @@
+{
+  "slug": "anthropic-removes-claude-feature-that-silently-scanned-your-devi",
+  "title": "Anthropic Pulls Claude Feature Following Device Scanning Backlash",
+  "category": "Breaking News",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "whyItMatters": "This incident highlights the growing friction between user privacy expectations and aggressive AI tool capabilities. It serves as a reminder that transparency in feature deployment is critical for maintaining trust in enterprise AI.",
+  "summary": "Anthropic has quietly removed a controversial Claude feature involving an internal module that scanned user devices. The functionality sparked significant privacy concerns and debate within the developer and tech communities on platforms like HackerNews. In response to the backlash, the company acted quickly to strip the capability from its systems. This event underscores the intense scrutiny AI developers face regarding data collection and local device access.",
+  "takeaways": [
+    "Anthropic removed the controversial device-scanning feature following public outcry.",
+    "The discovery sparked heated discussions regarding AI privacy and unauthorized local scanning.",
+    "The swift action reflects growing sensitivity around user data practices in the AI industry."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "anthropic",
+    "claude",
+    "privacy",
+    "security"
+  ],
+  "publishedAt": "2026-12-29T14:40:47.731Z"
+}

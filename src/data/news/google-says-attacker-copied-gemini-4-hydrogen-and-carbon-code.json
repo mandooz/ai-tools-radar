@@ -1,0 +1,22 @@
+{
+  "slug": "google-says-attacker-copied-gemini-4-hydrogen-and-carbon-code",
+  "title": "Google Confirms Attacker Exfiltrated Gemini 4 Hydrogen and Carbon Code",
+  "category": "Breaking News",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "whyItMatters": "This security breach exposes proprietary architecture from one of the leading AI labs in the industry. It raises critical concerns about intellectual property theft and the security posture of next-generation model development environments.",
+  "summary": "Google recently disclosed that an unauthorized actor managed to exfiltrate code related to its Gemini 4 Hydrogen and Carbon projects from a testing environment. The incident highlights the growing cybersecurity risks targeting advanced artificial intelligence infrastructure. Google has initiated security reviews and is working to mitigate any further risks associated with the unauthorized data access.",
+  "takeaways": [
+    "Proprietary code for Gemini 4 Hydrogen and Carbon was accessed without authorization.",
+    "The breach occurred within a specialized AI testing environment.",
+    "Google is actively investigating the incident and reinforcing security protocols."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "google",
+    "gemini",
+    "cybersecurity",
+    "ai-safety"
+  ],
+  "publishedAt": "2026-12-29T14:40:28.164Z"
+}

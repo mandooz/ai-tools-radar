@@ -1,0 +1,22 @@
+{
+  "slug": "the-only-way-that-math-will-survive-ai-is-by-becoming-an-experim",
+  "title": "Why Mathematics Must Become an Experimental Science to Survive the AI Era",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html",
+  "whyItMatters": "This perspective challenges traditional mathematical pedagogy and research methodologies in the age of automation. Adapting to an experimental framework ensures that human mathematicians remain relevant alongside increasingly powerful AI theorem provers.",
+  "summary": "As artificial intelligence rapidly advances in handling formal logic and symbolic reasoning, traditional paper-and-pencil mathematics faces an existential crisis. The author argues that mathematicians must embrace computation and experimentation to discover new truths rather than relying solely on deductive proofs. This shift redefines mathematics not as a purely abstract discipline, but as an empirical science driven by computational discovery.",
+  "takeaways": [
+    "AI threatens traditional methods of human mathematical proof and derivation.",
+    "Mathematics must adopt experimental and computational approaches to evolve.",
+    "Human mathematicians should leverage AI as a tool for empirical discovery."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "mathematics",
+    "artificial-intelligence",
+    "experimental-science",
+    "automation"
+  ],
+  "publishedAt": "2026-12-29T14:41:21.718Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "check-if-claude-desktop-s-hidden-device-check-ran-on-your-comput",
+  "title": "How to Verify If Claude Desktop Ran Its Hidden Device Check on Your PC",
+  "category": "Breaking News",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://github.com/LayoutXML/Umber-Finch-check",
+  "whyItMatters": "Unannounced background checks by popular desktop AI applications raise significant privacy and transparency concerns for everyday users. Developers and security-conscious individuals need clear methods to audit what local device verification routines are running without explicit consent.",
+  "summary": "A trending discovery on HackerNews has highlighted that the Claude Desktop application executed a hidden device check on user machines. Security researchers and developers quickly mobilized to create open-source verification tools, such as the Umber-Finch-check repository. This tool allows users to inspect their local systems and determine if the undocumented verification process was ever triggered.",
+  "takeaways": [
+    "Claude Desktop was found to run a hidden device check on user computers.",
+    "Open-source audit scripts have been released on GitHub to check local execution logs.",
+    "The discovery has sparked fresh debates regarding transparency and privacy in AI desktop clients."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "claude",
+    "privacy",
+    "security",
+    "desktop"
+  ],
+  "publishedAt": "2026-12-29T14:41:04.236Z"
+}

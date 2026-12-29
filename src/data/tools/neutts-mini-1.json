@@ -1,0 +1,53 @@
+{
+  "slug": "neutts-mini-1",
+  "name": "neutts-mini-1",
+  "tagline": "An open-weight multilingual text-to-speech model supporting voice cloning and on-device deployment.",
+  "summary": "neutts-mini-1 is an advanced open-weight text-to-speech model designed for high-quality audio generation. It supports multilingual capabilities and voice cloning while remaining lightweight enough to run on-device using formats like GGUF.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/neuphonic/neutts-mini-1",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/neuphonic/neutts-mini-1",
+  "tags": [
+    "text-to-speech",
+    "voice-cloning",
+    "multilingual",
+    "on-device",
+    "gguf"
+  ],
+  "pros": [
+    "Supports realistic voice cloning from short audio samples",
+    "Optimized for efficient on-device execution via GGUF format",
+    "Multilingual support for global application development"
+  ],
+  "cons": [
+    "May require powerful hardware for real-time streaming generation",
+    "Voice cloning quality can vary depending on the clarity of the source sample"
+  ],
+  "useCases": [
+    "Generating natural-sounding voiceovers for video content",
+    "Building conversational AI avatars with custom cloned voices",
+    "Deploying offline text-to-speech features in mobile or desktop apps"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Run with Python",
+    "language": "python",
+    "code": "import torch\nfrom transformers import AutoModel\nmodel = AutoModel.from_pretrained(\"neuphonic/neutts-mini-1\")\nprint(\"Model loaded successfully\")"
+  },
+  "openSourceAlternative": {
+    "name": "Coqui TTS",
+    "repoUrl": "https://github.com/coqui-ai/TTS",
+    "license": "MPL 2.0",
+    "whyChoose": "Coqui TTS offers a mature, community-vetted ecosystem with extensive pre-trained models and deep integration for production speech generation pipelines.",
+    "costSavings": "100% free and open-source, eliminating proprietary API fees for custom voice training and high-volume audio rendering."
+  },
+  "health": {
+    "score": 75,
+    "stars": 682,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-29T14:40:07.180Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-29T14:40:20.863Z",
+  "updatedAt": "2026-12-29T14:40:20.863Z"
+}
