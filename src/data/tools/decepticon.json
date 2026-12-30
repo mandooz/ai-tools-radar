@@ -1,0 +1,57 @@
+{
+  "slug": "decepticon",
+  "name": "Decepticon",
+  "tagline": "Autonomous AI-powered hacking agent for offensive security and red teaming.",
+  "summary": "Decepticon is an advanced autonomous penetration testing agent designed to assist security professionals in simulating cyberattacks. By leveraging artificial intelligence, it automates reconnaissance, vulnerability analysis, and exploit testing workflows, significantly reducing the manual overhead in red team operations.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://decepticon.red",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/BitterSecurity/Decepticon",
+  "imageUrl": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/211282590?v=4",
+  "tags": [
+    "agent",
+    "ai",
+    "penetration-testing",
+    "cybersecurity",
+    "red-team"
+  ],
+  "pros": [
+    "Automates complex reconnaissance and exploitation workflows",
+    "Accelerates red team engagement timelines",
+    "Open-source and customizable for specific testing needs"
+  ],
+  "cons": [
+    "Potential risk of unintended system disruption if misconfigured",
+    "Requires robust technical knowledge to safely operate and interpret results"
+  ],
+  "useCases": [
+    "Automated vulnerability discovery during security audits",
+    "Simulating advanced persistent threat tactics in a controlled lab",
+    "Assessing the efficacy of existing intrusion detection systems"
+  ],
+  "quickStartPrompt": {
+    "title": "Clone and Install Dependencies",
+    "language": "bash",
+    "code": "git clone https://github.com/BitterSecurity/Decepticon.git && cd Decepticon && pip install -r requirements.txt"
+  },
+  "openSourceAlternative": {
+    "name": "Metasploit Framework",
+    "repoUrl": "https://github.com/rapid7/metasploit-framework",
+    "license": "BSD-3-Clause",
+    "whyChoose": "Metasploit is the industry standard for exploit development and delivery with a massive community and payload database, whereas Decepticon offers a more autonomous, agent-driven approach to penetration testing.",
+    "costSavings": "Metasploit offers a powerful open-source community edition free of charge, saving thousands compared to commercial vulnerability validation tools."
+  },
+  "health": {
+    "score": 100,
+    "stars": 31402,
+    "forks": 5508,
+    "openIssues": 120,
+    "license": "Apache-2.0",
+    "lastUpdated": "2026-12-30T13:43:27Z",
+    "statusLabel": "Active & Thriving"
+  },
+  "publishedAt": "2026-12-30T13:47:18.965Z",
+  "updatedAt": "2026-12-30T13:47:18.965Z"
+}

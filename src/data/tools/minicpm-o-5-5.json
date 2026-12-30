@@ -1,0 +1,53 @@
+{
+  "slug": "minicpm-o-5-5",
+  "name": "MiniCPM-o-5_5",
+  "tagline": "An advanced open-weight any-to-any multimodal AI model supporting real-time interaction.",
+  "summary": "MiniCPM-o-5_5 is a versatile open-weight multimodal model capable of handling any-to-any tasks across text, audio, and visual inputs. Built on efficient transformer architectures, it supports ONNX and SafeTensors for seamless integration and local deployment.",
+  "category": "llm-models",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+  "tags": [
+    "transformers",
+    "onnx",
+    "safetensors",
+    "minicpmo",
+    "multimodal"
+  ],
+  "pros": [
+    "Supports true any-to-any multimodal interactions across text, audio, and vision.",
+    "Open-weight model allowing complete control and local deployment privacy.",
+    "Optimized with ONNX and SafeTensors for efficient execution."
+  ],
+  "cons": [
+    "High hardware requirements for running real-time multimodal inference locally.",
+    "Documentation and ecosystem support are still maturing compared to larger foundation models."
+  ],
+  "useCases": [
+    "Building real-time voice and vision assistant applications.",
+    "Extracting structured data from complex multi-modal documents.",
+    "Running local offline AI workflows with audio-visual understanding."
+  ],
+  "quickStartPrompt": {
+    "title": "Load with Transformers",
+    "language": "python",
+    "code": "from transformers import AutoModel, AutoTokenizer\nmodel = AutoModel.from_pretrained('openbmb/MiniCPM-o-5_5', trust_remote_code=True)\ntokenizer = AutoTokenizer.from_pretrained('openbmb/MiniCPM-o-5_5', trust_remote_code=True)"
+  },
+  "openSourceAlternative": {
+    "name": "Qwen2-VL",
+    "repoUrl": "https://github.com/QwenLM/Qwen2-VL",
+    "license": "Apache 2.0",
+    "whyChoose": "Qwen2-VL provides a highly robust ecosystem, extensive documentation, and competitive multi-modal benchmark performance.",
+    "costSavings": "Free and open-source, eliminating proprietary API fees for multimodal data processing."
+  },
+  "health": {
+    "score": 75,
+    "stars": 579,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-30T13:47:01.068Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-30T13:47:23.445Z",
+  "updatedAt": "2026-12-30T13:47:23.445Z"
+}

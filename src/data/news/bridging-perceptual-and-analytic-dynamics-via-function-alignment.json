@@ -1,0 +1,22 @@
+{
+  "slug": "bridging-perceptual-and-analytic-dynamics-via-function-alignment",
+  "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.47187v1",
+  "whyItMatters": "This research introduces a novel way to combine raw sensory data with explicit physical rules without forcing them into a single rigid model. It enables more accurate and robust predictions in complex environments where both data-driven learning and scientific constraints are essential.",
+  "summary": "Complex processes are often represented through high-dimensional perceptual observations alongside analytic states capturing underlying rules. Instead of forcing these distinct representations into a shared space, the authors preserve their native predictive structures. They introduce bidirectional function alignment, using independently trained adapters to let each predictor correct the other's errors over time.",
+  "takeaways": [
+    "Preserves specialized predictive structures while enabling cross-representation information sharing.",
+    "Couples data-driven perceptual dynamics with explicitly specified analytic dynamics.",
+    "Utilizes bidirectional adapters to allow each predictor to correct errors made by the other in isolation."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "dynamics",
+    "representation-learning",
+    "physics-informed",
+    "modeling"
+  ],
+  "publishedAt": "2026-12-30T13:48:31.134Z"
+}

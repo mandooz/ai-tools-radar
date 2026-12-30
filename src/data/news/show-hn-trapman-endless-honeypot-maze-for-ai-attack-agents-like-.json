@@ -1,0 +1,22 @@
+{
+  "slug": "show-hn-trapman-endless-honeypot-maze-for-ai-attack-agents-like-",
+  "title": "Trapman: An Endless Honeypot Maze Designed to Deflect AI Attack Agents",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://github.com/colombo-77/trapman",
+  "whyItMatters": "As autonomous AI agents increasingly automate cyberattacks, traditional security measures are often overwhelmed. Trapman introduces dynamic defensive mazes that actively waste attacker resources and protect vulnerable endpoints.",
+  "summary": "Trapman has emerged as a trending open-source project on HackerNews designed specifically to trap malicious AI attack agents like ARTEX. By creating an infinite maze of simulated vulnerabilities and decoy data, it confuses automated exploit scripts. This innovative honeypot approach shifts the paradigm from passive defense to active resource exhaustion for AI-driven threats.",
+  "takeaways": [
+    "Trapman acts as an infinite honeypot to ensnare automated AI attack agents.",
+    "It successfully targets advanced frameworks like ARTEX by wasting their computational and operational resources.",
+    "The open-source tool highlights a growing shift toward deceptive defenses in the age of autonomous cyber threats."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "cybersecurity",
+    "honeypot",
+    "ai-agents",
+    "open-source"
+  ],
+  "publishedAt": "2026-12-30T13:48:05.776Z"
+}
