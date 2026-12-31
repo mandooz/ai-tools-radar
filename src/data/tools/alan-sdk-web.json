@@ -1,0 +1,57 @@
+{
+  "slug": "alan-sdk-web",
+  "name": "alan-sdk-web",
+  "tagline": "Integrate advanced conversational AI and voice assistants into web applications.",
+  "summary": "Alan SDK for Web enables developers to seamlessly embed AI-powered conversational assistants into their web applications. It supports custom datasets and interactive chat bots to improve user engagement and support.",
+  "category": "agents-automation",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://alan.app/",
+  "sourcePlatform": "GitHub",
+  "sourceUrl": "https://github.com/alan-ai/alan-sdk-web",
+  "imageUrl": "https://opengraph.githubassets.com/1/alan-ai/alan-sdk-web",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54960780?v=4",
+  "tags": [
+    "ai",
+    "ai-assistant",
+    "ai-chat",
+    "conversational-ai",
+    "custom-dataset"
+  ],
+  "pros": [
+    "Easy integration with existing web applications",
+    "Supports custom datasets for domain-specific knowledge",
+    "Robust conversational AI capabilities out of the box"
+  ],
+  "cons": [
+    "Dependent on Alan AI cloud infrastructure for backend processing",
+    "Limited customization of core voice and NLP models compared to self-hosted LLMs"
+  ],
+  "useCases": [
+    "Adding an interactive customer support chat bot to e-commerce sites",
+    "Building voice-controlled navigation for complex web dashboards",
+    "Integrating contextual AI assistants for SaaS applications using custom datasets"
+  ],
+  "quickStartPrompt": {
+    "title": "Install via NPM",
+    "language": "bash",
+    "code": "npm install --save @alan-ai/alan-sdk-web"
+  },
+  "openSourceAlternative": {
+    "name": "Botpress",
+    "repoUrl": "https://github.com/botpress/botpress",
+    "license": "AGPL-3.0",
+    "whyChoose": "Botpress is fully open-source, highly extensible, and provides complete control over your chatbot infrastructure and deployment environment.",
+    "costSavings": "Eliminates third-party per-interaction platform fees by allowing self-hosted deployments."
+  },
+  "health": {
+    "score": 80,
+    "stars": 2425,
+    "forks": 106,
+    "openIssues": 38,
+    "license": "See Repository",
+    "lastUpdated": "2026-12-30T13:53:10Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-31T13:59:26.157Z",
+  "updatedAt": "2026-12-31T13:59:26.157Z"
+}

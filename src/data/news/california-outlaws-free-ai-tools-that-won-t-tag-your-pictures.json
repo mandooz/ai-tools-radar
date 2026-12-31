@@ -1,0 +1,22 @@
+{
+  "slug": "california-outlaws-free-ai-tools-that-won-t-tag-your-pictures",
+  "title": "California Mandates Image Tagging for Free AI Tools",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+  "whyItMatters": "This legislation sets a powerful regulatory precedent for AI developers operating in major markets, forcing compliance on content provenance. Companies offering free tools must now integrate systemic metadata tracking, altering standard deployment pipelines.",
+  "summary": "California has officially outlawed free artificial intelligence tools that fail to properly tag or watermark generated images. The legislation aims to combat misinformation and unauthorized deepfakes by ensuring all synthetic visual media is easily traceable. Developers and providers must now comply with these strict metadata standards to legally offer their services within the state.",
+  "takeaways": [
+    "Free AI image generators in California must now include mandatory image tags.",
+    "The regulation is designed to curb the spread of unlabelled deepfakes and misinformation.",
+    "AI developers face new compliance burdens to ensure their products meet state provenance standards."
+  ],
+  "audience": "Businesses",
+  "tags": [
+    "regulation",
+    "ai-safety",
+    "deepfakes",
+    "california"
+  ],
+  "publishedAt": "2026-12-31T13:59:48.846Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "anthrovla-towards-human-like-whole-body-intelligence",
+  "title": "AnthroVLA Unlocks Human-Like Whole-Body Intelligence for Humanoid Robots",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.49157v1",
+  "whyItMatters": "This breakthrough addresses the persistent challenge of jerky and uncoordinated movements in humanoid robotics. By enabling smooth, continuous loco-manipulation, it bridges the gap between robotic execution and natural human dexterity.",
+  "summary": "Researchers introduce AnthroVLA, a novel humanoid loco-manipulation system designed to mimic human whole-body intelligence. The architecture splits intelligence into two parts: a high-level policy pretrained on 50,000 hours of egocentric human video to predict wrist and ankle poses, and a tracker trained on 4,000 hours of motion data. Additionally, it implements anchored real-time chunking to eliminate awkward pauses between action transitions.",
+  "takeaways": [
+    "Pretrained on 50,000 hours of egocentric human video for high-level wrist and ankle pose prediction.",
+    "Utilizes a dedicated whole-body tracker to generate fluid, human-like motion profiles.",
+    "Introduces anchored real-time chunking to ensure smooth transitions between action sequences without pauses."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "humanoids",
+    "robotics",
+    "loco-manipulation",
+    "computer-vision"
+  ],
+  "publishedAt": "2026-12-31T13:59:56.047Z"
+}

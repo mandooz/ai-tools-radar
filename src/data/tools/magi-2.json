@@ -1,0 +1,53 @@
+{
+  "slug": "magi-2",
+  "name": "MAGI-2",
+  "tagline": "Open-weight text-to-video and audio generation model by sand-ai.",
+  "summary": "MAGI-2 is an advanced open-weight generative model available on HuggingFace specializing in text-to-video, image-to-video, and synchronized audio creation. Utilizing the safetensors format, it enables developers and researchers to integrate cutting-edge multimedia generation into local pipelines.",
+  "category": "image-video-audio",
+  "pricingModel": "Open Source (Free)",
+  "officialUrl": "https://huggingface.co/sand-ai/MAGI-2",
+  "sourcePlatform": "HuggingFace",
+  "sourceUrl": "https://huggingface.co/sand-ai/MAGI-2",
+  "tags": [
+    "magi-2",
+    "safetensors",
+    "video-generation",
+    "audio-generation",
+    "text-to-video"
+  ],
+  "pros": [
+    "Open-weight model providing full control over weights and local execution",
+    "Supports multimodal outputs including both video and audio generation",
+    "Distributed in standard safetensors format for secure and fast loading"
+  ],
+  "cons": [
+    "Requires high-end GPU hardware with substantial VRAM for inference",
+    "Documentation and ecosystem tooling may still be maturing compared to older frameworks"
+  ],
+  "useCases": [
+    "Generating short cinematic video clips from text prompts",
+    "Animating static images with synchronized background audio",
+    "Building custom multimedia generation pipelines for creative applications"
+  ],
+  "quickStartPrompt": {
+    "title": "Load and run inference using Python",
+    "language": "python",
+    "code": "from transformers import AutoModel, AutoTokenizer\nmodel = AutoModel.from_pretrained('sand-ai/MAGI-2', trust_remote_code=True)\nprint('MAGI-2 loaded successfully')"
+  },
+  "openSourceAlternative": {
+    "name": "Stable Video Diffusion",
+    "repoUrl": "https://github.com/Stability-AI/generative-models",
+    "license": "Stability AI Non-Commercial Research License",
+    "whyChoose": "Stable Video Diffusion is a widely adopted benchmark in the open-source community with extensive documentation and broad hardware optimization support.",
+    "costSavings": "Free open-source alternative avoiding expensive proprietary API subscriptions for high-volume video generation."
+  },
+  "health": {
+    "score": 75,
+    "stars": 662,
+    "license": "Open Weights",
+    "lastUpdated": "2026-12-31T13:59:15.752Z",
+    "statusLabel": "Growing Fast"
+  },
+  "publishedAt": "2026-12-31T13:59:30.185Z",
+  "updatedAt": "2026-12-31T13:59:30.185Z"
+}
