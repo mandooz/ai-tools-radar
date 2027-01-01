@@ -1,0 +1,22 @@
+{
+  "slug": "high-dimensional-bayesian-inversion-with-black-box-simulators",
+  "title": "Unlocking High-Dimensional Bayesian Inversion with Black-Box Simulators",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.51164v1",
+  "whyItMatters": "Many complex physical simulators lack derivative data, making them incompatible with modern gradient-based Bayesian inference methods. This new approach overcomes that barrier, enabling efficient high-dimensional analysis for critical fields like hydrology without needing costly model rewrites.",
+  "summary": "Researchers have introduced a modular methodology that combines black-box variational inference with deep generative priors to tackle complex high-dimensional inverse problems. By developing a novel gradient correction term and specialized sampling strategy, the team successfully reduced gradient errors by several orders of magnitude using minimal batch sizes. This dramatically cuts down the required number of forward model evaluations and integrates seamlessly with GAN-based priors.",
+  "takeaways": [
+    "Introduces a novel gradient correction term that slashes estimation errors in black-box variational inference.",
+    "Enables high-dimensional Bayesian inversion without requiring gradient access from the underlying simulator.",
+    "Integrates with GAN-based priors to handle complex subsurface characterization and hydrological modeling."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "bayesian-inference",
+    "black-box-simulation",
+    "variational-inference",
+    "machine-learning"
+  ],
+  "publishedAt": "2027-01-01T14:38:42.644Z"
+}

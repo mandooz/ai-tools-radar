@@ -1,0 +1,22 @@
+{
+  "slug": "claude-shannon-scientific-aspects-of-juggling-1993-pdf",
+  "title": "Revisiting Claude Shannon's 1993 Mathematical Framework on Juggling",
+  "category": "Research Paper",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+  "whyItMatters": "Claude Shannon's foundational work on the physics and mathematics of juggling bridges the gap between mechanical motion and algorithmic predictability. Revisiting these principles inspires modern robotics to tackle complex, dynamic dexterity tasks.",
+  "summary": "The newly highlighted 1993 paper by information theory pioneer Claude Shannon explores the rigorous scientific and mathematical principles behind juggling. Shannon breaks down the rhythmic patterns, dwell times, and mechanical requirements of keeping multiple objects in the air. By applying algebraic notation to physical movement, his research laid the groundwork for understanding dynamic control systems that are still relevant to robotics and applied physics today.",
+  "takeaways": [
+    "Applies rigorous mathematical notation to physical juggling patterns.",
+    "Analyzes the mechanical constraints and dwell times required for continuous motion.",
+    "Demonstrates how abstract information theory concepts intersect with physical dexterity."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "claude-shannon",
+    "robotics",
+    "applied-mathematics",
+    "physics"
+  ],
+  "publishedAt": "2027-01-01T14:38:31.428Z"
+}

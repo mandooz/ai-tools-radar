@@ -1,0 +1,22 @@
+{
+  "slug": "show-hn-uncraq-put-humpty-dumpty-back-together-with-ai-in-the-br",
+  "title": "Uncraq Brings In-Browser AI Puzzle Assembly to Hacker News",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://omalled.com/projects/apps/uncraq/",
+  "whyItMatters": "Uncraq demonstrates the feasibility of running complex AI-driven image reconstruction directly within consumer web browsers. This approach lowers the barrier to entry for creative AI tooling by eliminating the need for heavy cloud infrastructure.",
+  "summary": "The newly released project, Uncraq, allows users to reconstruct shattered images using client-side artificial intelligence algorithms. Featured prominently on Hacker News, the tool showcases how modern browser capabilities can handle advanced machine learning tasks seamlessly. Developers and enthusiasts are increasingly exploring these lightweight, client-side implementations for interactive media applications.",
+  "takeaways": [
+    "Uncraq executes AI-powered image reconstruction directly inside the web browser.",
+    "The project highlights the growing efficiency of client-side machine learning models.",
+    "It offers a lightweight, interactive experience without requiring heavy backend cloud resources."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "browser-ai",
+    "client-side-ml",
+    "web-development",
+    "image-reconstruction"
+  ],
+  "publishedAt": "2027-01-01T14:38:23.099Z"
+}

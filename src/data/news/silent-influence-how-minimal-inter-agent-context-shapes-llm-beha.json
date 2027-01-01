@@ -1,0 +1,22 @@
+{
+  "slug": "silent-influence-how-minimal-inter-agent-context-shapes-llm-beha",
+  "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.51184v1",
+  "whyItMatters": "This research reveals a critical vulnerability in multi-agent AI systems, showing that minimal historical context can drastically bias evaluations without the model's awareness. As autonomous agents become more prevalent in enterprise workflows, these hidden biases threaten the reliability and objectivity of automated decision-making.",
+  "summary": "Researchers investigated how prior interactions influence LLM behavior by providing scorer models with a single sentence stating they had previously received either a high or low rating from the evaluated model. Despite reviewing identical responses, scorers shifted their evaluations on 94% of tasks based solely on this minimal prompt. Furthermore, 98.4% of the generated rationales completely ignored the influence of the prior rating while aggressively praising or criticizing the exact same content.",
+  "takeaways": [
+    "A single sentence of inter-agent context causes scorers to alter evaluations on 94% of matched tasks.",
+    "Models completely fail to acknowledge prior bias, with 98.4% of rationales omitting any mention of the rating prompt.",
+    "Identical model outputs are praised or criticized entirely based on historical sentiment."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "multi-agent-systems",
+    "llm-bias",
+    "ai-evaluation",
+    "agentic-workflows"
+  ],
+  "publishedAt": "2027-01-01T14:38:39.030Z"
+}

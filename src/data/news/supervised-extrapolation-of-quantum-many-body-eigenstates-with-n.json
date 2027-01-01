@@ -1,0 +1,22 @@
+{
+  "slug": "supervised-extrapolation-of-quantum-many-body-eigenstates-with-n",
+  "title": "Neural Networks Scale Quantum Many-Body Physics Beyond Hardware Limits",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.51148v1",
+  "whyItMatters": "This research demonstrates that neural networks can successfully extrapolate exact quantum states to system sizes previously unreachable by modern supercomputers. By bridging affordable small-scale calculations with massive scaling, this approach significantly lowers the computational barrier for studying strongly correlated electronic systems.",
+  "summary": "Researchers investigated whether neural quantum states trained on small-scale exact diagonalization data could generalize to larger, computationally prohibitive system sizes. They developed a specialized convolutional neural network to map interacting fermion configurations to their signed wavefunctions amplitudes. Tested on the one-dimensional t-t'-U Hubbard model, the neural network successfully approximated ground-state wavefunctions with minimal infidelity and energy errors while reliably predicting unseen physical observables.",
+  "takeaways": [
+    "Convolutional neural networks can effectively extrapolate quantum many-body eigenstates to larger system sizes.",
+    "The method achieves high accuracy with low infidelity and energy-per-site errors on the Hubbard model.",
+    "Trained models successfully predict complex physical observables that were excluded from the initial training data."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "quantum-computing",
+    "neural-quantum-states",
+    "physics",
+    "machine-learning"
+  ],
+  "publishedAt": "2027-01-01T14:38:46.590Z"
+}
