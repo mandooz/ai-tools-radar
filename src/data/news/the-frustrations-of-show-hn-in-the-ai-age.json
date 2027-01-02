@@ -1,0 +1,22 @@
+{
+  "slug": "the-frustrations-of-show-hn-in-the-ai-age",
+  "title": "Why the AI Boom is Breaking Show HN",
+  "category": "Industry",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://timjansen.id/p/feed/post/21",
+  "whyItMatters": "The traditional Hacker News community is struggling to evaluate indie software in a landscape flooded with low-effort AI wrappers. This signals a growing fatigue among early adopters that could alienate genuine creators from vital feedback channels.",
+  "summary": "Developers sharing their projects on Show HN are experiencing frustration as the platform grapples with an unprecedented influx of AI-generated and AI-assisted tools. The community debate highlights the difficulty in filtering out noise and low-utility applications from meaningful innovation. As a result, the signal-to-noise ratio has drastically worsened, prompting discussions on how tech communities should adapt their curation methods.",
+  "takeaways": [
+    "Show HN is facing severe curation challenges due to the volume of AI submissions.",
+    "Community fatigue is rising against superficial AI wrappers lacking deep utility.",
+    "Platforms may need new vetting mechanisms to protect indie developer visibility."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "hackernews",
+    "indiedev",
+    "aiwrappers",
+    "community"
+  ],
+  "publishedAt": "2027-01-02T13:11:08.765Z"
+}

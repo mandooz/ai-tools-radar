@@ -1,0 +1,22 @@
+{
+  "slug": "detecting-speech-without-ai-in-just-18-kib-of-c",
+  "title": "Detecting Speech Without AI in Just 18 KiB of C",
+  "category": "Research Paper",
+  "sourcePlatform": "HackerNews",
+  "sourceUrl": "https://arxiv.org/abs/2612.49265",
+  "whyItMatters": "This breakthrough proves that reliable speech detection is possible on ultra-constrained microcontrollers without relying on heavy AI frameworks. It drastically reduces the cost, memory footprint, and power consumption required for edge-based voice activation.",
+  "summary": "Researchers have introduced a novel, non-AI approach to voice activity detection that fits entirely within 18 KiB of C code. By bypassing traditional deep learning models, the system achieves instant speech detection with negligible resource overhead. This method opens up new possibilities for embedding voice interfaces in primitive hardware devices where machine learning is traditionally impractical.",
+  "takeaways": [
+    "Achieves speech detection using only 18 KiB of standard C code.",
+    "Eliminates the need for heavy machine learning models and heavy dependencies.",
+    "Enables low-power, edge-based voice activation on extremely resource-constrained microcontrollers."
+  ],
+  "audience": "Developers",
+  "tags": [
+    "embedded-systems",
+    "speech-detection",
+    "c-programming",
+    "edge-ai"
+  ],
+  "publishedAt": "2027-01-02T13:10:59.061Z"
+}

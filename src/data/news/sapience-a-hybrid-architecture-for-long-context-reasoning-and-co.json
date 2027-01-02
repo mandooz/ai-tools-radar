@@ -1,0 +1,22 @@
+{
+  "slug": "sapience-a-hybrid-architecture-for-long-context-reasoning-and-co",
+  "title": "Sapience Architecture Unlocks Long-Context Reasoning and Continual Learning",
+  "category": "Research Paper",
+  "sourcePlatform": "ArXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.51130v1",
+  "whyItMatters": "This breakthrough addresses the fundamental limitation of transformers by pairing them with a persistent memory store. It enables AI models to handle massive context windows efficiently while preventing catastrophic forgetting during updates.",
+  "summary": "Researchers introduced Sapience, a hybrid architecture combining a replaceable transformer reader with a versioned external memory store. Inspired by complementary learning systems theory, the system retrieves only the most relevant facts instead of processing raw, massive input windows. Tests show dramatic accuracy improvements on complex reasoning tasks and a significant reduction in forgetting during continual learning phases.",
+  "takeaways": [
+    "Sapience uses a persistent memory store alongside a transformer to handle long-context tasks.",
+    "Retrieving ~700 targeted tokens instead of a ~959K raw window nearly doubled 3-hop accuracy from 34.4% to 66.7%.",
+    "The architecture's memory replay mechanism successfully cuts catastrophic forgetting in two-phase LoRA training."
+  ],
+  "audience": "Researchers",
+  "tags": [
+    "transformers",
+    "long-context",
+    "continual-learning",
+    "memory-systems"
+  ],
+  "publishedAt": "2027-01-02T13:11:18.072Z"
+}
